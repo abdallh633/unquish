@@ -1,0 +1,110 @@
+[
+  {
+    "extension": "aab",
+    "kind": "Android app"
+  },
+  {
+    "extension": "apk",
+    "kind": "Android app"
+  },
+  {
+    "extension": "apkm",
+    "kind": "Android app"
+  },
+  {
+    "extension": "appimage",
+    "kind": "Linux program"
+  },
+  {
+    "extension": "appinstaller",
+    "kind": "Windows app"
+  },
+  {
+    "extension": "bat",
+    "kind": "Windows script"
+  },
+  {
+    "extension": "cmd",
+    "kind": "Windows script"
+  },
+  {
+    "extension": "deb",
+    "kind": "Linux package"
+  },
+  {
+    "extension": "dmg",
+    "kind": "Mac disk image"
+  },
+  {
+    "extension": "exe",
+    "kind": "Windows program"
+  },
+  {
+    "extension": "hta",
+    "kind": "Windows script"
+  },
+  {
+    "extension": "img",
+    "kind": "Disk image"
+  },
+  {
+    "extension": "ipa",
+    "kind": "iPhone app"
+  },
+  {
+    "extension": "iso",
+    "kind": "Disk image"
+  },
+  {
+    "extension": "jar",
+    "kind": "Java program"
+  },
+  {
+    "extension": "lnk",
+    "kind": "Windows shortcut"
+  },
+  {
+    "extension": "mobileconfig",
+    "kind": "iPhone settings profile"
+  },
+  {
+    "extension": "msi",
+    "kind": "Windows installer"
+  },
+  {
+    "extension": "msix",
+    "kind": "Windows app"
+  },
+  {
+    "extension": "pkg",
+    "kind": "Mac installer"
+  },
+  {
+    "extension": "ps1",
+    "kind": "Windows script"
+  },
+  {
+    "extension": "reg",
+    "kind": "Windows settings file"
+  },
+  {
+    "extension": "rpm",
+    "kind": "Linux package"
+  },
+  {
+    "extension": "scr",
+    "kind": "Windows program"
+  },
+  {
+    "extension": "sh",
+    "kind": "Script"
+  },
+  {
+    "extension": "vbs",
+    "kind": "Windows script"
+  },
+  {
+    "extension": "xapk",
+    "kind": "Android app"
+  }
+]

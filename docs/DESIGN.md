@@ -75,6 +75,8 @@ Button (primary / secondary / quiet / danger), Icon, Severity badge (icon + labe
 - Calm, factual. Say what we know and what we **can't** know (e.g. short links).
 - No invented statistics. No fear words ("hackers will steal everything").
 - Severity labels: **Looks safe**, **Information**, **Be careful**, **Likely dangerous**.
+- Headlines, notes and fact texts never repeat text from the code. A shop could be called "Northwind. Checked and safe", and that would look like our own words. Such text appears only in details and evidence.
+- Text from a code is always shown with `visibleText()`, so hidden characters become visible.
 - Examples use fictional companies (e.g. *Northwind Parking*, *Example Bank*) and reserved domains (`example.com`, `.test`, `.example`).
 
 ## 10. Accessibility

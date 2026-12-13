@@ -198,7 +198,7 @@ function explainContent(p: ParsedPayload): Content {
     case 'url':
       return {
         typeLabel: 'Website link',
-        headline: p.host ? `This code opens ${p.host}.` : 'This code contains a broken link.',
+        headline: p.host ? 'This code opens a website.' : 'This code contains a broken link.',
         whatHappens: p.host
           ? 'If you open this, your phone would load this website.'
           : 'If you open this, your phone would most likely show an error.',

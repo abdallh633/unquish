@@ -1,6 +1,10 @@
+import { splitDomain } from '../url/psl.ts';
+
 /**
- * A short list of domain endings, only used to find addresses that are written without 'https://'.
- * Step 04 replaces it with the Public Suffix List.
+ * Endings that make a word without 'https://' and without a path look like an address. This list is
+ * short on purpose. In normal text, 'read.me', 'main.py' and 'plan.zip' are file names, although all
+ * of these endings are real. It is maintained by hand: the oldest general endings, and new ones
+ * that shops, venues and city services print on signs.
  */
 const COMMON = new Set(
   (
@@ -13,15 +17,9 @@ const COMMON = new Set(
   ).split(' '),
 );
 
-const OTHER = new Set(
-  (
-    'aero asia cat coop jobs mobi museum name post pro tel xxx arpa onion ' +
-    'zip mov foo new gle bio ltd inc art design studio network systems solutions international'
-  ).split(' '),
-);
+const RESERVED = new Set(['example', 'test']);
 
 export const isCommonTld = (tld: string) => COMMON.has(tld);
 
-/** Every two-letter ending is a country code. 'xn--' is an ending in another alphabet. */
-export const isKnownTld = (tld: string) =>
-  COMMON.has(tld) || OTHER.has(tld) || /^[a-z]{2}$/.test(tld) || tld.startsWith('xn--');
+/** True for every ending in the Public Suffix List, also for other alphabets. */
+export const isKnownTld = (tld: string) => RESERVED.has(tld) || splitDomain(`a.${tld}`).isListed;

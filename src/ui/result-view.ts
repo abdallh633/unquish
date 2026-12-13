@@ -1,6 +1,7 @@
-import type { DecodedCode, DecodeError } from '../core/decode/types.ts';
-import { type Detail, explainPayload } from '../core/explain/explain.ts';
-import { parsePayload } from '../core/payload/classify.ts';
+import type { DecodeError } from '../core/decode/types.ts';
+// Only types: the analysis itself runs in the worker.
+import type { Detail } from '../core/explain/explain.ts';
+import type { CodeReport, LinkReport } from '../core/report.ts';
 import { toVisibleSegments } from '../core/text/unicode.ts';
 import { el } from './dom.ts';
 import { icon } from './icons.ts';
@@ -73,13 +74,40 @@ export function keyValueList(details: readonly Detail[]): HTMLDListElement {
   );
 }
 
+const noteList = (notes: readonly string[]) =>
+  notes.length > 0 ? [el('ul', 'notes', ...notes.map((note) => el('li', '', note)))] : [];
+
+/**
+ * Where one link leads and what is unusual about it. `showLink` is for codes that are not a link
+ * themselves, or that have more than one.
+ */
+function linkItem({ link, visit, notes, nested }: LinkReport, showLink: boolean): HTMLElement {
+  return el(
+    'div',
+    'link-item',
+    ...(showLink ? [el('p', 'link-item-address', ...visibleText(link))] : []),
+    visit === null
+      ? el('p', '', 'This link does not open a website.')
+      : el('p', '', 'You would actually visit: ', el('strong', 'visit', ...visibleText(visit))),
+    ...noteList(notes),
+    ...nested.map((inner) =>
+      el(
+        'div',
+        'link-item-nested',
+        el('p', 'link-item-title', 'Link inside this link'),
+        linkItem(inner, true),
+      ),
+    ),
+  );
+}
+
 /**
  * Shows the raw content of one code and what it means. The content is attacker-controlled:
  * it only ever becomes a text node, never a link or HTML.
  */
-function codeItem(code: DecodedCode, index: number, total: number): HTMLLIElement {
+function codeItem(report: CodeReport, index: number, total: number): HTMLLIElement {
+  const { code, explanation, links } = report;
   const content = code.isBinary ? toHex(code.bytes) : code.text;
-  const explanation = explainPayload(parsePayload(code));
   const name = total > 1 ? `Code ${String(index + 1)}` : 'Content';
 
   const copyButton = el('button', 'button button-small', icon('copy', 16), 'Copy');
@@ -108,10 +136,13 @@ function codeItem(code: DecodedCode, index: number, total: number): HTMLLIElemen
     ...(content === '' ? [] : [raw]),
     el('p', 'code-item-type', explanation.typeLabel),
     el('p', '', ...visibleText(explanation.headline)),
+    el('p', '', explanation.whatHappens),
+    ...links.map((link) => linkItem(link, !report.isLink || links.length > 1)),
+    ...noteList(explanation.notes),
     ...(explanation.details.length > 0 ? [keyValueList(explanation.details)] : []),
   );
 }
 
-export function codeList(codes: readonly DecodedCode[]): HTMLUListElement {
+export function codeList(codes: readonly CodeReport[]): HTMLUListElement {
   return el('ul', 'code-list', ...codes.map((code, i) => codeItem(code, i, codes.length)));
 }

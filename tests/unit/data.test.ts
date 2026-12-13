@@ -8,13 +8,18 @@ const tables = globSync('data/*.json')
   .map((file) => file.replaceAll('\\', '/'))
   .filter((file) => !file.endsWith('.schema.json'));
 
-/** The first field of every row is its key. */
-const keys = (file: string) =>
-  (read(file) as Record<string, string | number>[]).map((row) => Object.values(row)[0]);
+/** The first field of every row is its key. Some tables are only a list of words or one object. */
+function keys(file: string): unknown[] {
+  const table = read(file);
+  if (!Array.isArray(table)) return [];
+  return (table as (string | Record<string, unknown>)[]).map((row) =>
+    typeof row === 'string' ? row : Object.values(row)[0],
+  );
+}
 
 describe('data tables', () => {
   it('finds the tables', () => {
-    expect(tables.length).toBeGreaterThanOrEqual(4);
+    expect(tables.length).toBeGreaterThanOrEqual(13);
   });
 
   it.each(tables)('%s matches its schema', (file) => {

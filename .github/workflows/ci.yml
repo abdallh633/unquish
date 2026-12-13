@@ -28,6 +28,8 @@ jobs:
       - run: npm run check
       # The test images must be exactly what the generator makes.
       - run: npm run fixtures -- --check
+      # The same for the table of look-alike letters. It is made from the official Unicode file.
+      - run: npm run confusables -- --check
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - uses: actions/upload-artifact@v7

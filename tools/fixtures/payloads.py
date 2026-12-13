@@ -117,6 +117,18 @@ PAYLOADS: dict[str, str] = {
     "javascript-obfuscated": " JaVa\tScr\nipt:alert(1)",
     "text-bidi": "Invoice \u202efdp.exe\u202c from Example Bank",
     "wifi-escaped": r'WIFI:T:WPA;S:Caf\;e \"Northwind\";P:not\:real;;',
+    # Link tricks. The 'o' in the first two is a Cyrillic letter.
+    "url-homograph": "https://n\u043erthwind-bank.test/login",
+    "url-homograph-xn": "https://xn--nrthwind-bank-i7k.test/login",
+    "url-userinfo": "https://www.northwind-bank.example@evil.test/login",
+    "url-ip-decimal": "http://3405803783/pay",
+    "url-shortener": "https://bit.ly/unquish-example",
+    "url-dynamic-qr": "https://qrco.de/unquish-example",
+    "url-subdomain": "https://northwind-bank.example.secure.login.account.evil.test/",
+    "url-redirect": "https://example.com/login?redirect=https%3A%2F%2Fevil.test%2Fcollect",
+    "url-download": "https://files.example/northwind-parking.apk",
+    "intent-lookalike": "intent://pay/#Intent;scheme=exampleapp;package=com.example.app;"
+    "S.browser_fallback_url=https%3A%2F%2Fpaymeter-c1ty.test%2Fpay;end",
 }
 
 # What src/core/payload must make of each content. The name starts with the type in most cases.

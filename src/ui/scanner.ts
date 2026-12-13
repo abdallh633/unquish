@@ -1,4 +1,4 @@
-import type { DecodeResult } from '../core/decode/types.ts';
+import type { ScanResult } from '../worker/messages.ts';
 import { createDecoderClient } from './decoder-client.ts';
 import { codeList, ERROR_MESSAGES, foundMessage, NOT_FOUND_MESSAGE } from './result-view.ts';
 
@@ -30,7 +30,7 @@ export function initScanner(): void {
     codes.replaceChildren(...content);
   };
 
-  const show = (decoded: DecodeResult, moreFiles: boolean) => {
+  const show = (decoded: ScanResult, moreFiles: boolean) => {
     if (!decoded.ok) {
       // A newer photo is on its way and will show its own result.
       if (decoded.error === 'cancelled') return;

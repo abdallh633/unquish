@@ -1,0 +1,112 @@
+[
+  {
+    "domain": "4everland.io",
+    "kind": "ipfs-gateway",
+    "match": "all"
+  },
+  {
+    "domain": "beacons.ai",
+    "kind": "site",
+    "match": "all"
+  },
+  {
+    "domain": "docs.google.com",
+    "kind": "form",
+    "match": "all"
+  },
+  {
+    "domain": "drive.google.com",
+    "kind": "files",
+    "match": "all"
+  },
+  {
+    "domain": "dweb.link",
+    "kind": "ipfs-gateway",
+    "match": "all"
+  },
+  {
+    "domain": "forms.gle",
+    "kind": "form",
+    "match": "all"
+  },
+  {
+    "domain": "forms.office.com",
+    "kind": "form",
+    "match": "all"
+  },
+  {
+    "domain": "gateway.pinata.cloud",
+    "kind": "ipfs-gateway",
+    "match": "all"
+  },
+  {
+    "domain": "godaddysites.com",
+    "kind": "site",
+    "match": "subdomains"
+  },
+  {
+    "domain": "ipfs.io",
+    "kind": "ipfs-gateway",
+    "match": "all"
+  },
+  {
+    "domain": "jotform.com",
+    "kind": "form",
+    "match": "all"
+  },
+  {
+    "domain": "linktr.ee",
+    "kind": "site",
+    "match": "all"
+  },
+  {
+    "domain": "loca.lt",
+    "kind": "tunnel",
+    "match": "subdomains"
+  },
+  {
+    "domain": "mystrikingly.com",
+    "kind": "site",
+    "match": "subdomains"
+  },
+  {
+    "domain": "serveo.net",
+    "kind": "tunnel",
+    "match": "subdomains"
+  },
+  {
+    "domain": "sites.google.com",
+    "kind": "site",
+    "match": "all"
+  },
+  {
+    "domain": "tally.so",
+    "kind": "form",
+    "match": "all"
+  },
+  {
+    "domain": "tiiny.site",
+    "kind": "site",
+    "match": "subdomains"
+  },
+  {
+    "domain": "typeform.com",
+    "kind": "form",
+    "match": "subdomains"
+  },
+  {
+    "domain": "webnode.page",
+    "kind": "site",
+    "match": "subdomains"
+  },
+  {
+    "domain": "weebly.com",
+    "kind": "site",
+    "match": "subdomains"
+  },
+  {
+    "domain": "wordpress.com",
+    "kind": "site",
+    "match": "subdomains"
+  }
+]

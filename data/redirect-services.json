@@ -1,0 +1,58 @@
+[
+  {
+    "domain": "flowto.it",
+    "service": null
+  },
+  {
+    "domain": "genqrco.de",
+    "service": "GenQRCode"
+  },
+  {
+    "domain": "l.ead.me",
+    "service": "QR Code Generator"
+  },
+  {
+    "domain": "myqrcode.mobi",
+    "service": null
+  },
+  {
+    "domain": "qr-codes.io",
+    "service": null
+  },
+  {
+    "domain": "qr.net",
+    "service": null
+  },
+  {
+    "domain": "qr1.be",
+    "service": "QR TIGER"
+  },
+  {
+    "domain": "qrco.de",
+    "service": "QR Code Generator"
+  },
+  {
+    "domain": "qrcodedynamic.com",
+    "service": null
+  },
+  {
+    "domain": "qrcodes.pro",
+    "service": null
+  },
+  {
+    "domain": "qrkit.co",
+    "service": null
+  },
+  {
+    "domain": "scanned.page",
+    "service": null
+  },
+  {
+    "domain": "scnv.io",
+    "service": "Scanova"
+  },
+  {
+    "domain": "uqr.to",
+    "service": "QRCodeKIT"
+  }
+]

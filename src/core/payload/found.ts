@@ -1,6 +1,9 @@
 import { findLinks } from '../text/links.ts';
 import { PAYLOAD_FLAGS, type PayloadFlag } from './flags.ts';
 
+/** More links than this are not analysed one by one. Normal codes have one or two. */
+export const MAX_LINKS = 10;
+
 /** Collects the links and flags while a parser runs. */
 export class Found {
   readonly #links = new Set<string>();
@@ -45,6 +48,7 @@ export class Found {
 
   /** Always in the order of flags.ts, so that results are easy to compare. */
   get flags(): PayloadFlag[] {
+    this.flag('url.many-links', this.#links.size > MAX_LINKS);
     return PAYLOAD_FLAGS.filter((flag) => this.#flags.has(flag));
   }
 }

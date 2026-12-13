@@ -34,7 +34,12 @@ export default defineConfig({
       input: { index: page('index.html'), styleguide: page('styleguide.html') },
     },
   },
-  worker: { format: 'es', plugins: () => [removeDecoderCdn()] },
+  worker: {
+    format: 'es',
+    plugins: () => [removeDecoderCdn()],
+    // Otherwise the bundler copies the 69 kB of names in the Public Suffix List into three places.
+    rolldownOptions: { optimization: { inlineConst: false } },
+  },
   preview: { headers: securityHeaders },
   test: { include: ['tests/{unit,fuzz}/**/*.test.ts'] },
 });

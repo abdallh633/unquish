@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Services where anyone can publish a page, and that are not in the Public Suffix List",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "required": ["domain", "kind", "match"],
+    "additionalProperties": false,
+    "properties": {
+      "domain": {
+        "type": "string",
+        "pattern": "^([a-z0-9-]+\\.)+[a-z0-9-]{2,}$"
+      },
+      "kind": {
+        "enum": ["site", "form", "files", "tunnel", "ipfs-gateway"]
+      },
+      "match": {
+        "description": "'subdomains': the main site belongs to the company, only the names below it belong to users.",
+        "enum": ["all", "subdomains"]
+      }
+    }
+  }
+}

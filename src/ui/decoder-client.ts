@@ -1,13 +1,12 @@
-import type { DecodeResult } from '../core/decode/types.ts';
 import decoderWorkerUrl from '../worker/decoder.worker.ts?worker&url';
-import type { DecodeRequest, DecodeResponse } from '../worker/messages.ts';
+import type { DecodeRequest, DecodeResponse, ScanResult } from '../worker/messages.ts';
 import { loadImage } from './image-loader.ts';
 import { createWorker } from './trusted-types.ts';
 
 export interface DecoderClient {
-  decodeFile(file: Blob): Promise<DecodeResult>;
+  decodeFile(file: Blob): Promise<ScanResult>;
   /** Moves the pixels to the worker: `image` is empty afterwards. */
-  decodeImageData(image: ImageData): Promise<DecodeResult>;
+  decodeImageData(image: ImageData): Promise<ScanResult>;
 }
 
 interface Options {
@@ -34,7 +33,7 @@ export function createDecoderClient({
 }: Options = {}): DecoderClient {
   let worker: Worker | null = null;
   let lastId = 0;
-  let finishCurrent: ((result: DecodeResult) => void) | null = null;
+  let finishCurrent: ((result: ScanResult) => void) | null = null;
   let idleTimer: ReturnType<typeof setTimeout> | undefined;
 
   const stopWorker = () => {
@@ -50,11 +49,11 @@ export function createDecoderClient({
   };
 
   const run = (id: number, image: ImageData) =>
-    new Promise<DecodeResult>((resolve) => {
+    new Promise<ScanResult>((resolve) => {
       clearTimeout(idleTimer);
       let timer: ReturnType<typeof setTimeout> | undefined;
 
-      const finish = (result: DecodeResult) => {
+      const finish = (result: ScanResult) => {
         clearTimeout(timer);
         finishCurrent = null;
         // After any error the worker can be stuck or broken. The next image gets a new one.

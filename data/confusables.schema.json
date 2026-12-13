@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Characters that look like ASCII letters, digits, '-' or '.'",
+  "type": "object",
+  "required": ["unicodeVersion", "map"],
+  "additionalProperties": false,
+  "properties": {
+    "unicodeVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "map": {
+      "description": "What it looks like → all characters that look like it.",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9.-]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

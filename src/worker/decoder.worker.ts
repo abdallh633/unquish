@@ -2,6 +2,7 @@ import { prepareZXingModule } from 'zxing-wasm/reader';
 // By default the library loads this file from a CDN. Ours comes from our own site.
 import wasmUrl from 'zxing-wasm/reader/zxing_reader.wasm?url';
 import { decodeImage } from '../core/decode/decode.ts';
+import { reportCode } from '../core/report.ts';
 import type { DecodeRequest, DecodeResponse } from './messages.ts';
 
 const loading = prepareZXingModule({
@@ -25,6 +26,12 @@ addEventListener('message', (event: MessageEvent<DecodeRequest>) => {
       return;
     }
     reply({ id, type: 'started' });
-    reply({ id, type: 'done', result: await decodeImage(image, () => performance.now()) });
+    const result = await decodeImage(image, () => performance.now());
+    // The analysis runs here too. So its code and its lists are not part of the first page load.
+    reply({
+      id,
+      type: 'done',
+      result: result.ok ? { ...result, codes: result.codes.map(reportCode) } : result,
+    });
   })();
 });

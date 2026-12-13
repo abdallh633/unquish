@@ -1,0 +1,5 @@
+{
+  "labels": ["go", "gob", "gouv", "gov", "govt", "gub", "gv"],
+  "also": ["gc.ca"],
+  "except": ["go.ci", "go.it"]
+}

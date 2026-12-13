@@ -591,6 +591,136 @@
     "pixelSha256": "48bbbef76de4168e0ef086904335420e84e14afcd2063b82620cf6495aeb8663"
   },
   {
+    "file": "payload/url-homograph.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://nоrthwind-bank.test/login",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "5e5331266db185874d0f62c4752f557aca694f7ab7b06cc65bbe567aa430baa1"
+  },
+  {
+    "file": "payload/url-homograph-xn.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://xn--nrthwind-bank-i7k.test/login",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "ac9060962327c3b7362dce486ccc6309e0de9fb08d9ff30306a79bb1eadad243"
+  },
+  {
+    "file": "payload/url-userinfo.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://www.northwind-bank.example@evil.test/login",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "7b76992ec11399e76c557e6b05e6e8a252afb59d572eb5b08e9385c81b19564b"
+  },
+  {
+    "file": "payload/url-ip-decimal.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "http://3405803783/pay",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "e2ae4fcfe955ed5b3b1f6b0d53ae9321c425bad0ac640f1fb20ae344d79d191b"
+  },
+  {
+    "file": "payload/url-shortener.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://bit.ly/unquish-example",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "9a825dbc819fc67d9485bff38d1b55ce838ac45404d752565330f3f4c4981f4c"
+  },
+  {
+    "file": "payload/url-dynamic-qr.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://qrco.de/unquish-example",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "b41be7d63df0712aab9e17c341464b7a346572b69cdb35534b3f1eda15d6320e"
+  },
+  {
+    "file": "payload/url-subdomain.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://northwind-bank.example.secure.login.account.evil.test/",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "fb2df9c74ad93c50e057e11b3fb6724f2cbfc2c75127f36bcc51cbf85e79abd7"
+  },
+  {
+    "file": "payload/url-redirect.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://example.com/login?redirect=https%3A%2F%2Fevil.test%2Fcollect",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "c23474b93b86841cc94b6397c49dee5002479929f3f54478800ee5031d19598a"
+  },
+  {
+    "file": "payload/url-download.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://files.example/northwind-parking.apk",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "7371d7f3b35621ac543a513b8b709720f78b94b4d3790a9e0eb6c4086fb76983"
+  },
+  {
+    "file": "payload/intent-lookalike.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "intent://pay/#Intent;scheme=exampleapp;package=com.example.app;S.browser_fallback_url=https%3A%2F%2Fpaymeter-c1ty.test%2Fpay;end",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "intent",
+    "pixelSha256": "2abd29c706ba496bcbcb12dc83fb30a5c2310f116106b8119a33c4975b1bfb35"
+  },
+  {
     "file": "binary/not-utf8.png",
     "group": "binary",
     "expect": "decode",

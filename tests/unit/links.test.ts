@@ -20,6 +20,26 @@ describe('findLinks', () => {
     expect(links(text)).toEqual(expected);
   });
 
+  // All of these endings come from the Public Suffix List.
+  it.each([
+    'kedai.my/menu',
+    'www.kedai.my',
+    'www.kedai.com.my',
+    'portal.gov.my/bayar',
+    'kafe.berlin/karte',
+    'www.example.photography',
+    'пример.рф/меню',
+  ])('knows the ending of %s', (address) => {
+    expect(links(`Open ${address} now`)).toEqual([address]);
+  });
+
+  it.each(['notes.zzzz/a', 'www.notes.zzzz', 'kedai.com.my', 'plan.zip'])(
+    'finds no address in %s',
+    (text) => {
+      expect(links(text)).toEqual([]);
+    },
+  );
+
   it.each([
     'e.g. this one',
     'Open 9.00-17.00',

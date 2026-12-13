@@ -12,6 +12,7 @@ export const PAYLOAD_FLAGS = [
   'scheme.obfuscated', // Tabs, line breaks or control characters hidden in a link.
   'text.contains-link', // A text field contains a link with http(s)://.
   'text.schemeless-link', // A text field contains an address without http(s)://.
+  'url.many-links', // More than 10 links. Only the first 10 are analysed.
 
   // Links to apps
   'intent.fallback-url', // An Android app link with a web page for phones without the app.

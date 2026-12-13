@@ -34,6 +34,8 @@ HTML pages use `{{site.name}}` and `{{icon:camera}}` placeholders, filled in by 
 - TypeScript strict, vanilla DOM, no UI framework.
 - `src/core/**` is pure: no DOM, no network, no storage, no hidden clock. ESLint checks this.
 - Decoded text is **attacker-controlled**. Never `innerHTML` or similar, never `eval`. Use `textContent` and DOM methods. Show it in mono, never cut it off silently.
+- Text from a code is always shown with `visibleText()` from `src/ui/result-view.ts`.
+- Headlines, notes and fact texts never repeat text from the code. A shop could be called "Northwind. Checked and safe", and that would look like our own words. Such text appears only in details, in the mono font or with a label.
 - The CSP is strict. No inline scripts, no `<style>`, no `style="…"` attributes. Loosen a directive only for a proven need, and write down why in the report.
 - Only `src/ui/trusted-types.ts` may create Trusted Types policies or workers. Never add `createHTML`/`createScript`.
 - No emoji in the UI. Icons are Lucide only, through `icon()` in `src/ui/icons.ts`. Fonts are self-hosted.

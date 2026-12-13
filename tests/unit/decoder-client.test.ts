@@ -1,7 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { DecodeResult } from '../../src/core/decode/types.ts';
 import { createDecoderClient } from '../../src/ui/decoder-client.ts';
-import type { DecodeRequest, DecodeResponse } from '../../src/worker/messages.ts';
+import type { DecodeRequest, DecodeResponse, ScanResult } from '../../src/worker/messages.ts';
 
 /** A worker that only answers when the test tells it to. */
 class FakeWorker {
@@ -18,12 +17,12 @@ class FakeWorker {
   started() {
     this.onmessage?.({ data: { id: this.requests.at(-1)?.id ?? -1, type: 'started' } });
   }
-  done(result: DecodeResult = found) {
+  done(result: ScanResult = found) {
     this.onmessage?.({ data: { id: this.requests.at(-1)?.id ?? -1, type: 'done', result } });
   }
 }
 
-const found: DecodeResult = { ok: true, codes: [], ms: 1 };
+const found: ScanResult = { ok: true, codes: [], ms: 1 };
 const image = () =>
   ({ data: new Uint8ClampedArray(4), width: 1, height: 1, colorSpace: 'srgb' }) as ImageData;
 

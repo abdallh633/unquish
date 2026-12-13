@@ -1,0 +1,1105 @@
+[
+  {
+    "input": "https://example.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://www.example.com/menu?table=7",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://shop.example.co.uk/",
+    "visit": "example.co.uk",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://kedai.example.com.my/bayar",
+    "visit": "example.com.my",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "www.example.com/menu",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://example.com/photos.zip",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://example.com/report.pdf",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://example.com/a%20b",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://example.com/search?q=parking+near+me",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://EXAMPLE.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://example.com:443/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://a.b.c.example.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://northwind-bank.test/",
+    "visit": "northwind-bank.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://velocity.test/",
+    "visit": "velocity.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://syntax.test/",
+    "visit": "syntax.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://parkinson.test/",
+    "visit": "parkinson.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://b2b.test/",
+    "visit": "b2b.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://route66.test/",
+    "visit": "route66.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://2fast.test/",
+    "visit": "2fast.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://pineapple.test/",
+    "visit": "pineapple.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://applegate.test/",
+    "visit": "applegate.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://apple-orchard.test/",
+    "visit": "apple-orchard.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://snapple.test/",
+    "visit": "snapple.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://stream.test/",
+    "visit": "stream.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://steam-cleaning.test/",
+    "visit": "steam-cleaning.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://purchase.test/",
+    "visit": "purchase.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://chase-smith.test/",
+    "visit": "chase-smith.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://groups.test/",
+    "visit": "groups.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://upset.test/",
+    "visit": "upset.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://cloud.test/",
+    "visit": "cloud.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://email.test/",
+    "visit": "email.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://horizon.test/",
+    "visit": "horizon.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://input.test/",
+    "visit": "input.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://first.test/",
+    "visit": "first.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://mattress.test/",
+    "visit": "mattress.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://chocolatte.test/",
+    "visit": "chocolatte.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://amazone.test/",
+    "visit": "amazone.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://republicbank.test/",
+    "visit": "republicbank.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://mybank.test/",
+    "visit": "mybank.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://goggles.test/",
+    "visit": "goggles.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://paypay.test/",
+    "visit": "paypay.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://turktelekom.test/",
+    "visit": "turktelekom.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://economic-outlook.test/",
+    "visit": "economic-outlook.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://hasil-carian.test/",
+    "visit": "hasil-carian.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://adobe-houses.test/",
+    "visit": "adobe-houses.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://openair.test/",
+    "visit": "openair.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://parking.example.gov.my/pay",
+    "visit": "example.gov.my",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://tax.example.gov.uk/",
+    "visit": "example.gov.uk",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://city.example.gov/",
+    "visit": "example.gov",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "http://example.com/",
+    "visit": "example.com",
+    "expectedFacts": ["url.http"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://example.com:8443/",
+    "visit": "example.com",
+    "expectedFacts": ["url.non-default-port"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "example.com:8080/menu",
+    "visit": "example.com",
+    "expectedFacts": ["url.non-default-port"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "http://example.com:80/",
+    "visit": "example.com",
+    "expectedFacts": ["url.http"],
+    "notFacts": ["url.non-default-port"]
+  },
+  {
+    "input": "https://",
+    "visit": null,
+    "expectedFacts": ["url.not-openable"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://a b.test/",
+    "visit": null,
+    "expectedFacts": ["url.not-openable"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://1.2.3.4.5/",
+    "visit": null,
+    "expectedFacts": ["url.not-openable"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://example.com:99999/",
+    "visit": null,
+    "expectedFacts": ["url.not-openable"],
+    "notFacts": ["url.non-default-port"]
+  },
+  {
+    "input": "https://user@example.com/",
+    "visit": "example.com",
+    "expectedFacts": ["url.userinfo"],
+    "notFacts": ["url.userinfo-looks-like-domain", "url.password-in-url"]
+  },
+  {
+    "input": "https://user:secret@example.com/",
+    "visit": "example.com",
+    "expectedFacts": ["url.userinfo", "url.password-in-url"],
+    "notFacts": ["url.userinfo-looks-like-domain"]
+  },
+  {
+    "input": "https://www.example.com@northwind-bank.test/login",
+    "visit": "northwind-bank.test",
+    "expectedFacts": ["url.userinfo", "url.userinfo-looks-like-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://northwind-bank.example@evil.test/",
+    "visit": "evil.test",
+    "expectedFacts": ["url.userinfo", "url.userinfo-looks-like-domain"],
+    "notFacts": ["url.password-in-url"]
+  },
+  {
+    "input": "https://northwind-bank.example%2Flogin@evil.test/",
+    "visit": "evil.test",
+    "expectedFacts": ["url.userinfo", "url.userinfo-looks-like-domain"],
+    "notFacts": []
+  },
+  {
+    "input": "https://john.smith@evil.test/",
+    "visit": "evil.test",
+    "expectedFacts": ["url.userinfo"],
+    "notFacts": ["url.userinfo-looks-like-domain"]
+  },
+  {
+    "input": "https://example.com/@user",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://203.0.113.7/",
+    "visit": "203.0.113.7",
+    "expectedFacts": ["host.ipv4"],
+    "notFacts": ["host.ip-obfuscated", "host.private-network"]
+  },
+  {
+    "input": "http://3405803783/",
+    "visit": "203.0.113.7",
+    "expectedFacts": ["url.http", "host.ipv4", "host.ip-obfuscated"],
+    "notFacts": ["host.private-network"]
+  },
+  {
+    "input": "http://0xcb007107/",
+    "visit": "203.0.113.7",
+    "expectedFacts": ["host.ipv4", "host.ip-obfuscated"],
+    "notFacts": ["host.private-network"]
+  },
+  {
+    "input": "http://0313.0.0161.07/",
+    "visit": "203.0.113.7",
+    "expectedFacts": ["host.ipv4", "host.ip-obfuscated"],
+    "notFacts": ["host.private-network"]
+  },
+  {
+    "input": "http://203.0.28935/",
+    "visit": "203.0.113.7",
+    "expectedFacts": ["host.ipv4", "host.ip-obfuscated"],
+    "notFacts": ["host.private-network"]
+  },
+  {
+    "input": "http://2130706433/",
+    "visit": "127.0.0.1",
+    "expectedFacts": ["host.ipv4", "host.ip-obfuscated", "host.private-network"],
+    "notFacts": []
+  },
+  {
+    "input": "http://192.168.1.1/admin",
+    "visit": "192.168.1.1",
+    "expectedFacts": ["host.ipv4", "host.private-network"],
+    "notFacts": ["host.ip-obfuscated"]
+  },
+  {
+    "input": "http://10.0.0.5:8080/",
+    "visit": "10.0.0.5",
+    "expectedFacts": ["host.ipv4", "host.private-network", "url.non-default-port"],
+    "notFacts": ["host.ip-obfuscated"]
+  },
+  {
+    "input": "http://172.16.4.4/",
+    "visit": "172.16.4.4",
+    "expectedFacts": ["host.private-network"],
+    "notFacts": []
+  },
+  {
+    "input": "http://172.32.4.4/",
+    "visit": "172.32.4.4",
+    "expectedFacts": ["host.ipv4"],
+    "notFacts": ["host.private-network"]
+  },
+  {
+    "input": "http://169.254.10.10/",
+    "visit": "169.254.10.10",
+    "expectedFacts": ["host.private-network"],
+    "notFacts": []
+  },
+  {
+    "input": "http://[::1]/",
+    "visit": "[::1]",
+    "expectedFacts": ["host.ipv6", "host.private-network"],
+    "notFacts": ["host.ipv4"]
+  },
+  {
+    "input": "http://[2001:db8::1]/",
+    "visit": "[2001:db8::1]",
+    "expectedFacts": ["host.ipv6"],
+    "notFacts": ["host.private-network"]
+  },
+  {
+    "input": "http://[fe80::1]/",
+    "visit": "[fe80::1]",
+    "expectedFacts": ["host.ipv6", "host.private-network"],
+    "notFacts": []
+  },
+  {
+    "input": "http://[::ffff:192.168.0.1]/",
+    "visit": "[::ffff:c0a8:1]",
+    "expectedFacts": ["host.ipv6", "host.private-network"],
+    "notFacts": []
+  },
+  {
+    "input": "http://localhost:3000/",
+    "visit": "localhost",
+    "expectedFacts": ["host.private-network", "domain.no-registrable", "url.non-default-port"],
+    "notFacts": []
+  },
+  {
+    "input": "http://printer.local/",
+    "visit": "printer.local",
+    "expectedFacts": ["host.private-network"],
+    "notFacts": ["host.ipv4"]
+  },
+  {
+    "input": "https://intranet/",
+    "visit": "intranet",
+    "expectedFacts": ["domain.no-registrable"],
+    "notFacts": ["host.private-network"]
+  },
+  {
+    "input": "https://bücher.example/",
+    "visit": "bücher.example",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": [
+      "host.mixed-script",
+      "host.whole-script-confusable",
+      "host.confusable-chars",
+      "host.fullwidth-or-normalised",
+      "host.punycode-invalid"
+    ]
+  },
+  {
+    "input": "https://xn--bcher-kva.example/",
+    "visit": "bücher.example",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": [
+      "host.mixed-script",
+      "host.whole-script-confusable",
+      "host.confusable-chars",
+      "host.punycode-invalid"
+    ]
+  },
+  {
+    "input": "https://пример.test/",
+    "visit": "пример.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://例え.test/",
+    "visit": "例え.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://カフェ東京.test/",
+    "visit": "カフェ東京.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://مثال.test/",
+    "visit": "مثال.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://דוגמה.test/",
+    "visit": "דוגמה.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://παράδειγμα.test/",
+    "visit": "παράδειγμα.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://ตัวอย่าง.test/",
+    "visit": "ตัวอย่าง.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://예시.test/",
+    "visit": "예시.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+  },
+  {
+    "input": "https://cafe東京.test/",
+    "visit": "cafe東京.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable"]
+  },
+  {
+    "input": "https://пример24.test/",
+    "visit": "пример24.test",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable"]
+  },
+  {
+    "input": "https://nоrthwind.test/",
+    "visit": "xn--nrthwind-nbh.test",
+    "expectedFacts": ["host.punycode", "host.mixed-script", "host.confusable-chars"],
+    "notFacts": ["host.whole-script-confusable", "host.fullwidth-or-normalised"]
+  },
+  {
+    "input": "https://nοrthwind.test/",
+    "visit": "xn--nrthwind-zdg.test",
+    "expectedFacts": ["host.punycode", "host.mixed-script", "host.confusable-chars"],
+    "notFacts": ["host.whole-script-confusable"]
+  },
+  {
+    "input": "https://xn--nrthwind-nbh.test/",
+    "visit": "xn--nrthwind-nbh.test",
+    "expectedFacts": ["host.punycode", "host.mixed-script", "host.confusable-chars"],
+    "notFacts": ["host.punycode-invalid"]
+  },
+  {
+    "input": "https://ѕсоре.test/",
+    "visit": "xn--e1argc3h.test",
+    "expectedFacts": ["host.punycode", "host.whole-script-confusable", "host.confusable-chars"],
+    "notFacts": ["host.mixed-script"]
+  },
+  {
+    "input": "https://xn--99zzzz.test/",
+    "visit": "xn--99zzzz.test",
+    "expectedFacts": ["host.punycode", "host.punycode-invalid"],
+    "notFacts": ["host.mixed-script"]
+  },
+  {
+    "input": "https://ｎｏｒｔｈｗｉｎｄ.test/",
+    "visit": "northwind.test",
+    "expectedFacts": ["host.fullwidth-or-normalised"],
+    "notFacts": ["host.punycode", "host.confusable-chars"]
+  },
+  {
+    "input": "https://north。test/",
+    "visit": "north.test",
+    "expectedFacts": ["host.fullwidth-or-normalised"],
+    "notFacts": ["host.punycode"]
+  },
+  {
+    "input": "https://%6eorthwind.test/",
+    "visit": "northwind.test",
+    "expectedFacts": ["url.encoded-host"],
+    "notFacts": ["host.fullwidth-or-normalised"]
+  },
+  {
+    "input": "https://example.com./",
+    "visit": "example.com",
+    "expectedFacts": ["host.trailing-dot"],
+    "notFacts": []
+  },
+  {
+    "input": "https://someone.github.io/",
+    "visit": "someone.github.io",
+    "expectedFacts": ["domain.private-suffix"],
+    "notFacts": ["domain.no-registrable", "service.free-hosting"]
+  },
+  {
+    "input": "https://a.name.pages.dev/x",
+    "visit": "name.pages.dev",
+    "expectedFacts": ["domain.private-suffix"],
+    "notFacts": ["domain.no-registrable"]
+  },
+  {
+    "input": "https://github.io/",
+    "visit": "github.io",
+    "expectedFacts": ["domain.no-registrable", "domain.private-suffix"],
+    "notFacts": []
+  },
+  {
+    "input": "https://a.b.c.d.example.com/",
+    "visit": "example.com",
+    "expectedFacts": ["domain.deep-subdomain"],
+    "notFacts": []
+  },
+  {
+    "input": "https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.test/",
+    "visit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.test",
+    "expectedFacts": ["domain.long-label"],
+    "notFacts": ["domain.many-hyphens"]
+  },
+  {
+    "input": "https://secure-login-my-account.test/",
+    "visit": "secure-login-my-account.test",
+    "expectedFacts": ["domain.many-hyphens"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://paym3nt.test/",
+    "visit": "paym3nt.test",
+    "expectedFacts": ["domain.digits-in-letters"],
+    "notFacts": ["domain.gov-words-not-gov"]
+  },
+  {
+    "input": "https://paymeter-c1ty.test/pay",
+    "visit": "paymeter-c1ty.test",
+    "expectedFacts": ["domain.digits-in-letters", "domain.gov-words-not-gov"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://cityparking.test/",
+    "visit": "cityparking.test",
+    "expectedFacts": ["domain.gov-words-not-gov"],
+    "notFacts": ["domain.digits-in-letters"]
+  },
+  {
+    "input": "https://toll-payment.test/",
+    "visit": "toll-payment.test",
+    "expectedFacts": ["domain.gov-words-not-gov"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://city-council.test/",
+    "visit": "city-council.test",
+    "expectedFacts": ["domain.gov-words-not-gov"],
+    "notFacts": []
+  },
+  {
+    "input": "https://police.gov.my.pay.test/",
+    "visit": "pay.test",
+    "expectedFacts": [],
+    "notFacts": ["domain.gov-words-not-gov"]
+  },
+  {
+    "input": "https://example.com/?a=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&b=yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy&c=zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "visit": "example.com",
+    "expectedFacts": ["url.very-long"],
+    "notFacts": ["url.data-in-query"]
+  },
+  {
+    "input": "https://example.com/?token=a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "visit": "example.com",
+    "expectedFacts": ["url.data-in-query"],
+    "notFacts": ["url.very-long"]
+  },
+  {
+    "input": "https://example.com/?email=alex%40example.com",
+    "visit": "example.com",
+    "expectedFacts": ["url.data-in-query"],
+    "notFacts": ["url.nested-url"]
+  },
+  {
+    "input": "https://example.com/%6C%6F%67%69%6E",
+    "visit": "example.com",
+    "expectedFacts": ["url.heavy-encoding"],
+    "notFacts": ["url.double-encoding"]
+  },
+  {
+    "input": "https://example.com/%252e%252e/a",
+    "visit": "example.com",
+    "expectedFacts": ["url.double-encoding"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/a%2Fb%40c",
+    "visit": "example.com",
+    "expectedFacts": ["url.encoded-separator"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/меню",
+    "visit": "example.com",
+    "expectedFacts": ["url.unicode-in-path"],
+    "notFacts": ["host.punycode"]
+  },
+  {
+    "input": "https://bit.ly/3abcde",
+    "visit": "bit.ly",
+    "expectedFacts": ["service.shortener"],
+    "notFacts": ["service.dynamic-qr"]
+  },
+  {
+    "input": "https://tinyurl.com/abc",
+    "visit": "tinyurl.com",
+    "expectedFacts": ["service.shortener"],
+    "notFacts": []
+  },
+  {
+    "input": "https://qrco.de/bexample",
+    "visit": "qrco.de",
+    "expectedFacts": ["service.dynamic-qr"],
+    "notFacts": ["service.shortener"]
+  },
+  {
+    "input": "https://l.ead.me/abc",
+    "visit": "ead.me",
+    "expectedFacts": ["service.dynamic-qr"],
+    "notFacts": ["service.shortener"]
+  },
+  {
+    "input": "https://uqr.to/abc",
+    "visit": "uqr.to",
+    "expectedFacts": ["service.dynamic-qr"],
+    "notFacts": []
+  },
+  {
+    "input": "https://docs.google.com/forms/d/e/abc/viewform",
+    "visit": "google.com",
+    "expectedFacts": ["service.free-hosting", "brand.official-domain"],
+    "notFacts": ["brand.combosquat"]
+  },
+  {
+    "input": "https://sites.google.com/view/northwind",
+    "visit": "google.com",
+    "expectedFacts": ["service.free-hosting", "brand.official-domain"],
+    "notFacts": []
+  },
+  {
+    "input": "https://northwind.weebly.com/",
+    "visit": "weebly.com",
+    "expectedFacts": ["service.free-hosting"],
+    "notFacts": []
+  },
+  {
+    "input": "https://www.weebly.com/",
+    "visit": "weebly.com",
+    "expectedFacts": [],
+    "notFacts": ["service.free-hosting"]
+  },
+  {
+    "input": "https://forms.gle/abc",
+    "visit": "forms.gle",
+    "expectedFacts": ["service.free-hosting"],
+    "notFacts": []
+  },
+  {
+    "input": "https://ipfs.io/ipfs/bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi",
+    "visit": "ipfs.io",
+    "expectedFacts": ["service.ipfs-gateway"],
+    "notFacts": []
+  },
+  {
+    "input": "https://gateway.example.com/ipfs/bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi/index.html",
+    "visit": "example.com",
+    "expectedFacts": ["service.ipfs-gateway"],
+    "notFacts": ["service.free-hosting"]
+  },
+  {
+    "input": "https://bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi.ipfs.dweb.link/",
+    "visit": "bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi.ipfs.dweb.link",
+    "expectedFacts": ["service.ipfs-gateway"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/login?redirect=https%3A%2F%2Fevil.test%2Fa",
+    "visit": "example.com",
+    "expectedFacts": ["url.nested-url"],
+    "notFacts": ["url.data-in-query", "url.encoded-separator"]
+  },
+  {
+    "input": "https://example.com/login?next=https%253A%252F%252Fevil.test",
+    "visit": "example.com",
+    "expectedFacts": ["url.nested-url", "url.double-encoding"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/out?url=//evil.test/a",
+    "visit": "example.com",
+    "expectedFacts": ["url.nested-url"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/out?url=evil.test/a",
+    "visit": "example.com",
+    "expectedFacts": ["url.nested-url"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/search?name=evil.test",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["url.nested-url"]
+  },
+  {
+    "input": "https://example.com/?next=/account",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["url.nested-url"]
+  },
+  {
+    "input": "https://example.com/proxy/https://evil.test/a",
+    "visit": "example.com",
+    "expectedFacts": ["url.nested-url"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/#url=https://evil.test",
+    "visit": "example.com",
+    "expectedFacts": ["url.nested-url"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/get/menu.apk",
+    "visit": "example.com",
+    "expectedFacts": ["path.download-file"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/profile.mobileconfig",
+    "visit": "example.com",
+    "expectedFacts": ["path.download-file"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/download?file=setup.exe",
+    "visit": "example.com",
+    "expectedFacts": ["path.download-file"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/invoice.pdf.exe.zip",
+    "visit": "example.com",
+    "expectedFacts": ["path.download-file"],
+    "notFacts": []
+  },
+  {
+    "input": "https://example.com/apk",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["path.download-file"]
+  },
+  {
+    "input": "https://www.paypal.com/signin",
+    "visit": "paypal.com",
+    "expectedFacts": ["brand.official-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://www.maybank2u.com.my/",
+    "visit": "maybank2u.com.my",
+    "expectedFacts": ["brand.official-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://www.amazon.co.uk/dp/B00EXAMPLE",
+    "visit": "amazon.co.uk",
+    "expectedFacts": ["brand.official-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://support.apple.com/",
+    "visit": "apple.com",
+    "expectedFacts": ["brand.official-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://login.microsoftonline.com/",
+    "visit": "microsoftonline.com",
+    "expectedFacts": ["brand.official-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://www.irs.gov/payments",
+    "visit": "irs.gov",
+    "expectedFacts": ["brand.official-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://mytax.hasil.gov.my/",
+    "visit": "hasil.gov.my",
+    "expectedFacts": ["brand.official-domain"],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://paypa1.test/",
+    "visit": "paypa1.test",
+    "expectedFacts": ["brand.homograph"],
+    "notFacts": ["brand.official-domain", "brand.typosquat"]
+  },
+  {
+    "input": "https://paypaI.test/",
+    "visit": "paypai.test",
+    "expectedFacts": ["brand.homograph"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://rnaybank.test/",
+    "visit": "rnaybank.test",
+    "expectedFacts": ["brand.homograph"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://goog1e-login.test/",
+    "visit": "goog1e-login.test",
+    "expectedFacts": ["brand.homograph", "brand.with-bait-word"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://xn--80ak6aa92e.test/",
+    "visit": "xn--80ak6aa92e.test",
+    "expectedFacts": ["host.whole-script-confusable", "brand.homograph"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://раyраl.test/",
+    "visit": "xn--yl-6kcb1fc.test",
+    "expectedFacts": ["host.mixed-script", "brand.homograph"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://facebok.test/",
+    "visit": "facebok.test",
+    "expectedFacts": ["brand.typosquat"],
+    "notFacts": ["brand.homograph", "brand.official-domain"]
+  },
+  {
+    "input": "https://whatsap.test/",
+    "visit": "whatsap.test",
+    "expectedFacts": ["brand.typosquat"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://instagarm.test/",
+    "visit": "instagarm.test",
+    "expectedFacts": ["brand.typosquat"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://wellsfagro.test/",
+    "visit": "wellsfagro.test",
+    "expectedFacts": ["brand.typosquat"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://paypal-secure-login.test/",
+    "visit": "paypal-secure-login.test",
+    "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://maybanklogin.test/",
+    "visit": "maybanklogin.test",
+    "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
+    "notFacts": []
+  },
+  {
+    "input": "https://apple-support.test/",
+    "visit": "apple-support.test",
+    "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
+    "notFacts": []
+  },
+  {
+    "input": "https://usps-redelivery.test/",
+    "visit": "usps-redelivery.test",
+    "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
+    "notFacts": []
+  },
+  {
+    "input": "https://dhl-paket.test/",
+    "visit": "dhl-paket.test",
+    "expectedFacts": ["brand.combosquat"],
+    "notFacts": ["brand.with-bait-word"]
+  },
+  {
+    "input": "https://mymicrosoftfiles.test/",
+    "visit": "mymicrosoftfiles.test",
+    "expectedFacts": ["brand.combosquat"],
+    "notFacts": []
+  },
+  {
+    "input": "https://touchngo-ewallet.test/",
+    "visit": "touchngo-ewallet.test",
+    "expectedFacts": ["brand.combosquat"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://e-zpass-toll.test/",
+    "visit": "e-zpass-toll.test",
+    "expectedFacts": ["domain.gov-words-not-gov"],
+    "notFacts": ["brand.official-domain"]
+  },
+  {
+    "input": "https://paypal.test/",
+    "visit": "paypal.test",
+    "expectedFacts": ["brand.other-ending"],
+    "notFacts": ["brand.homograph", "brand.combosquat", "brand.with-bait-word"]
+  },
+  {
+    "input": "https://amazon.test/",
+    "visit": "amazon.test",
+    "expectedFacts": ["brand.other-ending"],
+    "notFacts": ["brand.homograph"]
+  },
+  {
+    "input": "https://paypal.com.secure-login.test/",
+    "visit": "secure-login.test",
+    "expectedFacts": ["brand.in-subdomain", "brand.with-bait-word"],
+    "notFacts": ["brand.official-domain", "brand.combosquat"]
+  },
+  {
+    "input": "https://maybank.northwind.test/",
+    "visit": "northwind.test",
+    "expectedFacts": ["brand.in-subdomain"],
+    "notFacts": ["brand.official-domain", "brand.with-bait-word"]
+  },
+  {
+    "input": "https://login.paypa1.northwind.test/",
+    "visit": "northwind.test",
+    "expectedFacts": ["brand.in-subdomain", "brand.with-bait-word"],
+    "notFacts": []
+  },
+  {
+    "input": "https://apple.recipes.test/",
+    "visit": "recipes.test",
+    "expectedFacts": [],
+    "notFacts": ["*"]
+  },
+  {
+    "input": "https://northwind.test/www.paypal.com/signin",
+    "visit": "northwind.test",
+    "expectedFacts": ["brand.in-path"],
+    "notFacts": ["brand.official-domain", "brand.in-subdomain"]
+  },
+  {
+    "input": "https://northwind.test/mypaypal.com",
+    "visit": "northwind.test",
+    "expectedFacts": [],
+    "notFacts": ["brand.in-path"]
+  },
+  {
+    "input": "https://microsoft-login.pages.dev/",
+    "visit": "microsoft-login.pages.dev",
+    "expectedFacts": ["domain.private-suffix", "brand.combosquat", "brand.with-bait-word"],
+    "notFacts": ["brand.official-domain"]
+  }
+]
