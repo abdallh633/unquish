@@ -11,7 +11,7 @@ const files = [
 ];
 
 // Pictographs, minus the few text symbols that Unicode also counts as one.
-const EMOJI = /(?![©®™↔-↙])\p{Extended_Pictographic}/u;
+const EMOJI = /(?![©®™\u2194-\u2199])\p{Extended_Pictographic}/u;
 
 describe('source files', () => {
   it('finds the files', () => {

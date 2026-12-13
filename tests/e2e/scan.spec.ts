@@ -107,10 +107,10 @@ test('a new photo replaces the old result', async ({ page }) => {
 for (const kind of ['drop', 'paste'] as const) {
   test(`${kind} works`, async ({ page }) => {
     await page.goto('/');
-    await sendFile(page, kind, 'payload/wifi.png');
+    await sendFile(page, kind, 'payload/mecard.png');
     await expect(status(page)).toHaveText('Found 1 QR code');
     expect(await contents(page)).toEqual([
-      'WIFI:T:WPA;S:Northwind Guest;P:not-a-real-password;H:false;;',
+      'MECARD:N:Doe,Alex;TEL:+15550101;EMAIL:alex@example.com;;',
     ]);
   });
 }

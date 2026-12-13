@@ -19,3 +19,4 @@ Made by `tools/fixtures/generate.py`. Do not edit them by hand: change the gener
 - `expect`: `decode` (must be read), `best-effort` (may be missed, but never read wrong) or `none`.
 - `codes`: the exact content. `bytesHex` is used when the content is not UTF-8.
 - `pixelSha256`: hash of the RGBA pixels, not of the file, because file compression can differ between systems.
+- `payloadType`: only for the group `payload`. The type that `parsePayload` must find.

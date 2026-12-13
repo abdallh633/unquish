@@ -1,0 +1,66 @@
+[
+  { "scheme": "alipay", "app": "Alipay", "description": "Opens the payment app." },
+  { "scheme": "comgooglemaps", "app": "Google Maps", "description": "Opens a place or a route." },
+  { "scheme": "discord", "app": "Discord", "description": "Opens a server or a chat." },
+  { "scheme": "facetime", "app": "FaceTime", "description": "Starts a video call." },
+  { "scheme": "facetime-audio", "app": "FaceTime", "description": "Starts an audio call." },
+  { "scheme": "fb", "app": "Facebook", "description": "Opens a page or a profile." },
+  { "scheme": "fb-messenger", "app": "Messenger", "description": "Opens a chat." },
+  { "scheme": "ftp", "app": "File transfer", "description": "Connects to a file server." },
+  { "scheme": "instagram", "app": "Instagram", "description": "Opens a profile or a post." },
+  {
+    "scheme": "itms-apps",
+    "app": "App Store",
+    "description": "Opens an app page, where the app can be installed."
+  },
+  {
+    "scheme": "itms-services",
+    "app": "iOS app installer",
+    "description": "Installs an app from outside the App Store."
+  },
+  { "scheme": "line", "app": "LINE", "description": "Opens a chat or an account page." },
+  { "scheme": "maps", "app": "Apple Maps", "description": "Opens a place or a route." },
+  {
+    "scheme": "market",
+    "app": "Google Play",
+    "description": "Opens an app page, where the app can be installed."
+  },
+  { "scheme": "ms-excel", "app": "Microsoft Excel", "description": "Opens a spreadsheet." },
+  {
+    "scheme": "ms-settings",
+    "app": "Windows Settings",
+    "description": "Opens a settings page on a Windows computer."
+  },
+  { "scheme": "ms-word", "app": "Microsoft Word", "description": "Opens a document." },
+  {
+    "scheme": "msteams",
+    "app": "Microsoft Teams",
+    "description": "Opens a chat or joins a meeting."
+  },
+  { "scheme": "paypal", "app": "PayPal", "description": "Opens the payment app." },
+  {
+    "scheme": "search-ms",
+    "app": "Windows Search",
+    "description": "Opens a file search on a Windows computer."
+  },
+  { "scheme": "sgnl", "app": "Signal", "description": "Opens a chat or a group invitation." },
+  { "scheme": "skype", "app": "Skype", "description": "Starts a chat or a call." },
+  { "scheme": "slack", "app": "Slack", "description": "Opens a workspace or a channel." },
+  { "scheme": "snapchat", "app": "Snapchat", "description": "Opens a profile or a chat." },
+  { "scheme": "spotify", "app": "Spotify", "description": "Opens music or a playlist." },
+  { "scheme": "steam", "app": "Steam", "description": "Opens a game or a store page." },
+  { "scheme": "tg", "app": "Telegram", "description": "Opens a chat, a group or a bot." },
+  { "scheme": "twitter", "app": "X", "description": "Opens a profile or a post." },
+  { "scheme": "venmo", "app": "Venmo", "description": "Opens the payment app." },
+  { "scheme": "viber", "app": "Viber", "description": "Opens a chat or a call." },
+  { "scheme": "waze", "app": "Waze", "description": "Opens a place or a route." },
+  { "scheme": "weixin", "app": "WeChat", "description": "Opens WeChat." },
+  {
+    "scheme": "whatsapp",
+    "app": "WhatsApp",
+    "description": "Opens a chat, often with a message already written."
+  },
+  { "scheme": "youtube", "app": "YouTube", "description": "Opens a video or a channel." },
+  { "scheme": "zoommtg", "app": "Zoom", "description": "Joins a video meeting." },
+  { "scheme": "zoomus", "app": "Zoom", "description": "Joins a video meeting." }
+]

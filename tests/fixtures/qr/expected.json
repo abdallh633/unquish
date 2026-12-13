@@ -93,6 +93,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "url",
     "pixelSha256": "0b5f01d5ba0386c0d9b83f26bd1930e628c625a6c0b27387efd32735bf741647"
   },
   {
@@ -105,6 +106,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "url",
     "pixelSha256": "5264172d2035010a5d9c65632db8d71e02446627ac98513ffd897790efb2fdf2"
   },
   {
@@ -117,6 +119,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "wifi",
     "pixelSha256": "424e59d6cff4d50b66479319fc52d7058fb457e4f66b2515c7959d85e61c8c4d"
   },
   {
@@ -129,6 +132,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "email",
     "pixelSha256": "7675b254f9fb2a3a9d60d29ce9c02884acbe5f34fb151f67d6271811770400b4"
   },
   {
@@ -141,6 +145,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "sms",
     "pixelSha256": "7caa6e37e2e31eaab0c6b8501e06fc22864c6fb1b44436b288c00a3e2ee85339"
   },
   {
@@ -153,6 +158,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "tel",
     "pixelSha256": "c1995a3b92704b26bd87f8c8a15e29520a25fa30b98e0a8cf85a76000b041a13"
   },
   {
@@ -165,6 +171,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "geo",
     "pixelSha256": "006261f17f11b99366ebd067093c573f408833077e53276dd4e9ff92a677cc89"
   },
   {
@@ -177,6 +184,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "contact",
     "pixelSha256": "19e6250b329c41ae6a67ff090cae17f270df0617d00a46d2803bc13dbfc27902"
   },
   {
@@ -189,6 +197,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "contact",
     "pixelSha256": "8dc67c83621b4ba63f96cc56f6ae7f0489142f52dff8234b6e4ba47bf4b5ee85"
   },
   {
@@ -201,6 +210,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "calendar",
     "pixelSha256": "1338ab67347402a823d0df7f2b36667816cbedf77679b4dedadeb27c4ddbacfb"
   },
   {
@@ -213,6 +223,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "otpauth",
     "pixelSha256": "fb714c595a94813309e5bce3395aa74a9d5d3abf202cc4092a0dfe6da0974560"
   },
   {
@@ -225,6 +236,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "crypto",
     "pixelSha256": "0c5a90ac89db00143d5e23402930b7885b3203b0586aa8a48610ed5a26db9ffb"
   },
   {
@@ -237,6 +249,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "emvco",
     "pixelSha256": "6d6fa37856344cdfa27461272d0cff4fcd9ce8cf01d5d1c03cd7e515dff6506e"
   },
   {
@@ -249,6 +262,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "intent",
     "pixelSha256": "0250bdfcbd6ace10bb45fcc146b81cfec39c238112b92ab168243aa54a0eff7b"
   },
   {
@@ -261,6 +275,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "app-link",
     "pixelSha256": "006b38ae7f131e8d33f89de2b718f81891a1f741ca0c44035cebfc1c032aeccb"
   },
   {
@@ -273,6 +288,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "javascript",
     "pixelSha256": "395a478a86f144da1e7573c279728116eafaf05bcea131ea43298dd0c8383f0b"
   },
   {
@@ -285,6 +301,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "data-uri",
     "pixelSha256": "27dc154cd49895f195f9e3e7b31894b04a41662fd7997b21fff7a5ab4bebe573"
   },
   {
@@ -297,6 +314,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "text",
     "pixelSha256": "791daf683f9184201f7287941238973c3a17764e1dfbe85082b11946d2bdec91"
   },
   {
@@ -309,6 +327,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "text",
     "pixelSha256": "222d583e06034699d77e834a31639401db1692481733727239f801fb851c5af7"
   },
   {
@@ -321,6 +340,7 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "url",
     "pixelSha256": "56ac98a78c78c8a0e984e9d571c63028ed33a06e769868fd1dfece4ee3544e29"
   },
   {
@@ -333,7 +353,242 @@
         "bytesHex": null
       }
     ],
+    "payloadType": "url",
     "pixelSha256": "dc17255f2e3d4f23c0c5c6b27d64954441d207eb8692ed8c6c4b8e7a23607a5c"
+  },
+  {
+    "file": "payload/matmsg.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "MATMSG:TO:help@example.com;SUB:Parking fine;BODY:See https://pay.example/1;;",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "email",
+    "pixelSha256": "5daccda768bd63d7e870b7dc237856262a1ab8c8fe5eb1c8dbc65c7a004155fc"
+  },
+  {
+    "file": "payload/sms-body.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "sms:+15550100?body=PARK%2012",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "sms",
+    "pixelSha256": "8a7894f29f30166ac386770648db72981b44d16919920a6cf1d5db6bdf30151f"
+  },
+  {
+    "file": "payload/tel-ussd.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "tel:**21*15550100%23",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "tel",
+    "pixelSha256": "d5e94a9dfb4197ec649c85a1ef9d91c2c880cef1510451c682bda3f86e6de28a"
+  },
+  {
+    "file": "payload/geo-label.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "geo:0,0?q=48.8584,2.2945(Northwind%20Parking)",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "geo",
+    "pixelSha256": "53eaaeda45566bd7b45d5acf41740c1cf2e6db193ea7a28a8ca67944cabc1eed"
+  },
+  {
+    "file": "payload/bookmark.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "MEBKM:TITLE:Menu;URL:https\\://shop.example/menu;;",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "bookmark",
+    "pixelSha256": "61144f86c6804e9ff8ea062b28e941c2fe786caf66f78fdd1dfb6b5709332740"
+  },
+  {
+    "file": "payload/vcard-21-qp.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "BEGIN:VCARD\r\nVERSION:2.1\r\nN;CHARSET=UTF-8;ENCODING=QUOTED-PRINTABLE:M=C3=BCller;J=C3=B6rg\r\nTEL;CELL:+15550101\r\nEND:VCARD",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "contact",
+    "pixelSha256": "01b71b45f50c92de012fefb0cfebd7b878e96baf69074962182543a74751de9a"
+  },
+  {
+    "file": "payload/vcard-photo-url.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "BEGIN:VCARD\r\nVERSION:3.0\r\nFN:Alex Doe\r\nPHOTO;VALUE=URI:https://photos.example/alex.jpg\r\nEND:VCARD",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "contact",
+    "pixelSha256": "eb9b959b30996300d89d76b5a7ad3b4e15de04e79a17364853f23ae5328cea67"
+  },
+  {
+    "file": "payload/ical-attach.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\nSUMMARY:Invoice due\r\nDTSTART;TZID=Europe/Berlin:20300115T090000\r\nATTACH:https://files.example/invoice.pdf\r\nEND:VEVENT\r\nEND:VCALENDAR",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "calendar",
+    "pixelSha256": "31317770a3f5243e2197703650e6a980b3aead95e328ef11268b1910180c3f0a"
+  },
+  {
+    "file": "payload/otpauth-migration.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "otpauth-migration://offline?data=Ci4KEW5vdC1hLXJlYWwtc2VjcmV0EhBkZW1vQGV4YW1wbGUuY29tGgdFeGFtcGxlChoKCWFsc28tZmFrZRIEdGVzdBoHRXhhbXBsZRAB",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "otpauth",
+    "pixelSha256": "6068e235e545846c16c432c1b57a0fbdb69968b75895b16446996ac04d9d5cdf"
+  },
+  {
+    "file": "payload/ethereum-transfer.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "ethereum:0x1111111111111111111111111111111111111111@1/transfer?address=0x2222222222222222222222222222222222222222&uint256=5000000",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "crypto",
+    "pixelSha256": "1e971b8622ee5cf91ff48f37717bc01c73bf4f38820b6e866805b7acb0162a42"
+  },
+  {
+    "file": "payload/lightning.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "lightning:lnbc2500u1fakefakefakefakefakefakefakefakefakefakefakefake",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "crypto",
+    "pixelSha256": "c06e819d9965354a8b40c8015fb1a833e90c9db89c4d2a5b93a21804635a8c96"
+  },
+  {
+    "file": "payload/upi.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "upi://pay?pa=northwind@examplebank&pn=Northwind%20Parking&am=45.50&cu=INR&tn=Zone%2012",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "upi",
+    "pixelSha256": "1a2d942eab86c1ffc689e3fcce30ebd089ebdb205590fed872ac70d7e7579f66"
+  },
+  {
+    "file": "payload/emvco-wrong-crc.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "00020101021126340017example.northwind010900012345652047523530397854049.505802XX5917Northwind Parking6012Exampleville63041D18",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "emvco",
+    "pixelSha256": "920877e36385c401d19e8903a7e9657c1d1cea0e4f297f41ff26f414ed2550fe"
+  },
+  {
+    "file": "payload/epc.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "BCD\n002\n1\nSCT\n\nNorthwind Parking\nDE89370400440532013000\nEUR12.30\n\n\nZone 12",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "epc",
+    "pixelSha256": "a00e0e266d8e537f2f876796ed71708aed0d320c16a6b7ca8cd0ebb9f695a909"
+  },
+  {
+    "file": "payload/epc-wrong-iban.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "BCD\n002\n1\nSCT\n\nNorthwind Parking\nDE89370400440532013001\nEUR12.30\n\n\nZone 12",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "epc",
+    "pixelSha256": "4047012968603ac638858f3ab355f054765b4ae9b96a536b8708842a17e1ddd6"
+  },
+  {
+    "file": "payload/javascript-obfuscated.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": " JaVa\tScr\nipt:alert(1)",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "javascript",
+    "pixelSha256": "651a1ce60fd427117a7b89ec385da9c62c0c88b64a09d8be46494bc88f3eed1f"
+  },
+  {
+    "file": "payload/text-bidi.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "Invoice ‮fdp.exe‬ from Example Bank",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "text",
+    "pixelSha256": "714c94b59693255c02be3c985e1ca189979c8992cd9171cf50e5f66f132c392b"
+  },
+  {
+    "file": "payload/wifi-escaped.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "WIFI:T:WPA;S:Caf\\;e \\\"Northwind\\\";P:not\\:real;;",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "wifi",
+    "pixelSha256": "48bbbef76de4168e0ef086904335420e84e14afcd2063b82620cf6495aeb8663"
   },
   {
     "file": "binary/not-utf8.png",

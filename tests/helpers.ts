@@ -3,6 +3,7 @@ import jpeg from 'jpeg-js';
 import { PNG } from 'pngjs';
 import { prepareZXingModule } from 'zxing-wasm/reader';
 import type { PixelImage } from '../src/core/decode/types.ts';
+import type { PayloadType } from '../src/core/payload/types.ts';
 
 export const FIXTURES = 'tests/fixtures/qr';
 
@@ -12,6 +13,8 @@ export interface Expected {
   expect: 'decode' | 'best-effort' | 'none';
   /** `bytesHex` is set for content that is not UTF-8, `text` for all other content. */
   codes: { text: string | null; bytesHex: string | null }[];
+  /** Only in the group 'payload'. */
+  payloadType?: PayloadType;
   pixelSha256: string;
 }
 
@@ -39,3 +42,10 @@ export function prepareDecoder() {
     fireImmediately: true,
   });
 }
+
+/** A decoded code with this text, for tests that do not need an image. */
+export const textCode = (text: string) => ({
+  text,
+  bytes: new TextEncoder().encode(text),
+  isBinary: false,
+});

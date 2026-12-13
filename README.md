@@ -4,7 +4,7 @@
 
 Check a QR code before you open it: see what it contains, where it goes and how risky it looks.
 
-**Work in progress.** It can read QR codes from a photo (upload, drag and drop, or paste) and show what is in them. The risk check and camera scanning come later.
+**Work in progress.** It can read QR codes from a photo (upload, drag and drop, or paste) and explain what is in them: links, Wi-Fi, contacts, events, payments, login secrets and more. The risk check and camera scanning come later.
 
 ## Privacy
 

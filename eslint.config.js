@@ -1,5 +1,6 @@
 import js from '@eslint/js';
 import prettier from 'eslint-config-prettier';
+import * as regexp from 'eslint-plugin-regexp';
 import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
@@ -65,6 +66,9 @@ export default tseslint.config(
     ],
   },
   js.configs.recommended,
+  // A slow regular expression on attacker-controlled text can freeze the page.
+  regexp.configs['flat/recommended'],
+  { rules: { 'regexp/no-super-linear-backtracking': 'error' } },
   {
     files: ['**/*.ts'],
     extends: [tseslint.configs.strictTypeChecked],

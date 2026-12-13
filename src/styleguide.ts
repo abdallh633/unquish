@@ -87,7 +87,7 @@ function panel(theme: 'light' | 'dark') {
       'Other',
       tokenList(
         shared,
-        Object.keys(shared).filter((name) => !/^--(font|fs|space|radius|shadow)/.test(name)),
+        Object.keys(shared).filter((name) => !/^--(?:font|fs|space|radius|shadow)/.test(name)),
         '',
       ),
     ),

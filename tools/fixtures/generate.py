@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 import segno
 from PIL import Image
-from payloads import LONG_URL, PARKING, PAYLOADS, SHOP, STICKER
+from payloads import LONG_URL, PARKING, PAYLOADS, SHOP, STICKER, payload_type
 
 ROOT = Path(__file__).resolve().parents[2]
 OUTPUT = ROOT / "tests" / "fixtures" / "qr"
@@ -164,6 +164,7 @@ class Fixture:
     expect: str = "decode"
     codes: tuple[str | bytes, ...] = ()
     jpeg_quality: int | None = None
+    payload_type: str | None = None
 
     @property
     def file(self) -> str:
@@ -204,6 +205,7 @@ def fixtures() -> list[Fixture]:
                 f"payload/{name}",
                 lambda content=content: qr(content, ecc="l" if len(content) > 500 else "m", scale=4),
                 codes=(content,),
+                payload_type=payload_type(name),
             )
             for name, content in PAYLOADS.items()
         ),
@@ -278,6 +280,7 @@ def generate(folder: Path) -> list[dict]:
                 "group": fixture.name.split("/")[0],
                 "expect": fixture.expect,
                 "codes": [answer(content) for content in fixture.codes],
+                **({"payloadType": fixture.payload_type} if fixture.payload_type else {}),
                 "pixelSha256": pixel_hash(path),
             }
         )

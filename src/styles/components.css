@@ -26,6 +26,11 @@
   font-size: var(--fs-sm);
 }
 
+.button[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .button-primary {
   border-color: var(--accent);
   background: var(--accent);
@@ -121,4 +126,63 @@
   font-family: var(--font-mono);
   font-size: var(--fs-sm);
   overflow-wrap: anywhere;
+  /* Text from right to left may not change the order of what is around it. */
+  unicode-bidi: isolate;
+}
+
+/* Stands for a character that nobody can see. */
+.hidden-character {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding: 0 var(--space-1);
+  border: 1px solid var(--sev-caution);
+  border-radius: var(--radius-sm);
+  background: var(--sev-caution-bg);
+  color: var(--sev-caution);
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+}
+
+.key-values {
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+
+.key-values > div {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: var(--space-4);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.key-values > div:last-child {
+  border-bottom: 0;
+}
+
+.key-values dt {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.key-values dd {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-width: 0;
+  margin: 0;
+}
+
+.key-values dd > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  unicode-bidi: isolate;
+}
+
+.key-value-code {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
 }

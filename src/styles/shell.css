@@ -172,6 +172,7 @@
     display: grid;
     grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
     column-gap: var(--space-12);
+    align-items: start;
   }
 
   .page h1 {
@@ -186,12 +187,12 @@
     margin-top: var(--space-1);
   }
 
-  .result dl {
+  .result-preview dl {
     margin-top: var(--space-6);
     border-top: 1px solid var(--border);
   }
 
-  .result dl > div {
+  .result-preview dl > div {
     display: grid;
     grid-template-columns: 9rem 1fr;
     gap: var(--space-4);
@@ -199,11 +200,11 @@
     border-bottom: 1px solid var(--border);
   }
 
-  .result dt {
+  .result-preview dt {
     font-weight: 500;
   }
 
-  .result dd {
+  .result-preview dd {
     color: var(--text-muted);
   }
 }

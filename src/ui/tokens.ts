@@ -7,7 +7,7 @@ export function parseTokens(css: string) {
     if (from < 0) throw new Error(`tokens.css has no block that starts with: ${start}`);
     const body = css.slice(from + start.length, css.indexOf('}', from));
     return Object.fromEntries(
-      [...body.matchAll(/(--[\w-]+):\s*([^;]+);/g)].map(([, name = '', value = '']) => [
+      [...body.matchAll(/(--[\w-]+):([^;]+);/g)].map(([, name = '', value = '']) => [
         name,
         value.trim(),
       ]),
