@@ -18,6 +18,11 @@ describe('CSP', () => {
     expect(csp).toContain("connect-src 'self';");
   });
 
+  it('allows one Trusted Types policy', () => {
+    expect(csp).toContain('; trusted-types unquish-worker;');
+    expect(csp).not.toContain("'allow-duplicates'");
+  });
+
   it('serialises directives without a value', () => {
     expect(serializeCsp({ 'img-src': ["'self'", 'blob:'], 'upgrade-insecure-requests': [] })).toBe(
       "img-src 'self' blob:; upgrade-insecure-requests",

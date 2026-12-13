@@ -1,4 +1,7 @@
 dist/
+.venv/
+# Written by the Python generator.
+tests/fixtures/qr/expected.json
 coverage/
 node_modules/
 package-lock.json

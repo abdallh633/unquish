@@ -9,7 +9,7 @@ test('home page loads', async ({ page }) => {
   await expect(page).toHaveTitle(new RegExp(site.name));
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(site.tagline);
   await expect(page.getByRole('button', { name: 'Scan with camera' })).toBeDisabled();
-  await expect(page.getByRole('button', { name: 'Upload photo' })).toBeDisabled();
+  await expect(page.getByRole('button', { name: 'Upload photo' })).toBeEnabled();
   await expect(page.getByRole('link', { name: /GitHub/ })).toHaveAttribute('href', site.repo);
 });
 
@@ -74,4 +74,13 @@ test('theme toggle switches and is remembered', async ({ page }) => {
   await expect(html).toHaveAttribute('data-theme', 'light');
   await page.emulateMedia({ colorScheme: 'dark' });
   await expect(html).toHaveAttribute('data-theme', 'dark');
+});
+
+test('without JavaScript there is no theme button that does nothing', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  await page.goto('/');
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await expect(page.locator('#theme-toggle')).toBeHidden();
+  await context.close();
 });

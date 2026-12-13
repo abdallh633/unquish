@@ -19,52 +19,58 @@
         class="icon-button"
         type="button"
         aria-label="Switch theme"
+        hidden
       ></button>
     </header>
 
-    <main class="page">
+    <main class="page" data-state="empty">
       <h1>{{site.tagline}}</h1>
 
       <section class="scanner" aria-label="Scanner">
-        <div class="viewfinder">
-          <div class="viewfinder-frame">
+        <button id="drop-zone" class="viewfinder" type="button" disabled>
+          <span class="viewfinder-frame">
             <svg class="viewfinder-corners" viewBox="0 0 100 100" aria-hidden="true">
               <path
                 d="M1 15V7a6 6 0 0 1 6-6h8M85 1h8a6 6 0 0 1 6 6v8M99 85v8a6 6 0 0 1-6 6h-8M15 99H7a6 6 0 0 1-6-6v-8"
               />
             </svg>
-            <p class="viewfinder-title">Camera is off</p>
-            <p class="note">The QR code goes inside this frame.</p>
-          </div>
-        </div>
+            <span class="viewfinder-title">Choose a photo</span>
+            <span class="note">You can also drop a photo here or paste it.</span>
+          </span>
+        </button>
         <div class="actions">
-          <button class="button button-primary" type="button" disabled aria-describedby="soon">
+          <button class="button" type="button" disabled aria-describedby="soon">
             {{icon:camera}} Scan with camera
           </button>
-          <button class="button" type="button" disabled aria-describedby="soon">
+          <button id="upload" class="button button-primary" type="button" disabled>
             {{icon:image-up}} Upload photo
           </button>
-          <p id="soon" class="note">Coming soon. Scanning does not work yet.</p>
+          <p id="soon" class="note">Camera scanning is coming soon.</p>
         </div>
+        <input id="file-input" type="file" accept="image/*" hidden />
       </section>
 
       <section class="result" aria-labelledby="result-title">
         <h2 id="result-title">Result</h2>
-        <p class="note">No code checked yet. This is what you will see here:</p>
-        <dl>
-          <div>
-            <dt>What it is</dt>
-            <dd>A web link, a Wi-Fi login, a contact, a payment or plain text.</dd>
-          </div>
-          <div>
-            <dt>Where it goes</dt>
-            <dd>The full address, with the real website name marked.</dd>
-          </div>
-          <div>
-            <dt>What we found</dt>
-            <dd>Anything that looks wrong, explained in plain English.</dd>
-          </div>
-        </dl>
+        <p id="status" class="status" role="status"></p>
+        <div id="codes"></div>
+        <div class="result-preview">
+          <p class="note">No code checked yet. This is what you will see here:</p>
+          <dl>
+            <div>
+              <dt>What it is</dt>
+              <dd>A web link, a Wi-Fi login, a contact, a payment or plain text.</dd>
+            </div>
+            <div>
+              <dt>Where it goes</dt>
+              <dd>The full address, with the real website name marked.</dd>
+            </div>
+            <div>
+              <dt>What we found</dt>
+              <dd>Anything that looks wrong, explained in plain English.</dd>
+            </div>
+          </dl>
+        </div>
       </section>
     </main>
 
@@ -74,5 +80,6 @@
       </p>
       <a href="{{site.repo}}" rel="noreferrer">Source code on GitHub</a>
     </footer>
+    <div id="toast" class="toast" role="status"></div>
   </body>
 </html>

@@ -37,6 +37,8 @@ export function initThemeToggle(button: HTMLButtonElement): void {
   });
   systemDark.addEventListener('change', apply);
   apply();
+  // Hidden in the HTML, because it does nothing without JavaScript.
+  button.hidden = false;
 }
 
 // Storage throws when the browser blocks it. The theme then only lasts for this visit.

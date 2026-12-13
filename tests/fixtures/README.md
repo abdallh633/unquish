@@ -1,3 +1,3 @@
 # tests/fixtures
 
-Generated QR code images and `expected.json` (Step 02).
+`qr/` holds the QR code test images. See [qr/README.md](qr/README.md).

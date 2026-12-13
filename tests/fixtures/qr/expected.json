@@ -1,0 +1,677 @@
+[
+  {
+    "file": "clean/v1-ecc-l.png",
+    "group": "clean",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "example.com",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "87b7a016727482fdc1eca56d9a458e334cc5b61fc0e79bfd79efff97f5992bee"
+  },
+  {
+    "file": "clean/url-ecc-l.png",
+    "group": "clean",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "0ab32ca825dd85f4b7cbd0eaf7dc6d14c6a0813a2b43d6c3630882074e6248f8"
+  },
+  {
+    "file": "clean/url-ecc-m.png",
+    "group": "clean",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "0c715a17ca0448141fac1c58a3dea6b50d633692736b7ed721df60d78bc4a990"
+  },
+  {
+    "file": "clean/url-ecc-q.png",
+    "group": "clean",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "b4e8a79a95023b884145e5196310f3c0a34463ae83939600cd6fdbbc1bf698e5"
+  },
+  {
+    "file": "clean/url-ecc-h.png",
+    "group": "clean",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "2f80a21eb79323e3623d5eb1cc4e74bc86c658984b828a0f3824b40556f2b406"
+  },
+  {
+    "file": "clean/v20-ecc-h.png",
+    "group": "clean",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "89ab6a88eb17d49b9b62e1f8851ac178647944f203edaac3f5c50a66843bcaca"
+  },
+  {
+    "file": "clean/v40-ecc-l.png",
+    "group": "clean",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "dba2819b419a6cb89991ee8a7138c57b69ac8af285665c6ac874ea5afab5da1c"
+  },
+  {
+    "file": "payload/url-https.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://pay.northwind-parking.example/zone/12",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "0b5f01d5ba0386c0d9b83f26bd1930e628c625a6c0b27387efd32735bf741647"
+  },
+  {
+    "file": "payload/url-http.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "http://example.com/login",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "5264172d2035010a5d9c65632db8d71e02446627ac98513ffd897790efb2fdf2"
+  },
+  {
+    "file": "payload/wifi.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "WIFI:T:WPA;S:Northwind Guest;P:not-a-real-password;H:false;;",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "424e59d6cff4d50b66479319fc52d7058fb457e4f66b2515c7959d85e61c8c4d"
+  },
+  {
+    "file": "payload/mailto.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "mailto:help@example.com?subject=Parking%20fine&body=Hello",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "7675b254f9fb2a3a9d60d29ce9c02884acbe5f34fb151f67d6271811770400b4"
+  },
+  {
+    "file": "payload/sms.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "SMSTO:+15550100:PARK 12",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "7caa6e37e2e31eaab0c6b8501e06fc22864c6fb1b44436b288c00a3e2ee85339"
+  },
+  {
+    "file": "payload/tel.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "tel:+15550100",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "c1995a3b92704b26bd87f8c8a15e29520a25fa30b98e0a8cf85a76000b041a13"
+  },
+  {
+    "file": "payload/geo.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "geo:48.8584,2.2945?q=Meeting%20point",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "006261f17f11b99366ebd067093c573f408833077e53276dd4e9ff92a677cc89"
+  },
+  {
+    "file": "payload/vcard.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Doe;Alex\r\nFN:Alex Doe\r\nORG:Example Bank\r\nTEL:+15550101\r\nEMAIL:alex@example.com\r\nEND:VCARD",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "19e6250b329c41ae6a67ff090cae17f270df0617d00a46d2803bc13dbfc27902"
+  },
+  {
+    "file": "payload/mecard.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "MECARD:N:Doe,Alex;TEL:+15550101;EMAIL:alex@example.com;;",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "8dc67c83621b4ba63f96cc56f6ae7f0489142f52dff8234b6e4ba47bf4b5ee85"
+  },
+  {
+    "file": "payload/ical.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "BEGIN:VEVENT\r\nSUMMARY:Example Bank meeting\r\nDTSTART:20300115T090000Z\r\nDTEND:20300115T100000Z\r\nLOCATION:Room 4\r\nEND:VEVENT",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "1338ab67347402a823d0df7f2b36667816cbedf77679b4dedadeb27c4ddbacfb"
+  },
+  {
+    "file": "payload/otpauth.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "otpauth://totp/Example:demo@example.com?secret=JBSWY3DPEHPK3PXP&issuer=Example",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "fb714c595a94813309e5bce3395aa74a9d5d3abf202cc4092a0dfe6da0974560"
+  },
+  {
+    "file": "payload/bitcoin.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "bitcoin:bc1qexampleexampleexampleexampleexample00?amount=0.001",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "0c5a90ac89db00143d5e23402930b7885b3203b0586aa8a48610ed5a26db9ffb"
+  },
+  {
+    "file": "payload/emvco.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "00020101021126340017example.northwind010900012345652047523530397854044.505802XX5917Northwind Parking6012Exampleville63041D18",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "6d6fa37856344cdfa27461272d0cff4fcd9ce8cf01d5d1c03cd7e515dff6506e"
+  },
+  {
+    "file": "payload/intent.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "intent://scan/#Intent;scheme=example;package=com.example.app;end",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "0250bdfcbd6ace10bb45fcc146b81cfec39c238112b92ab168243aa54a0eff7b"
+  },
+  {
+    "file": "payload/app-link.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "exampleapp://open/payment?id=42",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "006b38ae7f131e8d33f89de2b718f81891a1f741ca0c44035cebfc1c032aeccb"
+  },
+  {
+    "file": "payload/javascript.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "javascript:alert(1)",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "395a478a86f144da1e7573c279728116eafaf05bcea131ea43298dd0c8383f0b"
+  },
+  {
+    "file": "payload/data-uri.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "data:text/html,<script>alert(1)</script>",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "27dc154cd49895f195f9e3e7b31894b04a41662fd7997b21fff7a5ab4bebe573"
+  },
+  {
+    "file": "payload/text.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "Table 7. Ask our staff for the menu.",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "791daf683f9184201f7287941238973c3a17764e1dfbe85082b11946d2bdec91"
+  },
+  {
+    "file": "payload/text-unicode.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "Привет, 世界! مرحبا, καλημέρα, naïve café",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "222d583e06034699d77e834a31639401db1692481733727239f801fb851c5af7"
+  },
+  {
+    "file": "payload/url-lookalike.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://paymeter-c1ty.test/pay",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "56ac98a78c78c8a0e984e9d571c63028ed33a06e769868fd1dfece4ee3544e29"
+  },
+  {
+    "file": "payload/url-long.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://www.example.com/track?p000=value00000&p001=value07919&p002=value15838&p003=value23757&p004=value31676&p005=value39595&p006=value47514&p007=value55433&p008=value63352&p009=value71271&p010=value79190&p011=value87109&p012=value95028&p013=value02947&p014=value10866&p015=value18785&p016=value26704&p017=value34623&p018=value42542&p019=value50461&p020=value58380&p021=value66299&p022=value74218&p023=value82137&p024=value90056&p025=value97975&p026=value05894&p027=value13813&p028=value21732&p029=value29651&p030=value37570&p031=value45489&p032=value53408&p033=value61327&p034=value69246&p035=value77165&p036=value85084&p037=value93003&p038=value00922&p039=value08841&p040=value16760&p041=value24679&p042=value32598&p043=value40517&p044=value48436&p045=value56355&p046=value64274&p047=value72193&p048=value80112&p049=value88031&p050=value95950&p051=value03869&p052=value11788&p053=value19707&p054=value27626&p055=value35545&p056=value43464&p057=value51383&p058=value59302&p059=value67221&p060=value75140&p061=value83059&p062=value90978&p063=value98897&p064=value06816&p065=value14735&p066=value22654&p067=value30573&p068=value38492&p069=value46411&p070=value54330&p071=value62249&p072=value70168&p073=value78087&p074=value86006&p075=value93925&p076=value01844&p077=value09763&p078=value17682&p079=value25601&p080=value33520&p081=value41439&p082=value49358&p083=value57277&p084=value65196&p085=value73115&p086=value81034&p087=value88953&p088=value96872&p089=value04791&p090=value12710&p091=value20629",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "dc17255f2e3d4f23c0c5c6b27d64954441d207eb8692ed8c6c4b8e7a23607a5c"
+  },
+  {
+    "file": "binary/not-utf8.png",
+    "group": "binary",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": null,
+        "bytesHex": "00fffe8001c328a0a19f1002"
+      }
+    ],
+    "pixelSha256": "de1ffb296b96a5ce8969514ae378aee27d540c87c7514e12437f6b8beec3a99a"
+  },
+  {
+    "file": "binary/latin1-text.png",
+    "group": "binary",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": null,
+        "bytesHex": "436166e9204e6f72746877696e642c2053747261df652035"
+      }
+    ],
+    "pixelSha256": "1e7d5e133b4b2e7357753e3f4c064c6b399fe43f20b533ecd3668b8826c293b5"
+  },
+  {
+    "file": "geometry/rot15.png",
+    "group": "geometry",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "08f7771b246512a8d398d3da90bb45edc4726934933bc08565e04629f9fb21f2"
+  },
+  {
+    "file": "geometry/rot45.png",
+    "group": "geometry",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "d9838567283420d8ffe88fe78cb7a67ea8b3b1d64a5c0ef0d3241d01ca14d7d5"
+  },
+  {
+    "file": "geometry/rot90.png",
+    "group": "geometry",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "45298643ac9b1ed09887a90061b7b9fc065f805797cda63826ce318ebbcd7ae7"
+  },
+  {
+    "file": "geometry/rot180.png",
+    "group": "geometry",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "f8bedc5bbee7c87bf3d20570d0d09d49b382847a4fa0ca2131f8f2ad89133f3c"
+  },
+  {
+    "file": "geometry/perspective.png",
+    "group": "geometry",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "30c411366fb15812ad58517e4fa2d2ff1d34b68e56cfc571a5ff52a1f76ced67"
+  },
+  {
+    "file": "geometry/mirrored.png",
+    "group": "geometry",
+    "expect": "best-effort",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "53380bbf2c9874a8c2b9bbd5ccbba863c390e20d32e00f3a48d0dbef9e55e6a8"
+  },
+  {
+    "file": "quality/blur-light.png",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "9dea0984a98fd4bc9f71460033dcc3d7d14d0a77a97b406751f2086ae2004fe1"
+  },
+  {
+    "file": "quality/blur-strong.png",
+    "group": "quality",
+    "expect": "best-effort",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "e913cbb4fbc96890abbb818ecd45f3613cd34051297e29faa0bb647c011754fe"
+  },
+  {
+    "file": "quality/low-contrast.png",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "e556fa468666a18c1d18b9d2557f517893aad844ff02ad891e484112bc4085d4"
+  },
+  {
+    "file": "quality/uneven-light.png",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "bdb2f72df6583c726372a6c0a811f8b0cd9cae499de9f3b5aba44f8e54d31b95"
+  },
+  {
+    "file": "quality/noise.png",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "fab75375a4e45bd24d2359bab3c9a067355ca8250872f8c76aed6f3ddd712ff0"
+  },
+  {
+    "file": "quality/jpeg-30.jpg",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "964deb058d644b076a979ff7a8753910b54cb01882e334a666a2b753445c7a3a"
+  },
+  {
+    "file": "quality/tiny-58px.png",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "example.com",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "a94ab424e93ed3cfede23243d60335bd1a4765b40776d9f6299ef48d751d6a58"
+  },
+  {
+    "file": "quality/tiny-60px-soft.png",
+    "group": "quality",
+    "expect": "best-effort",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "780294f312a74312e674a7a49d18caa385d5be791b0a20f4c3baff7c95f7d9f6"
+  },
+  {
+    "file": "quality/huge-4000px.png",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "1e9c634aa9e6052915d5d4f1934bd95f4c2cc727c570f9722071c16a13e0c66f"
+  },
+  {
+    "file": "quality/huge-small-code.png",
+    "group": "quality",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "8d534358ce1194baccb7fdad7ecfcc536fff4fbb51b921d2db2484908ef1e557"
+  },
+  {
+    "file": "inverted/url.png",
+    "group": "inverted",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "97ba5d15349096b270bb6fa09738f5fd9e67b16451d6f7a484ba02f1370be5c4"
+  },
+  {
+    "file": "inverted/soft.png",
+    "group": "inverted",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "7308dc4b549d4f1dd86cf165977c94581eb600b5af228481c5b6f80263b648ac"
+  },
+  {
+    "file": "damaged/ecc-h-10-percent.png",
+    "group": "damaged",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "3ea2ba6017e4888bd5bfe40450e038d0062584469ba7888788376fdfb3d34717"
+  },
+  {
+    "file": "damaged/half-covered.png",
+    "group": "damaged",
+    "expect": "none",
+    "codes": [],
+    "pixelSha256": "af248aa5343fdaf8f68e39236d39cb0f4f90efa75b13ab996db328a5242efcf5"
+  },
+  {
+    "file": "multiple/two.png",
+    "group": "multiple",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      },
+      {
+        "text": "tel:+15550100",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "5c5d6f0c00238238e14324ef85b647477a6a28713f7fc44745d60068166a454e"
+  },
+  {
+    "file": "multiple/three.png",
+    "group": "multiple",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      },
+      {
+        "text": "WIFI:T:WPA;S:Northwind Guest;P:not-a-real-password;H:false;;",
+        "bytesHex": null
+      },
+      {
+        "text": "Table 7. Ask our staff for the menu.",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "da56a0a297684a1fbfe02328b97ebcd2f8482521755063eae6a4bf36112875cc"
+  },
+  {
+    "file": "multiple/sticker.png",
+    "group": "multiple",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://pay.northwind-parking.example/zone/12",
+        "bytesHex": null
+      },
+      {
+        "text": "https://northwind-parking.pay-now.test/zone/12",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "3b3f46f45799370e19a2ea181617d366b9b0925e392fcbe13902bb7c812bb126"
+  },
+  {
+    "file": "not-qr/blank.png",
+    "group": "not-qr",
+    "expect": "none",
+    "codes": [],
+    "pixelSha256": "6f689f11a9a4fe7a0d0bde03833e2129c8eef8aec06a000aa75cd5cc0ec385b0"
+  },
+  {
+    "file": "not-qr/noise.png",
+    "group": "not-qr",
+    "expect": "none",
+    "codes": [],
+    "pixelSha256": "0af660fbfc607628c74e71be53f1c925e5aca500fdea56e59c1cb4497f14e684"
+  },
+  {
+    "file": "not-qr/barcode-stripes.png",
+    "group": "not-qr",
+    "expect": "none",
+    "codes": [],
+    "pixelSha256": "895bce8a67bcecab9ea9cff84d399e73883406cc053ba01083234ab62e9d87ca"
+  },
+  {
+    "file": "not-qr/photo-like.png",
+    "group": "not-qr",
+    "expect": "none",
+    "codes": [],
+    "pixelSha256": "c55a8440838b69a6b62e2188ac0453bbca23ddc9b9cb7bc78f6c042fb4870229"
+  }
+]

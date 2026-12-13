@@ -4,7 +4,7 @@
 
 Check a QR code before you open it: see what it contains, where it goes and how risky it looks.
 
-**Work in progress.** The scanner does not work yet.
+**Work in progress.** It can read QR codes from a photo (upload, drag and drop, or paste) and show what is in them. The risk check and camera scanning come later.
 
 ## Privacy
 
@@ -20,6 +20,8 @@ npm run dev
 ```
 
 `npm run check` runs the type check, lint, format check, unit tests and build. `npm run test:e2e` runs the browser tests (first time: `npx playwright install chromium`).
+
+The QR test images are in `tests/fixtures/qr`. `npm run fixtures` makes them again (needs Python 3.12).
 
 ## Licence
 

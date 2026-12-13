@@ -35,6 +35,7 @@ HTML pages use `{{site.name}}` and `{{icon:camera}}` placeholders, filled in by 
 - `src/core/**` is pure: no DOM, no network, no storage, no hidden clock. ESLint checks this.
 - Decoded text is **attacker-controlled**. Never `innerHTML` or similar, never `eval`. Use `textContent` and DOM methods. Show it in mono, never cut it off silently.
 - The CSP is strict. No inline scripts, no `<style>`, no `style="…"` attributes. Loosen a directive only for a proven need, and write down why in the report.
+- Only `src/ui/trusted-types.ts` may create Trusted Types policies or workers. Never add `createHTML`/`createScript`.
 - No emoji in the UI. Icons are Lucide only, through `icon()` in `src/ui/icons.ts`. Fonts are self-hosted.
 - Examples and tests use fictional companies and reserved domains (`example.com`, `.test`, `.example`). Real brands appear only as the thing being detected.
 - No invented statistics in any text.
@@ -44,7 +45,7 @@ HTML pages use `{{site.name}}` and `{{icon:camera}}` placeholders, filled in by 
 
 - `npm run check` and `npm run test:e2e` must pass before the report is written.
 - Test in a real browser (Playwright Chromium), not only in Node. Import `test` from `tests/e2e/fixtures.ts`, so the guard runs in every test.
-- Check package versions and licences with `npm view`. Do not guess. Permissive licences only for anything that ships to visitors.
+- Check package versions and licences with `npm view`. Do not guess. Shipped code: MIT, ISC, Apache-2.0, BSD, OFL (fonts) only. Dev-only tools may also be MPL-2.0. Anything else: ask first.
 
 ## Secrets
 

@@ -83,6 +83,10 @@
   stroke-width: 1.2;
 }
 
+.viewfinder-frame .note {
+  text-wrap: balance;
+}
+
 .viewfinder-title {
   font-weight: 500;
 }
@@ -99,6 +103,10 @@
 
 .actions .note {
   justify-self: center;
+}
+
+.result h2 {
+  font-size: var(--fs-lg);
 }
 
 /* The result is a bottom sheet on phones (Step 06), so the empty panel is desktop only. */
@@ -174,11 +182,7 @@
     display: block;
   }
 
-  .result h2 {
-    font-size: var(--fs-lg);
-  }
-
-  .result > .note {
+  .result-preview > .note {
     margin-top: var(--space-1);
   }
 

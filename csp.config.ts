@@ -1,3 +1,5 @@
+import { site } from './site.config.ts';
+
 /**
  * The only place with the Content Security Policy and the other security headers.
  * `vite preview` sends them, so the e2e tests run with the real policy. Step 07 writes them
@@ -23,7 +25,8 @@ export const cspDirectives: CspDirectives = {
   'frame-ancestors': ["'none'"],
   'object-src': ["'none'"],
   'require-trusted-types-for': ["'script'"],
-  'trusted-types': ["'none'"],
+  // Only src/ui/trusted-types.ts creates this policy. It can only approve our own worker file.
+  'trusted-types': [site.trustedTypesPolicy],
   'upgrade-insecure-requests': [],
 };
 

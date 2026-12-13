@@ -1,4 +1,4 @@
-import './main.ts';
+import './shell.ts';
 import './styles/styleguide.css';
 import tokensCss from './styles/tokens.css?raw';
 import { el } from './ui/dom.ts';

@@ -41,8 +41,29 @@ const NOT_IN_CORE = [
   'EventSource',
 ];
 
+// Under Trusted Types only one policy exists, and it only approves our own worker files.
+const onlyInTrustedTypes = (selector) => ({
+  selector,
+  message: 'Only src/ui/trusted-types.ts may create workers and Trusted Types policies.',
+});
+const WORKER_RULES = [
+  onlyInTrustedTypes('NewExpression[callee.name=/^(Shared)?Worker$/]'),
+  onlyInTrustedTypes('NewExpression[callee.property.name=/^(Shared)?Worker$/]'),
+  onlyInTrustedTypes("CallExpression[callee.property.name='createPolicy']"),
+];
+
 export default tseslint.config(
-  { ignores: ['dist/', 'coverage/', 'playwright-report/', 'test-results/', 'private/', 'notes/'] },
+  {
+    ignores: [
+      'dist/',
+      '.venv/',
+      'coverage/',
+      'playwright-report/',
+      'test-results/',
+      'private/',
+      'notes/',
+    ],
+  },
   js.configs.recommended,
   {
     files: ['**/*.ts'],
@@ -57,16 +78,22 @@ export default tseslint.config(
   {
     rules: {
       'no-restricted-properties': htmlSinkRule,
+      'no-restricted-syntax': ['error', ...WORKER_RULES],
       'no-eval': 'error',
       'no-new-func': 'error',
       eqeqeq: 'error',
     },
   },
   {
+    files: ['src/ui/trusted-types.ts'],
+    rules: { 'no-restricted-syntax': 'off' },
+  },
+  {
     // Plain script, loaded before the first paint (see the comment in the file).
     files: ['public/**/*.js'],
     languageOptions: { sourceType: 'script', globals: globals.browser },
   },
+  { files: ['tools/**/*.mjs'], languageOptions: { globals: globals.node } },
   {
     files: ['src/core/**/*.ts'],
     rules: {
@@ -79,6 +106,7 @@ export default tseslint.config(
       ],
       'no-restricted-syntax': [
         'error',
+        ...WORKER_RULES,
         {
           selector: "CallExpression[callee.object.name='Date'][callee.property.name='now']",
           message: 'src/core is pure: pass the time in as a parameter.',

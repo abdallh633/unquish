@@ -6,6 +6,10 @@ notes/
 .env*
 *.local.*
 
+# Python (test image generator)
+.venv/
+__pycache__/
+
 # Generated files
 node_modules/
 dist/

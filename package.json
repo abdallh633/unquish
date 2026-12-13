@@ -20,16 +20,21 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "screenshots": "playwright test -c playwright.screenshots.config.ts",
-    "check": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run build"
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run build",
+    "fixtures": "node tools/fixtures/run.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.0",
     "@types/node": "^26.6.12",
+    "@types/pngjs": "^6.0.5",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
+    "fast-check": "^4.11.0",
     "globals": "^17.15.0",
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0",
     "prettier": "^3.10.2",
     "typescript": "~6.0.0",
     "typescript-eslint": "^8.75.0",
@@ -39,6 +44,7 @@
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
-    "lucide": "^1.91.0"
+    "lucide": "^1.91.0",
+    "zxing-wasm": "^3.1.9"
   }
 }

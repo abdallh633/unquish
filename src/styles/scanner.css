@@ -1,0 +1,129 @@
+button.viewfinder {
+  color: inherit;
+  cursor: pointer;
+  transition:
+    background-color var(--duration) ease-out,
+    border-color var(--duration) ease-out;
+}
+
+button.viewfinder:hover:enabled {
+  border-color: var(--text-muted);
+}
+
+button.viewfinder[data-dragging] {
+  border-color: var(--accent);
+  background: var(--surface-2);
+}
+
+button.viewfinder:disabled {
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-state='busy'] .viewfinder-corners {
+    animation: breathe 1.2s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes breathe {
+  to {
+    opacity: 0.35;
+  }
+}
+
+.status {
+  margin-top: var(--space-2);
+}
+
+[data-state='found'] .status {
+  font-weight: 500;
+}
+
+[data-state='error'] .status {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--sev-caution-bg);
+}
+
+/* The explanation of the empty panel goes away once there is something to show. */
+.page:not([data-state='empty']) .result-preview {
+  display: none;
+}
+
+.code-list {
+  display: grid;
+  gap: var(--space-6);
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.code-list:empty {
+  display: none;
+}
+
+.code-item {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.code-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.code-item h3 {
+  font-size: var(--fs-base);
+}
+
+.code-item .code {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.toast {
+  position: fixed;
+  bottom: var(--space-6);
+  left: 50%;
+  max-width: calc(100vw - 2 * var(--space-4));
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--text);
+  color: var(--bg);
+  font-size: var(--fs-sm);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+  transition: opacity var(--duration) ease-out;
+}
+
+.toast[data-visible] {
+  opacity: 1;
+}
+
+@media (max-width: 959px) {
+  .page:not([data-state='empty']) .result {
+    display: block;
+  }
+
+  /* Make room for the result on the first screen. */
+  .page:not([data-state='empty']) {
+    min-height: 0;
+  }
+
+  .page:not([data-state='empty']) .viewfinder {
+    padding: var(--space-4);
+  }
+
+  .page:not([data-state='empty']) .viewfinder-frame {
+    width: 160px;
+    padding: var(--space-4);
+  }
+
+  .page:not([data-state='empty']) .viewfinder-frame .note {
+    display: none;
+  }
+}

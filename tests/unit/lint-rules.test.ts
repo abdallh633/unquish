@@ -19,6 +19,10 @@ describe('ESLint blocks unsafe code', () => {
     ["document.write('x');", 'no-restricted-properties'],
     ["eval('1');", 'no-eval'],
     ["new Function('return 1');", 'no-new-func'],
+    ["new Worker('/x.js');", 'no-restricted-syntax'],
+    ["new window.Worker('/x.js');", 'no-restricted-syntax'],
+    ["new SharedWorker('/x.js');", 'no-restricted-syntax'],
+    ["trustedTypes.createPolicy('x', {});", 'no-restricted-syntax'],
   ])(
     '%s',
     async (code, rule) => {
@@ -26,6 +30,12 @@ describe('ESLint blocks unsafe code', () => {
     },
     30_000,
   );
+
+  it('allows workers in trusted-types.ts only', async () => {
+    const code = "export const worker = new Worker('/x.js');\n";
+    expect(await ruleIds(code, 'src/ui/trusted-types.ts')).toEqual([]);
+    expect(await ruleIds(code, 'src/core/decode/options.ts')).toContain('no-restricted-syntax');
+  }, 30_000);
 
   it('allows textContent', async () => {
     expect(await ruleIds("document.body.textContent = 'x';\n")).toEqual([]);

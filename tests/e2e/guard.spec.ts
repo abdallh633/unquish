@@ -66,3 +66,21 @@ test('the browser refuses to parse strings as HTML (Trusted Types)', async ({ pa
     .poll(() => guard.problems.join('\n'))
     .toContain('CSP violation: require-trusted-types-for');
 });
+
+for (const url of ['/theme-init.js', 'blob:', 'data:text/javascript,1']) {
+  test(`the browser refuses a worker from ${url}`, async ({ page, guard }) => {
+    guard.expectProblems();
+    await page.goto('/');
+    const error = await page.evaluate((address) => {
+      const target = address === 'blob:' ? URL.createObjectURL(new Blob(['1'])) : address;
+      try {
+        // Reflect.construct, because ESLint does not allow `new Worker` here.
+        Reflect.construct(Worker, [target]);
+        return 'no error';
+      } catch (e) {
+        return String(e);
+      }
+    }, url);
+    expect(error).toContain('TypeError');
+  });
+}
