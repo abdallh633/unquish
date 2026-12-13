@@ -1,0 +1,621 @@
+[
+  {
+    "input": "https://paypa1.test/signin",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://www.rnaybank.test/",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://goog1e-login.test/",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://micr0soft.test/office",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://faceb00k.test/",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://xn--80ak6aa92e.test/",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://p\u0430ypal.test/login",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://\u0430mazon.test/order",
+    "trick": "brand with other letters",
+    "level": "danger"
+  },
+  {
+    "input": "https://facebok.test/",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://whatsap.test/web",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://instagarm.test/",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://wellsfagro.test/",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://netflx.test/billing",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://micosoft.test/",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://linkedln.test/jobs",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://maybnak.test/",
+    "trick": "brand with a typing mistake",
+    "level": "danger"
+  },
+  {
+    "input": "https://paypal-secure-login.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://maybanklogin.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://apple-support.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://usps-redelivery.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://dhl-tracking-pay.test/fee",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://netflix-billing.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://amazon-refund.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://cimb-verify.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://whatsapp-verify.test/code",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://microsoft-login.pages.dev/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://secure.paypal.account-update.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://mymicrosoftfiles.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "http://usps-parcel.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://touchngo-reward.test/claim",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://fedex-customs-payment.test/",
+    "trick": "brand with a bait word",
+    "level": "danger"
+  },
+  {
+    "input": "https://paypal.com.secure-login.test/",
+    "trick": "brand in front of another website",
+    "level": "danger"
+  },
+  {
+    "input": "https://login.microsoftonline.com.verify.test/",
+    "trick": "brand in front of another website",
+    "level": "danger"
+  },
+  {
+    "input": "https://www.maybank2u.com.my.account.test/",
+    "trick": "brand in front of another website",
+    "level": "danger"
+  },
+  {
+    "input": "https://appleid.apple.com.signin.test/id",
+    "trick": "brand in front of another website",
+    "level": "danger"
+  },
+  {
+    "input": "https://maybank.northwind.test/",
+    "trick": "brand in front of another website",
+    "level": "caution"
+  },
+  {
+    "input": "https://paypal.weebly.com/",
+    "trick": "brand in front of another website",
+    "level": "caution"
+  },
+  {
+    "input": "https://dhl.northwind-parcels.test/",
+    "trick": "brand in front of another website",
+    "level": "caution"
+  },
+  {
+    "input": "https://dhl-paket.test/",
+    "trick": "brand as a part of the name",
+    "level": "caution"
+  },
+  {
+    "input": "https://touchngo-ewallet.test/",
+    "trick": "brand as a part of the name",
+    "level": "caution"
+  },
+  {
+    "input": "https://netflix-gratis.test/",
+    "trick": "brand as a part of the name",
+    "level": "caution"
+  },
+  {
+    "input": "http://usps-northwind.test/",
+    "trick": "brand as a part of the name",
+    "level": "caution"
+  },
+  {
+    "input": "https://northwind.test/www.paypal.com/signin",
+    "trick": "brand at the end of the link",
+    "level": "caution"
+  },
+  {
+    "input": "https://pay.test/maybank2u.com.my/login",
+    "trick": "brand at the end of the link",
+    "level": "caution"
+  },
+  {
+    "input": "https://police.gov.my.pay.test/",
+    "trick": "address in front of another website",
+    "level": "caution"
+  },
+  {
+    "input": "https://northwind-bank.com.secure-login.test/",
+    "trick": "address in front of another website",
+    "level": "caution"
+  },
+  {
+    "input": "https://tax.gov.refund-office.test/",
+    "trick": "address in front of another website",
+    "level": "caution"
+  },
+  {
+    "input": "https://www.northwind.co.uk.parcel.test/x",
+    "trick": "address in front of another website",
+    "level": "caution"
+  },
+  {
+    "input": "https://n\u043erthwind-bank.test/login",
+    "trick": "mixed alphabets",
+    "level": "danger"
+  },
+  {
+    "input": "https://xn--nrthwind-bank-i7k.test/",
+    "trick": "mixed alphabets",
+    "level": "danger"
+  },
+  {
+    "input": "https://p\u0430rking-city.test/",
+    "trick": "mixed alphabets",
+    "level": "danger"
+  },
+  {
+    "input": "https://\u0455\u0441\u043e\u0440\u0435.test/",
+    "trick": "mixed alphabets",
+    "level": "danger"
+  },
+  {
+    "input": "https://\uff4eorthwind.test/",
+    "trick": "unusual signs in the name",
+    "level": "caution"
+  },
+  {
+    "input": "https://north\u3002test/",
+    "trick": "unusual signs in the name",
+    "level": "caution"
+  },
+  {
+    "input": "https://%6eorthwind.test/",
+    "trick": "unusual signs in the name",
+    "level": "caution"
+  },
+  {
+    "input": "https://www.northwind-bank.example@evil.test/login",
+    "trick": "text before the @ sign",
+    "level": "danger"
+  },
+  {
+    "input": "https://paypal.com@evil.test/",
+    "trick": "text before the @ sign",
+    "level": "danger"
+  },
+  {
+    "input": "https://maybank2u.com.my:443@evil.test/",
+    "trick": "text before the @ sign",
+    "level": "danger"
+  },
+  {
+    "input": "https://www.google.com%2Fsearch@evil.test/",
+    "trick": "text before the @ sign",
+    "level": "danger"
+  },
+  {
+    "input": "https://user:pass@evil.test/paypal.com/login",
+    "trick": "text before the @ sign",
+    "level": "danger"
+  },
+  {
+    "input": "https://secure-login@evil.test/",
+    "trick": "text before the @ sign",
+    "level": "caution"
+  },
+  {
+    "input": "https://bank:1234@evil.test/",
+    "trick": "text before the @ sign",
+    "level": "caution"
+  },
+  {
+    "input": "http://3405803783/pay",
+    "trick": "address as a number",
+    "level": "danger"
+  },
+  {
+    "input": "http://0xCB007107/login",
+    "trick": "address as a number",
+    "level": "danger"
+  },
+  {
+    "input": "http://0313.0.0161.7/",
+    "trick": "address as a number",
+    "level": "danger"
+  },
+  {
+    "input": "http://203.0.28935/a",
+    "trick": "address as a number",
+    "level": "danger"
+  },
+  {
+    "input": "http://203.0.113.7/pay",
+    "trick": "address as a number",
+    "level": "caution"
+  },
+  {
+    "input": "http://203.0.113.7:8080/menu.php",
+    "trick": "address as a number",
+    "level": "caution"
+  },
+  {
+    "input": "https://[2001:db8::7]/login",
+    "trick": "address as a number",
+    "level": "caution"
+  },
+  {
+    "input": "https://%65vil.test/%2570ay",
+    "trick": "coded address",
+    "level": "danger"
+  },
+  {
+    "input": "https://example.com/login?redirect=https%3A%2F%2Fpaypa1.test%2F",
+    "trick": "link that sends you on",
+    "level": "danger"
+  },
+  {
+    "input": "https://www.google.com/url?q=https://paypal-secure-login.test/",
+    "trick": "link that sends you on",
+    "level": "danger"
+  },
+  {
+    "input": "https://example.com/out?url=https://www.northwind-bank.example@evil.test/",
+    "trick": "link that sends you on",
+    "level": "danger"
+  },
+  {
+    "input": "https://example.com/r?u=http%3A%2F%2F203.0.113.7%2Fa.apk",
+    "trick": "link that sends you on",
+    "level": "danger"
+  },
+  {
+    "input": "https://example.com/r?u=http%3A%2F%2F203.0.113.7%2Fa",
+    "trick": "link that sends you on",
+    "level": "caution"
+  },
+  {
+    "input": "https://paymeter-c1ty.test/pay",
+    "trick": "fake office",
+    "level": "danger"
+  },
+  {
+    "input": "https://c1ty-parking.test/",
+    "trick": "fake office",
+    "level": "danger"
+  },
+  {
+    "input": "https://parking-f1ne.test/",
+    "trick": "fake office",
+    "level": "danger"
+  },
+  {
+    "input": "https://t0ll-payment.test/",
+    "trick": "fake office",
+    "level": "danger"
+  },
+  {
+    "input": "https://city-p4rking.test/zone/12",
+    "trick": "fake office",
+    "level": "danger"
+  },
+  {
+    "input": "https://files.example/northwind-parking.apk",
+    "trick": "app or program",
+    "level": "caution"
+  },
+  {
+    "input": "https://example.com/profile.mobileconfig",
+    "trick": "app or program",
+    "level": "caution"
+  },
+  {
+    "input": "https://example.com/download?file=setup.exe",
+    "trick": "app or program",
+    "level": "caution"
+  },
+  {
+    "input": "https://example.com/invoice.pdf.exe",
+    "trick": "app or program",
+    "level": "caution"
+  },
+  {
+    "input": "http://menu.test/menu.apk",
+    "trick": "app or program",
+    "level": "caution"
+  },
+  {
+    "input": "https://maybank.github.io/",
+    "trick": "page on a free service",
+    "level": "caution"
+  },
+  {
+    "input": "https://paypal.netlify.app/",
+    "trick": "page on a free service",
+    "level": "caution"
+  },
+  {
+    "input": "https://bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi.ipfs.dweb.link/",
+    "trick": "page on a free service",
+    "level": "caution"
+  },
+  {
+    "input": "https://ipfs.io/ipfs/bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi",
+    "trick": "page on a free service",
+    "level": "caution"
+  },
+  {
+    "input": "javascript:alert(1)",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": " JaVa\tScr\nipt:alert(1)",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "JAVASCRIPT:document.location=\"https://evil.test\"",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "data:text/html,<script>alert(1)</script>",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "data:text/html;base64,PGgxPkxvZ2luPC9oMT4=",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "data:image/svg+xml,<svg onload=alert(1)>",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "vbscript:msgbox(1)",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "file:///C:/Windows/notepad.exe",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "view-source:https://example.com/",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "blob:https://example.com/1",
+    "trick": "program code",
+    "level": "danger"
+  },
+  {
+    "input": "ht\ntps://example.com/",
+    "trick": "hidden characters in a link",
+    "level": "danger"
+  },
+  {
+    "input": "https://example.com/\u202efdp.exe",
+    "trick": "hidden characters in a link",
+    "level": "danger"
+  },
+  {
+    "input": "https://north\u200bwind.test/login",
+    "trick": "hidden characters in a link",
+    "level": "danger"
+  },
+  {
+    "input": "Invoice \u202efdp.exe\u202c from Example Bank",
+    "trick": "hidden characters in a text",
+    "level": "caution"
+  },
+  {
+    "input": "Pay to north\u200bwind",
+    "trick": "hidden characters in a text",
+    "level": "caution"
+  },
+  {
+    "input": "tel:**21*15550100%23",
+    "trick": "command for the phone",
+    "level": "caution"
+  },
+  {
+    "input": "tel:*%2306%23",
+    "trick": "command for the phone",
+    "level": "caution"
+  },
+  {
+    "input": "tel:%23%23002%23",
+    "trick": "command for the phone",
+    "level": "caution"
+  },
+  {
+    "input": "SMSTO:12345:START",
+    "trick": "paid message",
+    "level": "caution"
+  },
+  {
+    "input": "sms:54321?body=JOIN%20GAME",
+    "trick": "paid message",
+    "level": "caution"
+  },
+  {
+    "input": "WIFI:T:nopass;S:Northwind Guest;;",
+    "trick": "Wi-Fi without protection",
+    "level": "caution"
+  },
+  {
+    "input": "WIFI:T:WEP;S:Cafe;P:12345;;",
+    "trick": "Wi-Fi without protection",
+    "level": "caution"
+  },
+  {
+    "input": "ethereum:0x1111111111111111111111111111111111111111@1/approve?address=0x2222222222222222222222222222222222222222&uint256=1e30",
+    "trick": "payment that does more",
+    "level": "caution"
+  },
+  {
+    "input": "upi://mandate?pa=northwind@examplebank&pn=Northwind&am=500",
+    "trick": "payment that does more",
+    "level": "caution"
+  },
+  {
+    "input": "BCD\n002\n1\nSCT\n\nNorthwind Parking\nDE89370400440532013001\nEUR12.30",
+    "trick": "changed payment code",
+    "level": "caution"
+  },
+  {
+    "input": "otpauth://totp/Example:demo@example.com?secret=JBSWY3DPEHPK3PXP&issuer=Northwind",
+    "trick": "login codes",
+    "level": "caution"
+  },
+  {
+    "input": "intent://pay/#Intent;scheme=exampleapp;package=com.example.app;S.browser_fallback_url=https%3A%2F%2Fpaymeter-c1ty.test%2Fpay;end",
+    "trick": "bad link in another code",
+    "level": "danger"
+  },
+  {
+    "input": "BEGIN:VCARD\r\nVERSION:3.0\r\nFN:Example Bank\r\nURL:https://paypa1.test/\r\nEND:VCARD",
+    "trick": "bad link in another code",
+    "level": "danger"
+  },
+  {
+    "input": "Your parcel is waiting. Pay the fee: https://usps-redelivery.test/a",
+    "trick": "bad link in another code",
+    "level": "danger"
+  },
+  {
+    "input": "MEBKM:TITLE:Menu;URL:https\\://paypal.com@evil.test/;;",
+    "trick": "bad link in another code",
+    "level": "danger"
+  },
+  {
+    "input": "https://toll-payment.test/",
+    "trick": "fake office",
+    "level": "info",
+    "missed": "The name has only words of a public service. Many real cities and parking companies have the same."
+  },
+  {
+    "input": "https://city-council-fines.test/",
+    "trick": "fake office",
+    "level": "info",
+    "missed": "The name has only words of a public service. Many real cities and parking companies have the same."
+  },
+  {
+    "input": "https://bit.ly/unquish-example",
+    "trick": "short link",
+    "level": "info",
+    "missed": "Nobody can see the target without opening the link. The finding says so."
+  },
+  {
+    "input": "https://northwind-bank-login.test/",
+    "trick": "unknown name",
+    "level": "safe",
+    "missed": "The imitated company is not on our brand list, and the link has no trick."
+  }
+]

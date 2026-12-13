@@ -6,7 +6,7 @@
   "description": "Check a QR code before you open it. Everything runs in the browser.",
   "license": "MIT",
   "engines": {
-    "node": ">=22.13"
+    "node": ">=22.18"
   },
   "scripts": {
     "dev": "vite",
@@ -23,7 +23,9 @@
     "check": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run build",
     "fixtures": "node tools/fixtures/run.mjs",
     "psl:check": "node tools/psl/check.mjs",
-    "confusables": "node tools/unicode/build-confusables.mjs"
+    "confusables": "node tools/unicode/build-confusables.mjs",
+    "rules:schema": "node tools/rules/build-schema.mjs",
+    "eval": "node tools/eval/false-positives.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",

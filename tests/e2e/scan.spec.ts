@@ -60,7 +60,7 @@ test('scales a photo of 20 megapixels down and still reads it', async ({ page })
   await page
     .locator('#file-input')
     .setInputFiles({ name: 'photo.png', mimeType: 'image/png', buffer });
-  await expect(status(page)).toHaveText('Found 1 QR code');
+  await expect(status(page)).toHaveText(/^Found 1 QR code\. /);
   expect(await contents(page)).toEqual(['https://shop.example/menu']);
 });
 
@@ -73,7 +73,7 @@ test('reads a code on a transparent background', async ({ page }) => {
   await page
     .locator('#file-input')
     .setInputFiles({ name: 'logo.png', mimeType: 'image/png', buffer: PNG.sync.write(png) });
-  await expect(status(page)).toHaveText('Found 1 QR code');
+  await expect(status(page)).toHaveText(/^Found 1 QR code\. /);
 });
 
 test('loads the decoder only when it is needed, from our own site', async ({ page }) => {
@@ -94,10 +94,10 @@ test('loads the decoder only when it is needed, from our own site', async ({ pag
 test('a new photo replaces the old result', async ({ page }) => {
   await page.goto('/');
   await upload(page, 'multiple/three.png');
-  await expect(status(page)).toHaveText('Found 3 QR codes');
+  await expect(status(page)).toHaveText(/^Found 3 QR codes\. /);
   await expect(page.getByRole('heading', { name: 'Code 3' })).toBeVisible();
   await upload(page, 'payload/tel.png');
-  await expect(status(page)).toHaveText('Found 1 QR code');
+  await expect(status(page)).toHaveText(/^Found 1 QR code\. /);
   expect(await contents(page)).toEqual(['tel:+15550100']);
   await upload(page, 'not-qr/blank.png');
   await expect(status(page)).toHaveText(NOT_FOUND);
@@ -108,7 +108,7 @@ for (const kind of ['drop', 'paste'] as const) {
   test(`${kind} works`, async ({ page }) => {
     await page.goto('/');
     await sendFile(page, kind, 'payload/mecard.png');
-    await expect(status(page)).toHaveText('Found 1 QR code');
+    await expect(status(page)).toHaveText(/^Found 1 QR code\. /);
     expect(await contents(page)).toEqual([
       'MECARD:N:Doe,Alex;TEL:+15550101;EMAIL:alex@example.com;;',
     ]);

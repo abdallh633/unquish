@@ -1,6 +1,6 @@
 import type { ScanResult } from '../worker/messages.ts';
 import { createDecoderClient } from './decoder-client.ts';
-import { codeList, ERROR_MESSAGES, foundMessage, NOT_FOUND_MESSAGE } from './result-view.ts';
+import { ERROR_MESSAGES, foundMessage, NOT_FOUND_MESSAGE, scanView } from './result-view.ts';
 
 type State = 'empty' | 'busy' | 'found' | 'error';
 
@@ -38,8 +38,8 @@ export function initScanner(): void {
     } else if (decoded.codes.length === 0) {
       setState('error', NOT_FOUND_MESSAGE);
     } else {
-      const extra = moreFiles ? '. We only checked the first photo.' : '';
-      setState('found', foundMessage(decoded.codes.length) + extra, codeList(decoded.codes));
+      const extra = moreFiles ? ' We only checked the first photo.' : '';
+      setState('found', foundMessage(decoded) + extra, ...scanView(decoded));
     }
     // On phones the result is below the buttons.
     result.scrollIntoView({ block: 'nearest' });

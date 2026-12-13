@@ -14,6 +14,9 @@ export const PAYLOAD_FLAGS = [
   'text.schemeless-link', // A text field contains an address without http(s)://.
   'url.many-links', // More than 10 links. Only the first 10 are analysed.
 
+  // Files inside a link
+  'data.active-content', // A data: link with a file type that can run code: HTML, SVG, XML or a script.
+
   // Links to apps
   'intent.fallback-url', // An Android app link with a web page for phones without the app.
 
@@ -48,7 +51,7 @@ export const PAYLOAD_FLAGS = [
   // Payments
   'crypto.amount-set', // The amount is already filled in.
   'crypto.address-invalid', // The address has a wrong form or checksum.
-  'crypto.contract-call', // Runs a function of a smart contract.
+  'crypto.contract-call', // Runs a function of a smart contract, other than a normal token payment.
   'upi.amount-set', // The amount is already filled in.
   'upi.not-payment', // A UPI action other than 'pay', for example a mandate.
   'emvco.crc-invalid', // The checksum is missing or wrong.

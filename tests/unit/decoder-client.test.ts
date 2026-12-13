@@ -22,7 +22,12 @@ class FakeWorker {
   }
 }
 
-const found: ScanResult = { ok: true, codes: [], ms: 1 };
+const found: ScanResult = {
+  ok: true,
+  ms: 1,
+  codes: [],
+  scan: { level: 'safe', score: 0, findings: [], headlineRuleId: null },
+};
 const image = () =>
   ({ data: new Uint8ClampedArray(4), width: 1, height: 1, colorSpace: 'srgb' }) as ImageData;
 

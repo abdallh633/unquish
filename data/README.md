@@ -1,6 +1,6 @@
 # data
 
-Every table has a JSON Schema next to it. `tests/unit/data.test.ts` checks the tables.
+Every table has a JSON Schema next to it. `tests/unit/data.test.ts` checks the tables. `npm run rules:schema` makes the schema of `rules.json`, because it has the names of all flags and facts from the code.
 
 | File                       | What                                                                                                            | Source                                                                                                                                                                                | Date                                        |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
@@ -17,6 +17,7 @@ Every table has a JSON Schema next to it. `tests/unit/data.test.ts` checks the t
 | `gov-words.json`           | Words of city and government services                                                                           | By hand: the themes of parking, toll, tax and fine scams                                                                                                                              | 2026-12-13                                  |
 | `bait-words.json`          | Words that are often added to a brand name                                                                      | By hand. Many are normal words, so they only count next to a brand name                                                                                                               | 2026-12-13                                  |
 | `brands.json`              | 47 brands that are often imitated, with their official domains                                                  | See "Brands" below                                                                                                                                                                    | 2026-12-13                                  |
+| `rules.json`               | What every flag and fact means: points, level and the text for people                                           | Written by hand for this project. Measured with test links and popular names, see the report of Step 05                                                                               | 2026-12-13                                  |
 
 ## Brands
 
@@ -32,7 +33,7 @@ How each official domain was checked on 2026-12-13. One of these had to be true:
 
 1. The certificate of the website names the company (for example `O=PayPal, Inc.`).
 2. Wikidata (CC0) has it as the official website.
-3. The company links to it, redirects to it, or names it in its own documentation (for example the Amazon seller pages, the Microsoft 365 address list, and Google's [list of its search domains](https://www.google.com/supported_domains)).
+3. The company links to it, redirects to it, or names it in its own documentation (for example the Amazon seller pages, the Microsoft 365 address lists ([world](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges), [China](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges-21vianet), [US government](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-u-s-government-gcc-high-endpoints)), the [Adobe network list](https://helpx.adobe.com/enterprise/kb/network-endpoints.html), and Google's [list of its search domains](https://www.google.com/supported_domains)).
 
 A domain that is missing here is **not** a bad domain. The list cannot be complete.
 
@@ -43,5 +44,3 @@ A domain that is missing here is **not** a bad domain. The list cannot be comple
 ## Not in a file
 
 The Public Suffix List comes with the package `tldts` (MIT, the list itself is MPL-2.0). `npm run psl:check` shows how old it is.
-
-Later: `rules.json` and `rules.schema.json` (Step 05).

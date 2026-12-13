@@ -31,6 +31,8 @@ export interface BrandMatch {
 
 export const BRANDS: readonly Brand[] = brandList;
 
+export const brandName = (id: string) => BRANDS.find((brand) => brand.id === id)?.name ?? id;
+
 /** Below this length, a token only counts as a whole label or as a part between hyphens. */
 const MIN_JOINED = 5;
 /** From this length on, a token counts anywhere in a label: 'mymicrosoftfiles'. */
@@ -247,7 +249,7 @@ const inPath = (path: string, index: DomainIndex): BrandMatch[] =>
  * 'brand.official-domain'. Government endings are not for sale, so nothing is compared there.
  */
 export function matchBrands(link: LinkModel, brands: readonly Brand[] = BRANDS): BrandMatch[] {
-  const { hostAscii, registrableDomain, registrableDomainUnicode, publicSuffix } = link;
+  const { registrableDomain, registrableDomainUnicode, publicSuffix } = link;
   const { subdomain, hostKind } = link;
   const index = domainIndex(brands);
   if (hostKind === 'ipv4' || hostKind === 'ipv6') {
@@ -257,11 +259,7 @@ export function matchBrands(link: LinkModel, brands: readonly Brand[] = BRANDS):
     return [];
   }
   const label = registrableDomainUnicode.slice(0, -hostToUnicode(publicSuffix).length - 1);
-  // The whole host, because 'amazon.com.be' is below 'com.be', which the list does not know.
-  const labels = (hostAscii ?? '').replace(/\.$/, '').split('.');
-  const official = DOMAIN_LABELS.map((count) => index.get(labels.slice(-count).join('.'))).find(
-    (brand) => brand !== undefined,
-  );
+  const official = index.get(registrableDomain);
   if (official) {
     const end = label.length;
     const fact = 'brand.official-domain';

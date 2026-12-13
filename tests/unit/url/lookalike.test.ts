@@ -121,9 +121,7 @@ describe('the real brand list', () => {
     '%s: every official domain is a registrable domain and is recognised',
     (id, brand) => {
       for (const domain of brand.officialDomains) {
-        // The list does not know 'com.be', but Amazon has its own site below it.
-        const registrable = domain === 'amazon.com.be' ? 'com.be' : domain;
-        expect(splitDomain(domain).registrableDomain).toBe(registrable);
+        expect(splitDomain(domain).registrableDomain).toBe(domain);
         expect(splitDomain(domain).isListed).toBe(true);
         const matches = matchBrands(parseLink(`https://www.${domain}/login`));
         expect(matches.map(({ brand: found, fact }) => [found, fact])).toEqual([

@@ -68,7 +68,13 @@ describe('anatomy', () => {
       ],
     ],
     ['https://nоrthwind.test/', [['host.confusable-chars', 'о']]],
-    ['https://my.paypal.com.evil.test/', [['brand.in-subdomain', 'paypal.com']]],
+    [
+      'https://my.paypal.com.evil.test/',
+      [
+        ['domain.address-in-front', 'my.paypal.com.'],
+        ['brand.in-subdomain', 'paypal.com'],
+      ],
+    ],
     ['https://evil.test/paypal.com/a', [['brand.in-path', 'paypal.com']]],
     ['https://a.test/go?url=https%3A%2F%2Fb.test', [['url.nested-url', 'https%3A%2F%2Fb.test']]],
     ['https://a.test/x/menu.apk', [['path.download-file', 'menu.apk']]],

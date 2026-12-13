@@ -2,12 +2,13 @@ import { expect, test } from '../tests/e2e/fixtures.ts';
 import { upload } from '../tests/e2e/scan-page.ts';
 
 // Change this in every step that takes new screenshots.
-const FOLDER = 'docs/screenshots/step-04';
+const FOLDER = 'docs/screenshots/step-05';
 
 const views = [
-  { name: 'homograph', file: 'payload/url-homograph.png' },
-  { name: 'userinfo', file: 'payload/url-userinfo.png' },
-  { name: 'parking', file: 'payload/url-lookalike.png' },
+  { name: 'dangerous', file: 'payload/url-lookalike.png' },
+  { name: 'honest', file: 'payload/url-menu.png' },
+  { name: 'open-wifi', file: 'payload/wifi-open.png' },
+  { name: 'sticker', file: 'multiple/sticker.png' },
 ];
 const sizes = [
   { name: 'phone', width: 390, height: 844 },

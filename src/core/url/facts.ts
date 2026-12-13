@@ -6,6 +6,7 @@ import { decodeLabel, hostToUnicode } from './host.ts';
 import { type Brand, BRANDS, type BrandMatch, matchBrands } from './lookalike.ts';
 import { type LinkModel, parseLink } from './model.ts';
 import { findNested, rawPairs } from './nested.ts';
+import { splitDomain } from './psl.ts';
 import { isDownloadName, isGovSuffix, serviceFacts } from './services.ts';
 import { URL_FACTS, type UrlFact } from './url-facts.ts';
 import { hasGovWord } from './words.ts';
@@ -83,6 +84,8 @@ function hostFacts(link: LinkModel, add: (fact: UrlFact, evidence?: string) => v
 
   if (isRewritten(link)) add('host.fullwidth-or-normalised', hostWritten ?? '');
   if (hostAscii.endsWith('.')) add('host.trailing-dot');
+  // Like browsers: under '.рф' everybody expects Cyrillic, so 'оса.рф' imitates nothing.
+  const latinEnding = !/\.xn--[^.]+\.?$/.test(hostAscii);
   for (const ascii of hostAscii.split('.')) {
     const { text, valid } = decodeLabel(ascii);
     if (ascii.startsWith('xn--')) add('host.punycode', ascii);
@@ -90,7 +93,7 @@ function hostFacts(link: LinkModel, add: (fact: UrlFact, evidence?: string) => v
       add('host.punycode-invalid', ascii);
       continue;
     }
-    const wholeScript = isWholeScriptConfusable(text);
+    const wholeScript = latinEnding && isWholeScriptConfusable(text);
     if (restrictionLevel(text) === 'mixed') add('host.mixed-script', text);
     if (wholeScript) add('host.whole-script-confusable', text);
     // Honest words in other alphabets have such letters too. They only count next to Latin letters.
@@ -99,6 +102,28 @@ function hostFacts(link: LinkModel, add: (fact: UrlFact, evidence?: string) => v
       add('host.confusable-chars', chars.map(({ char }) => char).join(' '));
     }
   }
+}
+
+/** Endings that people know well. 'x.net.example.com' and others are normal names of departments. */
+const KNOWN_ENDING = /^(?:com|org|gov|(?:com?|org|net|go[vb]?|gouv|edu|ac)\.[a-z]{2})$/;
+
+/** A whole address in front of the real domain: 'police.gov.my' in 'police.gov.my.pay.test'. */
+function addressInFront(subdomain: string): string | null {
+  const labels = subdomain.split('.');
+  for (let count = labels.length; count >= 2; count--) {
+    const address = labels.slice(0, count).join('.');
+    const { registrableDomain, publicSuffix, isListed } = splitDomain(address);
+    if (
+      isListed &&
+      KNOWN_ENDING.test(publicSuffix ?? '') &&
+      registrableDomain !== null &&
+      // 'www.com.example.test' is not the website 'www.com'.
+      !registrableDomain.startsWith('www.')
+    ) {
+      return address;
+    }
+  }
+  return null;
 }
 
 function domainFacts(link: LinkModel, add: (fact: UrlFact, evidence?: string) => void): void {
@@ -113,6 +138,8 @@ function domainFacts(link: LinkModel, add: (fact: UrlFact, evidence?: string) =>
   if ((subdomain?.split('.').length ?? 0) >= LIMITS.deepSubdomain) {
     add('domain.deep-subdomain', subdomain ?? '');
   }
+  const inFront = subdomain === null ? null : addressInFront(subdomain);
+  if (inFront !== null) add('domain.address-in-front', inFront);
   const long = hostAscii.split('.').find((part) => part.length > LIMITS.longLabel);
   if (long !== undefined) add('domain.long-label', long);
   // 'xn--' has two hyphens of its own, so the readable form is counted.

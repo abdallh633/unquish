@@ -88,13 +88,31 @@ describe('data:', () => {
       base64: true,
       bytes: page.length,
       links: ['https://evil.test/a'],
-      flags: ['text.contains-link'],
+      flags: ['text.contains-link', 'data.active-content'],
     });
     expect(parse('data:,a%20é')).toMatchObject({ mediaType: 'text/plain', bytes: 4, flags: [] });
   });
 
-  it.each(['data:text/html', 'data:text/plain;base64,%%%'])('marks %s as malformed', (text) => {
+  it.each(['data:image/png', 'data:text/plain;base64,%%%'])('marks %s as malformed', (text) => {
     expect(parseAs('data-uri', text).flags).toEqual(['parse.malformed']);
+  });
+
+  it.each([
+    ['text/html', true],
+    ['TEXT/HTML;charset=utf-8', true],
+    ['image/svg+xml', true],
+    ['application/xhtml+xml', true],
+    ['text/xml', true],
+    ['text/javascript', true],
+    ['application/x-javascript', true],
+    ['text/vbscript', true],
+    ['text/plain', false],
+    ['image/png', false],
+    ['application/json', false],
+    ['', false],
+  ])('knows if %j can run code: %s', (mediaType, active) => {
+    const { flags } = parse(`data:${mediaType},x`);
+    expect(flags.includes('data.active-content')).toBe(active);
   });
 });
 

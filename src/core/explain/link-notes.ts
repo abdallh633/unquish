@@ -39,6 +39,8 @@ export const LINK_NOTES: Record<UrlFact, string> = {
     'The page is on a shared service. Different people can get an address with this ending.',
   'domain.deep-subdomain':
     'There are many parts in front of the real domain. On a phone, the end may not be visible.',
+  'domain.address-in-front':
+    'The first part looks like a whole web address, but the website belongs to the name behind it.',
   'domain.long-label': 'A part of the address is very long.',
   'domain.many-hyphens': 'The domain has three or more hyphens.',
   'domain.digits-in-letters': 'The domain has a digit between letters, where a letter could be.',

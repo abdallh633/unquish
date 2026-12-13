@@ -1,5 +1,5 @@
 import type { DecodeError, PixelImage } from '../core/decode/types.ts';
-import type { CodeReport } from '../core/report.ts';
+import type { ScanReport } from '../core/report.ts';
 
 export interface DecodeRequest {
   id: number;
@@ -7,7 +7,7 @@ export interface DecodeRequest {
 }
 
 export type ScanResult =
-  { ok: true; codes: CodeReport[]; ms: number } | { ok: false; error: DecodeError };
+  ({ ok: true; ms: number } & ScanReport) | { ok: false; error: DecodeError };
 
 export type DecodeResponse =
   /** The decoder is loaded and starts on the image now. The time limit counts from here. */

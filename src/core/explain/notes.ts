@@ -18,6 +18,7 @@ export const FLAG_NOTES: Record<PayloadFlag, string> = {
   'text.schemeless-link':
     'There is a web address inside the text, written without https:// in front.',
   'url.many-links': 'It contains more than 10 links. We only look at the first 10.',
+  'data.active-content': 'The file inside this link is of a kind that can run a program.',
   'intent.fallback-url': 'If the app is not installed, your phone would open a web page instead.',
   'wifi.open': 'This network has no password. Other people nearby can join it too.',
   'wifi.wep': 'This network uses WEP, an old protection that is easy to break.',

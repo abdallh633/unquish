@@ -192,6 +192,12 @@ def fixtures() -> list[Fixture]:
         size = old.shape[0]
         return on_canvas(size + 60, size + 60, (old, 0, 0), (new, size - 130, size - 130))
 
+    def same_site() -> Pixels:
+        return on_canvas(620, 320, (shop(), 20, 30), (qr("https://shop.example/wifi"), 340, 30))
+
+    def app_stores() -> Pixels:
+        return on_canvas(620, 320, (shop(), 20, 30), (qr("https://northwind.example/app"), 340, 30))
+
     return [
         Fixture("clean/v1-ecc-l", lambda: qr("example.com", ecc="l", version=1), codes=("example.com",)),
         *(
@@ -238,6 +244,8 @@ def fixtures() -> list[Fixture]:
         Fixture("multiple/two", side_by_side, codes=(SHOP, "tel:+15550100")),
         Fixture("multiple/three", three, codes=(SHOP, PAYLOADS["wifi"], PAYLOADS["text"])),
         Fixture("multiple/sticker", sticker, codes=(PARKING, STICKER)),
+        Fixture("multiple/same-site", same_site, codes=(SHOP, "https://shop.example/wifi")),
+        Fixture("multiple/two-sites", app_stores, codes=(SHOP, "https://northwind.example/app")),
         Fixture("not-qr/blank", lambda: on_canvas(300, 300), none),
         Fixture("not-qr/noise", lambda: noise(on_canvas(240, 240, paper=128), 127, 2), none),
         Fixture("not-qr/barcode-stripes", lambda: stripes(3), none),

@@ -24,7 +24,7 @@ If a step file is wrong or impossible, stop and explain. Do not change the plan 
 | -------------------------------------------- | ------------------------------------------------ |
 | `site.config.ts`                             | Name, URL, repo, tagline, description            |
 | `csp.config.ts`                              | CSP and all other security headers               |
-| `data/rules.json` + `data/rules.schema.json` | Risk rules (from Step 05)                        |
+| `data/rules.json` + `data/rules.schema.json` | Risk rules                                       |
 | `docs/DESIGN.md`                             | Design. `src/styles/tokens.css` holds its values |
 
 HTML pages use `{{site.name}}` and `{{icon:camera}}` placeholders, filled in by `html.config.ts`.
@@ -47,7 +47,7 @@ HTML pages use `{{site.name}}` and `{{icon:camera}}` placeholders, filled in by 
 
 - `npm run check` and `npm run test:e2e` must pass before the report is written.
 - Test in a real browser (Playwright Chromium), not only in Node. Import `test` from `tests/e2e/fixtures.ts`, so the guard runs in every test.
-- Check package versions and licences with `npm view`. Do not guess. Shipped code: MIT, ISC, Apache-2.0, BSD, OFL (fonts) only. Dev-only tools may also be MPL-2.0. Anything else: ask first.
+- Check package versions and licences with `npm view`. Do not guess. Shipped code: MIT, ISC, Apache-2.0, BSD, OFL. Exception: unmodified data files under MPL-2.0 (the Public Suffix List inside tldts) with a source notice. Dev-only tools may be MPL-2.0. Anything else: ask first.
 
 ## Secrets
 

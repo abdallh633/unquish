@@ -30,6 +30,7 @@ export const URL_FACTS = [
   'domain.no-registrable', // A name without a normal domain, such as 'localhost' or 'com'.
   'domain.private-suffix', // Below an ending where a company gives names to anyone (PSL, private part).
   'domain.deep-subdomain', // Four or more labels in front of the registrable domain.
+  'domain.address-in-front', // Another address stands in front of the real one: 'bank.com.evil.test'.
   'domain.long-label', // A label with more than 30 characters.
   'domain.many-hyphens', // Three or more hyphens in the registrable domain.
   'domain.digits-in-letters', // A digit that can stand for a letter, between letters: 'c1ty'.

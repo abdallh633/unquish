@@ -3,7 +3,8 @@ import './styles/styleguide.css';
 import tokensCss from './styles/tokens.css?raw';
 import { el } from './ui/dom.ts';
 import { icon, iconNodes, isIconName } from './ui/icons.ts';
-import { severityBadge, severityLevels, type SeverityLevel } from './ui/severity.ts';
+import type { SeverityLevel } from './core/rules/types.ts';
+import { severityBadge, severityLevels } from './ui/severity.ts';
 import { parseTokens, type TokenMap } from './ui/tokens.ts';
 
 const tokens = parseTokens(tokensCss);

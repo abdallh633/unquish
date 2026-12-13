@@ -47,6 +47,10 @@ function decodeBase64(text: string): string | null {
   }
 }
 
+/** File types that a browser can run: pages, SVG pictures, XML and scripts. */
+const ACTIVE_TYPE =
+  /^(?:text\/html|[^/]+\/(?:[^/]+\+)?xml|[^/]+\/[^/]*(?:java|ecma|vb|live)script)$/;
+
 export function parseDataUri({ rest }: SchemeText, found: Found): DataUriPayload {
   const comma = rest.indexOf(',');
   const header = comma < 0 ? rest : rest.slice(0, comma);
@@ -61,9 +65,11 @@ export function parseDataUri({ rest }: SchemeText, found: Found): DataUriPayload
   found.webLinksIn(content);
 
   const mediaType = parameters[0] ?? '';
+  const isType = /^[^\s/]+\/[^\s/]+$/.test(mediaType);
+  found.flag('data.active-content', isType && ACTIVE_TYPE.test(mediaType));
   return {
     type: 'data-uri',
-    mediaType: /^[^\s/]+\/[^\s/]+$/.test(mediaType) ? mediaType : 'text/plain',
+    mediaType: isType ? mediaType : 'text/plain',
     base64,
     bytes: base64
       ? (content?.length ?? 0)

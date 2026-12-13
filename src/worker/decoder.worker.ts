@@ -2,7 +2,7 @@ import { prepareZXingModule } from 'zxing-wasm/reader';
 // By default the library loads this file from a CDN. Ours comes from our own site.
 import wasmUrl from 'zxing-wasm/reader/zxing_reader.wasm?url';
 import { decodeImage } from '../core/decode/decode.ts';
-import { reportCode } from '../core/report.ts';
+import { reportScan } from '../core/report.ts';
 import type { DecodeRequest, DecodeResponse } from './messages.ts';
 
 const loading = prepareZXingModule({
@@ -31,7 +31,7 @@ addEventListener('message', (event: MessageEvent<DecodeRequest>) => {
     reply({
       id,
       type: 'done',
-      result: result.ok ? { ...result, codes: result.codes.map(reportCode) } : result,
+      result: result.ok ? { ok: true, ms: result.ms, ...reportScan(result.codes) } : result,
     });
   })();
 });

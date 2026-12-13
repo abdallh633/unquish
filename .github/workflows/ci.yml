@@ -30,6 +30,8 @@ jobs:
       - run: npm run fixtures -- --check
       # The same for the table of look-alike letters. It is made from the official Unicode file.
       - run: npm run confusables -- --check
+      # The schema of the rules has the names of all flags and facts from the code.
+      - run: npm run rules:schema -- --check
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - uses: actions/upload-artifact@v7

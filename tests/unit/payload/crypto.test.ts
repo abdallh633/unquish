@@ -126,7 +126,8 @@ describe('Ethereum', () => {
       token: CONTRACT,
       amount: '1',
       contractFunction: 'transfer',
-      flags: ['crypto.amount-set', 'crypto.contract-call'],
+      // A normal token payment gives nobody power over other tokens.
+      flags: ['crypto.amount-set'],
     });
   });
 

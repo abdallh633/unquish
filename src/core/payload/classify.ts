@@ -1,6 +1,7 @@
 import type { DecodedCode } from '../decode/types.ts';
 import { analyseUnicode } from '../text/unicode.ts';
 import type { PayloadFlag } from './flags.ts';
+import { percentDecode } from '../text/percent.ts';
 import { parseCalendar } from './calendar.ts';
 import { parseMecard, parseVcard } from './contact.ts';
 import {
@@ -86,7 +87,7 @@ function isProse({ scheme, rest }: SchemeText): boolean {
   if (rest === '') return true;
   // With a space after 'data:' a browser still opens it, if a media type follows.
   if (scheme === 'data') return /^\s/.test(rest) && !/^\s*[\w.+-]+\/[\w.+-]+\s*[;,]/.test(rest);
-  if (scheme === 'tel') return !/^\s*[+\d*#(]/.test(rest);
+  if (scheme === 'tel') return !/^\s*[+\d*#(]/.test(percentDecode(rest));
   if (/^\s/.test(rest)) return true;
   if (isKnownApp(scheme) || isDangerousScheme(scheme) || Object.hasOwn(SCHEMES, scheme)) {
     return false;

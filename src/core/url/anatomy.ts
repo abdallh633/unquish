@@ -99,7 +99,7 @@ export function buildAnatomy(
     const name = hostToUnicode(link.registrableDomain).slice(0, dot.length - suffix.length);
     const before = host.slice(0, host.length - name.length - suffix.length);
     add('subdomain', before, [
-      ...whole(before, 'domain.deep-subdomain'),
+      ...whole(before, 'domain.deep-subdomain', 'domain.address-in-front'),
       ...brandMarks('subdomain'),
       ...letterMarks(before),
     ]);

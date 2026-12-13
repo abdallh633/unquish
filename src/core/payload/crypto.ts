@@ -193,7 +193,7 @@ export function parseEthereum({ rest }: SchemeText, found: Found): CryptoPayload
   const amount = amountText ? wholeAmount(amountText) : null;
 
   for (const [, value] of query) found.webLinksIn(value);
-  found.flag('crypto.contract-call', contractFunction !== null);
+  found.flag('crypto.contract-call', contractFunction !== null && contractFunction !== 'transfer');
   found.flag('crypto.amount-set', Boolean(amountText));
   found.flag('crypto.address-invalid', !isEthereumAddress(target) || !isEthereumAddress(address));
   found.flag(

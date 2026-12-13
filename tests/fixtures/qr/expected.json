@@ -123,6 +123,32 @@
     "pixelSha256": "424e59d6cff4d50b66479319fc52d7058fb457e4f66b2515c7959d85e61c8c4d"
   },
   {
+    "file": "payload/wifi-open.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "WIFI:T:nopass;S:Northwind Guest;;",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "wifi",
+    "pixelSha256": "383d77d6292f835f072fb70965cc8360a16840ff315bc1ce71059d5f01f0aad0"
+  },
+  {
+    "file": "payload/url-menu.png",
+    "group": "payload",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://www.example.com/menu",
+        "bytesHex": null
+      }
+    ],
+    "payloadType": "url",
+    "pixelSha256": "331cbd74c1254c8d8389e438a91476f328161de34a36cbb72604a4bf50d4f881"
+  },
+  {
     "file": "payload/mailto.png",
     "group": "payload",
     "expect": "decode",
@@ -1030,6 +1056,38 @@
       }
     ],
     "pixelSha256": "3b3f46f45799370e19a2ea181617d366b9b0925e392fcbe13902bb7c812bb126"
+  },
+  {
+    "file": "multiple/same-site.png",
+    "group": "multiple",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      },
+      {
+        "text": "https://shop.example/wifi",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "eb4c968937de777a21c4910a16893d49902284213e8a5b3dac854b6bfec6a075"
+  },
+  {
+    "file": "multiple/two-sites.png",
+    "group": "multiple",
+    "expect": "decode",
+    "codes": [
+      {
+        "text": "https://shop.example/menu",
+        "bytesHex": null
+      },
+      {
+        "text": "https://northwind.example/app",
+        "bytesHex": null
+      }
+    ],
+    "pixelSha256": "69f92573751add21176e00daf18b4ae77572c6b17e08ea16d306cd8eac4107aa"
   },
   {
     "file": "not-qr/blank.png",

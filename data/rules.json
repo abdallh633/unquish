@@ -1,0 +1,1147 @@
+{
+  "version": 1,
+  "levels": {
+    "caution": 20,
+    "danger": 60
+  },
+  "rules": [
+    {
+      "id": "payload.javascript",
+      "scope": "payload",
+      "when": {
+        "all": ["type:javascript"]
+      },
+      "points": 100,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "program",
+      "title": "This code contains a program, not a website",
+      "detail": "It starts with javascript: and would run as a program in your browser. A normal QR code never needs this. Do not open it."
+    },
+    {
+      "id": "payload.active-data",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:data.active-content"]
+      },
+      "points": 90,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "program",
+      "title": "This code contains a hidden web page",
+      "detail": "The page is inside the code itself, so there is no website address that you can check. Such pages can copy a login form. Do not open it."
+    },
+    {
+      "id": "payload.internal-link",
+      "scope": "payload",
+      "when": {
+        "all": ["type:dangerous-scheme"]
+      },
+      "points": 90,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "program",
+      "title": "This link opens something inside your device",
+      "detail": "It does not go to a website. It points to files or internal pages of a browser or computer. A normal QR code never needs this."
+    },
+    {
+      "id": "payload.data-file",
+      "scope": "payload",
+      "when": {
+        "all": ["type:data-uri"],
+        "none": ["flag:data.active-content"]
+      },
+      "points": 10,
+      "severity": "low",
+      "group": "program",
+      "title": "This code contains a whole file",
+      "detail": "The content comes from the code itself and not from a website, so there is no address that you can check."
+    },
+    {
+      "id": "payload.hidden-scheme",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:scheme.obfuscated"]
+      },
+      "points": 90,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "hidden",
+      "title": "The link hides what it really is",
+      "detail": "Tabs, line breaks or control characters are hidden in the link. Your phone removes them and opens something else than you see."
+    },
+    {
+      "id": "payload.hidden-in-link",
+      "scope": "payload",
+      "when": {
+        "all": ["type:url"],
+        "any": ["flag:unicode.bidi", "flag:unicode.invisible"]
+      },
+      "points": 80,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "hidden",
+      "title": "This link contains hidden characters",
+      "detail": "The characters are invisible or change the order of the letters, so the link can look different from where it goes. A normal link has none."
+    },
+    {
+      "id": "payload.reversed-text",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:unicode.bidi"],
+        "none": ["type:url"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "group": "hidden",
+      "title": "The text may not read as it looks",
+      "detail": "Hidden characters change the reading direction. They are normal in some Arabic and Hebrew texts, but they can also hide the real end of a file name or link."
+    },
+    {
+      "id": "payload.invisible-text",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:unicode.invisible"],
+        "none": ["type:url"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "group": "hidden",
+      "title": "The text contains characters that you cannot see",
+      "detail": "Some languages need them, for example Persian. In other texts they can hide something. We show them as markers in the content."
+    },
+    {
+      "id": "payload.control-characters",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:unicode.control"]
+      },
+      "points": 5,
+      "severity": "low",
+      "group": "hidden",
+      "title": "The code contains control characters",
+      "detail": "They are not part of normal text. We show them as markers in the content."
+    },
+    {
+      "id": "payload.malformed",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:parse.malformed"],
+        "none": ["type:url"]
+      },
+      "points": 5,
+      "severity": "low",
+      "title": "The code does not follow the rules of its format",
+      "detail": "It may have been made with a mistake. Another app may read it differently than we do."
+    },
+    {
+      "id": "payload.too-long",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:parse.too-long"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "title": "We could not check this text",
+      "detail": "It is longer than a QR code can hold, so we did not look inside."
+    },
+    {
+      "id": "payload.many-links",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:url.many-links"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "title": "We did not check all links in this code",
+      "detail": "It contains more than 10 links, and we only look at the first 10. Normal codes have one or two."
+    },
+    {
+      "id": "payload.wifi-check",
+      "scope": "payload",
+      "when": {
+        "all": ["type:wifi"],
+        "none": ["flag:wifi.open", "flag:wifi.wep"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "wifi",
+      "title": "Only join if you know whose network this is",
+      "detail": "Anyone can put up a code with any network name. Ask the staff if the name is right. Your phone may join this network again by itself later."
+    },
+    {
+      "id": "payload.wifi-wep",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:wifi.wep"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "wifi",
+      "title": "This Wi-Fi has a weak, old protection",
+      "detail": "It uses WEP, which other people nearby can break. Ask for another network, or do not log in or pay while you use it."
+    },
+    {
+      "id": "payload.wifi-open",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:wifi.open"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "wifi",
+      "title": "This Wi-Fi has no password",
+      "detail": "Other people nearby can join it too and may see which websites you use. Ask the staff if the name is right, and use mobile data to log in or pay."
+    },
+    {
+      "id": "payload.wifi-enterprise",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:wifi.enterprise"]
+      },
+      "points": 0,
+      "severity": "info",
+      "title": "This network asks for your user account",
+      "detail": "Only type your user name and password if this is the network of your own company or school."
+    },
+    {
+      "id": "payload.phone-command",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:tel.ussd"]
+      },
+      "points": 30,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "cost",
+      "title": "This may be a command for your phone, not a normal call",
+      "detail": "The number contains * or #. Such numbers can change settings, for example forward your calls to somebody else. Only call it if you know what it does."
+    },
+    {
+      "id": "payload.sms-short-code",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:sms.short-code", "flag:sms.prefilled-body"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "cost",
+      "title": "Sending this message may cost money",
+      "detail": "The message goes to a short number and the text is already written. This can start a paid service. Check the price before you press Send."
+    },
+    {
+      "id": "payload.sms-short-number",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:sms.short-code"],
+        "none": ["flag:sms.prefilled-body"]
+      },
+      "points": 5,
+      "severity": "low",
+      "group": "cost",
+      "title": "A message to a short number can cost more",
+      "detail": "Some short numbers belong to paid services. Check the price before you press Send."
+    },
+    {
+      "id": "payload.short-number",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:tel.short-code"],
+        "none": ["flag:tel.ussd"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "cost",
+      "title": "A call to a short number can cost more",
+      "detail": "What it costs depends on your country and provider. Hotlines and emergency services also have short numbers."
+    },
+    {
+      "id": "payload.prefilled-message",
+      "scope": "payload",
+      "when": {
+        "any": ["flag:email.prefilled-body", "flag:sms.prefilled-body"],
+        "none": ["flag:sms.short-code"]
+      },
+      "points": 0,
+      "severity": "info",
+      "title": "The message is already written",
+      "detail": "Read the text and check who gets it before you press Send."
+    },
+    {
+      "id": "payload.hidden-recipients",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:email.hidden-recipients"]
+      },
+      "points": 10,
+      "severity": "low",
+      "group": "recipients",
+      "title": "The email also goes to hidden recipients",
+      "detail": "There are addresses in the BCC field. Check all recipients before you press Send."
+    },
+    {
+      "id": "payload.many-recipients",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:email.many-recipients"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "recipients",
+      "title": "The email goes to more than one address",
+      "detail": "Check all recipients before you press Send."
+    },
+    {
+      "id": "payload.remote-photo",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:contact.remote-photo"]
+      },
+      "points": 5,
+      "severity": "low",
+      "title": "The contact loads a photo from a website",
+      "detail": "When your phone loads the photo, that website can see your internet address."
+    },
+    {
+      "id": "payload.only-first",
+      "scope": "payload",
+      "when": {
+        "any": ["flag:contact.many-cards", "flag:calendar.many-events"]
+      },
+      "points": 0,
+      "severity": "info",
+      "title": "The code contains more than we show",
+      "detail": "It has several contacts or events, and we only show the first one. Check the others in your phone before you save them."
+    },
+    {
+      "id": "payload.calendar-attachment",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:calendar.has-attachment"]
+      },
+      "points": 5,
+      "severity": "low",
+      "title": "The event comes with an attachment",
+      "detail": "Only open it if you know who made this event."
+    },
+    {
+      "id": "payload.login-secret",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:otpauth.secret"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "login",
+      "title": "This code contains a login secret",
+      "detail": "Only add codes like this from the service's own settings page. Anyone with this code can create your login codes, so do not share a photo of it."
+    },
+    {
+      "id": "payload.login-export",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:otpauth.migration"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "login",
+      "title": "This code holds the secrets of several accounts",
+      "detail": "It is an export from an authenticator app. Never share a photo of it. Only scan it with your own new phone."
+    },
+    {
+      "id": "payload.login-mismatch",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:otpauth.issuer-mismatch"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "title": "The code names two different services",
+      "detail": "Both names should be the same. Check in the settings of the service if this is the right code."
+    },
+    {
+      "id": "payload.payment-check",
+      "scope": "payload",
+      "when": {
+        "any": ["type:emvco", "type:upi", "type:epc"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "payment",
+      "title": "Check the name and the amount before you pay",
+      "detail": "Check that the name shown in your payment app matches the shop. The name in this code is not proof, because anyone can write any name."
+    },
+    {
+      "id": "payload.crypto-check",
+      "scope": "payload",
+      "when": {
+        "all": ["type:crypto"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "payment",
+      "title": "Check the address before you pay",
+      "detail": "Compare it with the address that the shop or person gives you in another way. Nobody can take a crypto payment back for you."
+    },
+    {
+      "id": "payload.contract-call",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:crypto.contract-call"]
+      },
+      "points": 40,
+      "severity": "high",
+      "minLevel": "caution",
+      "group": "payment",
+      "title": "This can give a contract power over your tokens",
+      "detail": "It does more than a simple payment. Some contracts may later take tokens out of your wallet. Only confirm it if you know exactly what this function does."
+    },
+    {
+      "id": "payload.payment-damaged",
+      "scope": "payload",
+      "when": {
+        "any": ["flag:emvco.crc-invalid", "flag:epc.iban-invalid"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "payment",
+      "title": "This payment code is damaged or was changed",
+      "detail": "Its check number is wrong. This can be an honest mistake, but it also happens when somebody edits a code. Ask the shop before you pay."
+    },
+    {
+      "id": "payload.crypto-address-wrong",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:crypto.address-invalid"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "payment",
+      "title": "The payment address is wrong or not complete",
+      "detail": "This can be an honest mistake, but money sent to a wrong address is usually lost. Ask for the address again before you pay."
+    },
+    {
+      "id": "payload.not-a-payment",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:upi.not-payment"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "payment",
+      "title": "This is not a normal payment",
+      "detail": "It starts another action in your payment app, for example a permission to take money again later. Read every step in the app before you agree."
+    },
+    {
+      "id": "payload.extra-fee",
+      "scope": "payload",
+      "when": {
+        "all": ["flag:emvco.fee-set"]
+      },
+      "points": 0,
+      "severity": "info",
+      "title": "The code adds a tip or a fee",
+      "detail": "Check the total amount in your payment app before you pay."
+    },
+    {
+      "id": "link.brand-copied-letters",
+      "scope": "link",
+      "when": {
+        "all": ["fact:brand.homograph"]
+      },
+      "points": 90,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "lookalike",
+      "title": "The name imitates a well-known brand",
+      "detail": "The website name uses look-alike letters or numbers to copy the name of a brand. Real brands do not do this."
+    },
+    {
+      "id": "link.foreign-letters-as-latin",
+      "scope": "link",
+      "when": {
+        "all": ["fact:host.whole-script-confusable"]
+      },
+      "points": 85,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "lookalike",
+      "title": "This address only looks like normal letters",
+      "detail": "A whole word is written in another alphabet, with letters that look the same as a to z. It leads to another website than you read."
+    },
+    {
+      "id": "link.mixed-alphabets",
+      "scope": "link",
+      "when": {
+        "all": ["fact:host.mixed-script"]
+      },
+      "points": 80,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "lookalike",
+      "title": "The address mixes letters from different alphabets",
+      "detail": "One word has letters from more than one alphabet. This makes a wrong address look right. Honest websites do not do this."
+    },
+    {
+      "id": "link.brand-with-bait",
+      "scope": "link",
+      "when": {
+        "all": ["fact:brand.with-bait-word"]
+      },
+      "points": 75,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "lookalike",
+      "title": "A brand name is used to get your trust",
+      "detail": "The address puts the name of a brand next to a word like login, pay or delivery. It is not on our list of the official websites of this brand."
+    },
+    {
+      "id": "link.brand-misspelled",
+      "scope": "link",
+      "when": {
+        "all": ["fact:brand.typosquat"]
+      },
+      "points": 70,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "lookalike",
+      "title": "The name is almost the same as a well-known brand",
+      "detail": "Only one or two letters are different. Such addresses are often made for people who read too fast."
+    },
+    {
+      "id": "link.fake-office",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.gov-words-not-gov", "fact:domain.digits-in-letters"]
+      },
+      "points": 60,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "lookalike",
+      "title": "It looks like a city or government site, but it is not one",
+      "detail": "The address uses words of a public service and a number in place of a letter. It does not have a government ending. Use the official website or the machine."
+    },
+    {
+      "id": "link.brand-on-free-service",
+      "scope": "link",
+      "when": {
+        "all": ["fact:service.free-hosting"],
+        "any": ["fact:brand.combosquat", "fact:brand.in-subdomain", "fact:brand.other-ending"]
+      },
+      "points": 35,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "lookalike",
+      "title": "A page on a shared website uses a brand name",
+      "detail": "Anyone can make a page there and choose the name. Go to the website of the brand yourself if the page asks you to log in or pay."
+    },
+    {
+      "id": "link.brand-on-shared-domain",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.private-suffix"],
+        "any": ["fact:brand.combosquat", "fact:brand.in-subdomain", "fact:brand.other-ending"]
+      },
+      "points": 35,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "lookalike",
+      "title": "A page on a shared website uses a brand name",
+      "detail": "Anyone can make a page there and choose the name. Go to the website of the brand yourself if the page asks you to log in or pay."
+    },
+    {
+      "id": "link.brand-in-name",
+      "scope": "link",
+      "when": {
+        "all": ["fact:brand.combosquat"]
+      },
+      "points": 30,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "lookalike",
+      "title": "A brand name is only a part of this address",
+      "detail": "We do not know this address as an official website of the brand. It can be a partner or a fan page, but also a copy."
+    },
+    {
+      "id": "link.brand-in-front",
+      "scope": "link",
+      "when": {
+        "all": ["fact:brand.in-subdomain"]
+      },
+      "points": 30,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "lookalike",
+      "title": "The brand name is not the real website",
+      "detail": "The brand only stands in the front part of the address. The website belongs to the name that we show under \"You would actually visit\"."
+    },
+    {
+      "id": "link.address-in-front",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.address-in-front"]
+      },
+      "points": 30,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "lookalike",
+      "title": "Another web address stands in front of the real one",
+      "detail": "The first part looks like a whole web address, but it does not count. The real website is the name that we show under \"You would actually visit\"."
+    },
+    {
+      "id": "link.letters-with-marks",
+      "scope": "link",
+      "when": {
+        "all": ["fact:host.confusable-chars"]
+      },
+      "points": 10,
+      "severity": "low",
+      "group": "lookalike",
+      "title": "Some letters look like other letters",
+      "detail": "They can be normal in another language, but they are also used to copy names. Read the address letter by letter."
+    },
+    {
+      "id": "link.public-service-words",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.gov-words-not-gov"]
+      },
+      "points": 10,
+      "severity": "low",
+      "group": "lookalike",
+      "title": "It uses words of a public service, without a government ending",
+      "detail": "Many real cities and parking companies have such addresses. Compare it with the address on the machine, the letter or the official website."
+    },
+    {
+      "id": "link.brand-other-ending",
+      "scope": "link",
+      "when": {
+        "all": ["fact:brand.other-ending"]
+      },
+      "points": 5,
+      "severity": "low",
+      "group": "lookalike",
+      "title": "It has the name of a brand, but another ending",
+      "detail": "It can be the website of the brand in another country. We do not know this ending, so check it before you log in or pay."
+    },
+    {
+      "id": "link.fake-address-in-front",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.userinfo-looks-like-domain"]
+      },
+      "points": 85,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "before-at",
+      "title": "The link hides where it really goes",
+      "detail": "It starts with something that looks like a web address, but that part does not count. The real website comes after the @ sign."
+    },
+    {
+      "id": "link.brand-behind-at",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.userinfo", "fact:brand.in-path"]
+      },
+      "points": 80,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "before-at",
+      "title": "The link uses a brand to hide where it goes",
+      "detail": "It has extra text before an @ sign and the address of a brand at the end. None of them is the real website."
+    },
+    {
+      "id": "link.text-before-at",
+      "scope": "link",
+      "when": {
+        "any": ["fact:url.userinfo", "fact:url.password-in-url"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "before-at",
+      "title": "The link has extra text before the @ sign",
+      "detail": "Browsers do not use this text to choose the website. Normal links for visitors do not have it."
+    },
+    {
+      "id": "link.brand-in-path",
+      "scope": "link",
+      "when": {
+        "all": ["fact:brand.in-path"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "title": "The address of a brand stands at the end of the link",
+      "detail": "This part does not decide where you go. You would not visit the website of the brand."
+    },
+    {
+      "id": "link.disguised-number",
+      "scope": "link",
+      "when": {
+        "all": ["fact:host.ip-obfuscated"]
+      },
+      "points": 85,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "number",
+      "title": "The link hides its address in an unusual number",
+      "detail": "The website is written as a number in a form that people cannot read. Honest websites use a name."
+    },
+    {
+      "id": "link.number-address",
+      "scope": "link",
+      "when": {
+        "any": ["fact:host.ipv4", "fact:host.ipv6"],
+        "none": ["fact:host.private-network"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "number",
+      "title": "The link goes to a number, not to a name",
+      "detail": "You cannot see who owns it. Public websites normally have a name."
+    },
+    {
+      "id": "link.local-network",
+      "scope": "link",
+      "when": {
+        "all": ["fact:host.private-network"]
+      },
+      "points": 5,
+      "severity": "low",
+      "group": "number",
+      "title": "The link goes to a device near you",
+      "detail": "It opens something in your own network, for example a router or printer. This is normal when you set up a device, but not on a poster."
+    },
+    {
+      "id": "link.twice-hidden",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.double-encoding", "fact:url.encoded-host"]
+      },
+      "points": 75,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "encoding",
+      "title": "The link hides its address behind codes",
+      "detail": "Parts of the link are written as codes, and some of them twice. This hides where it goes. Honest links do not need this."
+    },
+    {
+      "id": "link.hidden-host",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.encoded-host"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "encoding",
+      "title": "The name of the website is written in codes",
+      "detail": "Some letters are written as a % sign and a number, so you cannot read the name easily. Browsers still understand it."
+    },
+    {
+      "id": "link.rewritten-host",
+      "scope": "link",
+      "when": {
+        "all": ["fact:host.fullwidth-or-normalised"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "encoding",
+      "title": "Your browser would change the name of this website",
+      "detail": "It is written with unusual signs that a browser turns into normal letters. Look at the name that we show under \"You would actually visit\"."
+    },
+    {
+      "id": "link.broken-name",
+      "scope": "link",
+      "when": {
+        "all": ["fact:host.punycode-invalid"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "minLevel": "caution",
+      "title": "A part of the address cannot be read",
+      "detail": "It looks like a name in another alphabet, but it is not valid. We cannot show you how it is meant to look."
+    },
+    {
+      "id": "link.encoded-path",
+      "scope": "link",
+      "when": {
+        "any": ["fact:url.heavy-encoding", "fact:url.double-encoding"],
+        "none": ["fact:url.unicode-in-path"]
+      },
+      "points": 8,
+      "severity": "low",
+      "group": "encoding",
+      "title": "The link is hard to read",
+      "detail": "Many letters are written as codes with a % sign. Some systems make such links, but it can also hide words."
+    },
+    {
+      "id": "link.download",
+      "scope": "link",
+      "when": {
+        "all": ["fact:path.download-file"]
+      },
+      "points": 25,
+      "severity": "medium",
+      "minLevel": "caution",
+      "title": "This link may download an app or a program",
+      "detail": "A menu, a ticket or a payment does not need this. Install apps only from the app store of your phone."
+    },
+    {
+      "id": "link.brand-without-encryption",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.http"],
+        "any": [
+          "fact:brand.homograph",
+          "fact:brand.typosquat",
+          "fact:brand.combosquat",
+          "fact:brand.with-bait-word",
+          "fact:brand.other-ending",
+          "fact:brand.in-subdomain",
+          "fact:brand.in-path"
+        ]
+      },
+      "points": 20,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "connection",
+      "title": "A brand name, but no secure connection",
+      "detail": "The link uses http, so the connection is not encrypted. Large brands use https today. Do not log in or pay there."
+    },
+    {
+      "id": "link.http",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.http"],
+        "none": ["fact:host.private-network"]
+      },
+      "points": 8,
+      "severity": "low",
+      "group": "connection",
+      "title": "The connection is not encrypted",
+      "detail": "Other people on the same network could read along. Do not type passwords or card numbers on this website."
+    },
+    {
+      "id": "link.port",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.non-default-port"],
+        "none": ["fact:host.private-network"]
+      },
+      "points": 5,
+      "severity": "low",
+      "title": "The link uses an unusual port number",
+      "detail": "Most public websites do not need one. It is normal for devices and test systems."
+    },
+    {
+      "id": "link.not-openable",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.not-openable"]
+      },
+      "points": 0,
+      "severity": "info",
+      "title": "A browser cannot open this link",
+      "detail": "It is not complete or has a mistake, so we cannot say where it goes."
+    },
+    {
+      "id": "link.no-domain",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.no-registrable"],
+        "none": ["fact:host.private-network", "fact:domain.private-suffix"]
+      },
+      "points": 3,
+      "severity": "low",
+      "title": "This is not a normal website name",
+      "detail": "Public websites have a name and an ending, like example.com. This one may only work inside a company or a home."
+    },
+    {
+      "id": "link.changeable-target",
+      "scope": "link",
+      "when": {
+        "all": ["fact:service.dynamic-qr"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "unknown-target",
+      "title": "We can't see where this goes without opening it",
+      "detail": "It leads to a service for QR codes that sends you on to another website. Many printed codes work like this. The owner can change the target at any time."
+    },
+    {
+      "id": "link.short",
+      "scope": "link",
+      "when": {
+        "all": ["fact:service.shortener"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "unknown-target",
+      "title": "We can't see where this short link goes without opening it",
+      "detail": "It leads to a service that sends you on to another website. If you open it, check the address in your browser before you type anything."
+    },
+    {
+      "id": "link.ipfs",
+      "scope": "link",
+      "when": {
+        "all": ["fact:service.ipfs-gateway"]
+      },
+      "points": 20,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "shared-host",
+      "title": "The page is on a network where files are hard to remove",
+      "detail": "It comes from IPFS. Anyone can put a page there without giving a name. Do not log in or pay there."
+    },
+    {
+      "id": "link.free-service",
+      "scope": "link",
+      "when": {
+        "all": ["fact:service.free-hosting"]
+      },
+      "points": 5,
+      "severity": "low",
+      "group": "shared-host",
+      "title": "Anyone can make a page on this website",
+      "detail": "It is a service for forms, files or small websites. Its good name says nothing about who made this page."
+    },
+    {
+      "id": "link.shared-domain",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.private-suffix"]
+      },
+      "points": 3,
+      "severity": "low",
+      "group": "shared-host",
+      "title": "Many different people have pages under this address",
+      "detail": "A hosting company gives these names to its customers. The name of the company says nothing about who made this page."
+    },
+    {
+      "id": "link.sends-on",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.nested-url"]
+      },
+      "points": 3,
+      "severity": "low",
+      "title": "There is another link inside this link",
+      "detail": "The website may send you on to it. This is normal for login pages. We checked the inner link too."
+    },
+    {
+      "id": "link.personal-data",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.data-in-query"]
+      },
+      "points": 3,
+      "severity": "low",
+      "title": "The link carries extra data",
+      "detail": "It contains an email address or a long value. The website can use it to see which code or person the visit comes from."
+    },
+    {
+      "id": "link.very-long",
+      "scope": "link",
+      "when": {
+        "all": ["fact:url.very-long"]
+      },
+      "points": 3,
+      "severity": "low",
+      "title": "The link is very long",
+      "detail": "Long links are hard to check by eye. Look at the name that we show under \"You would actually visit\"."
+    },
+    {
+      "id": "link.many-parts",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.deep-subdomain"]
+      },
+      "points": 8,
+      "severity": "low",
+      "title": "The address has many parts in front of the real name",
+      "detail": "On a small screen you may only see the first parts. The real website is the name that we show under \"You would actually visit\"."
+    },
+    {
+      "id": "link.many-hyphens",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.many-hyphens"]
+      },
+      "points": 8,
+      "severity": "low",
+      "title": "The name has many hyphens",
+      "detail": "Most companies have a short name with few hyphens. Read it slowly, word by word."
+    },
+    {
+      "id": "link.long-name",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.long-label"]
+      },
+      "points": 3,
+      "severity": "low",
+      "title": "A part of the address is very long",
+      "detail": "Long names are hard to check by eye. Some are made by computers."
+    },
+    {
+      "id": "link.digit-in-name",
+      "scope": "link",
+      "when": {
+        "all": ["fact:domain.digits-in-letters"],
+        "none": ["fact:domain.gov-words-not-gov"]
+      },
+      "points": 5,
+      "severity": "low",
+      "title": "The name has a number between its letters",
+      "detail": "Many honest names have one, but a number can also stand in place of a letter, like 0 for o or 1 for l."
+    },
+    {
+      "id": "scan.sticker",
+      "scope": "scan",
+      "when": {
+        "all": ["scan:scan.overlapping-destinations"]
+      },
+      "points": 80,
+      "severity": "high",
+      "minLevel": "danger",
+      "group": "several-codes",
+      "title": "A code may have been stuck over another one",
+      "detail": "Two codes touch each other and lead to different websites. Do not open them. Ask the staff, or type the address from the sign yourself."
+    },
+    {
+      "id": "scan.overlapping",
+      "scope": "scan",
+      "when": {
+        "all": ["scan:scan.overlapping-codes"]
+      },
+      "points": 30,
+      "severity": "medium",
+      "minLevel": "caution",
+      "group": "several-codes",
+      "title": "Two codes touch each other",
+      "detail": "Printed codes have space around them. Look closely if one of them is a sticker, and ask the staff if you are not sure."
+    },
+    {
+      "id": "scan.different-websites",
+      "scope": "scan",
+      "when": {
+        "all": ["scan:scan.different-destinations"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "several-codes",
+      "title": "The codes lead to different websites",
+      "detail": "This is normal for links to two app stores, for example. Check that you open the right one."
+    },
+    {
+      "id": "scan.several",
+      "scope": "scan",
+      "when": {
+        "all": ["scan:scan.multiple-codes"],
+        "none": ["scan:scan.different-destinations"]
+      },
+      "points": 0,
+      "severity": "info",
+      "group": "several-codes",
+      "title": "There is more than one code in this photo",
+      "detail": "Check that you open the right one."
+    }
+  ],
+  "positives": [
+    {
+      "id": "link.official-domain",
+      "when": {
+        "all": ["fact:brand.official-domain"],
+        "none": ["fact:service.free-hosting", "fact:url.nested-url", "fact:url.userinfo"]
+      },
+      "cancels": [
+        "link.very-long",
+        "link.personal-data",
+        "link.many-parts",
+        "link.many-hyphens",
+        "link.long-name",
+        "link.digit-in-name",
+        "link.encoded-path"
+      ],
+      "title": "This is an official website of a known brand",
+      "detail": "The address is on our list of official websites. Other people may still write or share things there, so read before you pay or log in."
+    }
+  ],
+  "ignored": [
+    {
+      "id": "fact:url.unicode-in-path",
+      "reason": "Normal in honest links in other languages."
+    },
+    {
+      "id": "flag:text.contains-link",
+      "reason": "We check the link itself. That it stands in a text means nothing."
+    },
+    {
+      "id": "flag:text.schemeless-link",
+      "reason": "We check the link itself. Many honest posters print only the short address."
+    },
+    {
+      "id": "flag:intent.fallback-url",
+      "reason": "We check the web page itself like any other link."
+    },
+    {
+      "id": "flag:wifi.hidden",
+      "reason": "Some honest networks hide their name. It changes nothing for the person who joins."
+    },
+    {
+      "id": "flag:contact.many-entries",
+      "reason": "Many honest companies have a lot of phone numbers."
+    },
+    {
+      "id": "flag:calendar.has-alarm",
+      "reason": "A reminder is normal for an event."
+    },
+    {
+      "id": "flag:crypto.amount-set",
+      "reason": "Normal for a shop. The finding about payments already says what to check."
+    },
+    {
+      "id": "flag:upi.amount-set",
+      "reason": "Normal for a shop. The finding about payments already says what to check."
+    },
+    {
+      "id": "flag:emvco.amount-set",
+      "reason": "Normal for a shop. The finding about payments already says what to check."
+    },
+    {
+      "id": "flag:epc.amount-set",
+      "reason": "Normal for an invoice. The finding about payments already says what to check."
+    },
+    {
+      "id": "flag:emvco.dynamic",
+      "reason": "Normal for a payment terminal, which makes a new code for every customer."
+    },
+    {
+      "id": "flag:emvco.unknown-tag",
+      "reason": "Some countries use fields of their own. It says nothing about the shop."
+    },
+    {
+      "id": "fact:host.punycode",
+      "reason": "Normal for honest websites in other languages. Tricky letters have their own facts."
+    },
+    {
+      "id": "fact:host.trailing-dot",
+      "reason": "It does not change where the link goes."
+    },
+    {
+      "id": "fact:url.encoded-separator",
+      "reason": "Normal in honest links of shops and document systems."
+    }
+  ]
+}

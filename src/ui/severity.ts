@@ -1,10 +1,9 @@
+import type { SeverityLevel } from '../core/rules/types.ts';
 import { el } from './dom.ts';
 import { icon, type IconName } from './icons.ts';
 
-export type SeverityLevel = 'safe' | 'info' | 'caution' | 'danger';
-
 export const severityLevels: Record<SeverityLevel, { label: string; icon: IconName }> = {
-  safe: { label: 'Looks safe', icon: 'circle-check' },
+  safe: { label: 'No warning signs', icon: 'circle-check' },
   info: { label: 'Information', icon: 'info' },
   caution: { label: 'Be careful', icon: 'triangle-alert' },
   danger: { label: 'Likely dangerous', icon: 'octagon-alert' },

@@ -23,6 +23,8 @@ npm run dev
 
 `npm run psl:check` shows if the list of domain endings is old. `npm run confusables` makes the table of look-alike letters again.
 
+All risk rules are in `data/rules.json`. After a new flag or fact, run `npm run rules:schema`. `npm run eval -- <file>` measures false alarms with your own list of website names. It opens nothing.
+
 The QR test images are in `tests/fixtures/qr`. `npm run fixtures` makes them again (needs Python 3.12).
 
 ## Licence

@@ -3,493 +3,575 @@
     "input": "https://example.com/",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://www.example.com/menu?table=7",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://shop.example.co.uk/",
     "visit": "example.co.uk",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://kedai.example.com.my/bayar",
     "visit": "example.com.my",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "www.example.com/menu",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/photos.zip",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/report.pdf",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/a%20b",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/search?q=parking+near+me",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://EXAMPLE.com/",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com:443/",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://a.b.c.example.com/",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://northwind-bank.test/",
     "visit": "northwind-bank.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://velocity.test/",
     "visit": "velocity.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://syntax.test/",
     "visit": "syntax.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://parkinson.test/",
     "visit": "parkinson.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://b2b.test/",
     "visit": "b2b.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://route66.test/",
     "visit": "route66.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://2fast.test/",
     "visit": "2fast.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://pineapple.test/",
     "visit": "pineapple.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://applegate.test/",
     "visit": "applegate.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://apple-orchard.test/",
     "visit": "apple-orchard.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://snapple.test/",
     "visit": "snapple.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://stream.test/",
     "visit": "stream.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://steam-cleaning.test/",
     "visit": "steam-cleaning.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://purchase.test/",
     "visit": "purchase.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://chase-smith.test/",
     "visit": "chase-smith.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://groups.test/",
     "visit": "groups.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://upset.test/",
     "visit": "upset.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://cloud.test/",
     "visit": "cloud.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://email.test/",
     "visit": "email.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://horizon.test/",
     "visit": "horizon.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://input.test/",
     "visit": "input.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://first.test/",
     "visit": "first.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://mattress.test/",
     "visit": "mattress.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://chocolatte.test/",
     "visit": "chocolatte.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://amazone.test/",
     "visit": "amazone.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://republicbank.test/",
     "visit": "republicbank.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://mybank.test/",
     "visit": "mybank.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://goggles.test/",
     "visit": "goggles.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://paypay.test/",
     "visit": "paypay.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://turktelekom.test/",
     "visit": "turktelekom.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://economic-outlook.test/",
     "visit": "economic-outlook.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://hasil-carian.test/",
     "visit": "hasil-carian.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://adobe-houses.test/",
     "visit": "adobe-houses.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://openair.test/",
     "visit": "openair.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://parking.example.gov.my/pay",
     "visit": "example.gov.my",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://tax.example.gov.uk/",
     "visit": "example.gov.uk",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://city.example.gov/",
     "visit": "example.gov",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "http://example.com/",
     "visit": "example.com",
     "expectedFacts": ["url.http"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com:8443/",
     "visit": "example.com",
     "expectedFacts": ["url.non-default-port"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "example.com:8080/menu",
     "visit": "example.com",
     "expectedFacts": ["url.non-default-port"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "http://example.com:80/",
     "visit": "example.com",
     "expectedFacts": ["url.http"],
-    "notFacts": ["url.non-default-port"]
+    "notFacts": ["url.non-default-port"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://",
     "visit": null,
     "expectedFacts": ["url.not-openable"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://a b.test/",
     "visit": null,
     "expectedFacts": ["url.not-openable"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://1.2.3.4.5/",
     "visit": null,
     "expectedFacts": ["url.not-openable"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com:99999/",
     "visit": null,
     "expectedFacts": ["url.not-openable"],
-    "notFacts": ["url.non-default-port"]
+    "notFacts": ["url.non-default-port"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://user@example.com/",
     "visit": "example.com",
     "expectedFacts": ["url.userinfo"],
-    "notFacts": ["url.userinfo-looks-like-domain", "url.password-in-url"]
+    "notFacts": ["url.userinfo-looks-like-domain", "url.password-in-url"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://user:secret@example.com/",
     "visit": "example.com",
     "expectedFacts": ["url.userinfo", "url.password-in-url"],
-    "notFacts": ["url.userinfo-looks-like-domain"]
+    "notFacts": ["url.userinfo-looks-like-domain"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://www.example.com@northwind-bank.test/login",
     "visit": "northwind-bank.test",
     "expectedFacts": ["url.userinfo", "url.userinfo-looks-like-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://northwind-bank.example@evil.test/",
     "visit": "evil.test",
     "expectedFacts": ["url.userinfo", "url.userinfo-looks-like-domain"],
-    "notFacts": ["url.password-in-url"]
+    "notFacts": ["url.password-in-url"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://northwind-bank.example%2Flogin@evil.test/",
     "visit": "evil.test",
     "expectedFacts": ["url.userinfo", "url.userinfo-looks-like-domain"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://john.smith@evil.test/",
     "visit": "evil.test",
     "expectedFacts": ["url.userinfo"],
-    "notFacts": ["url.userinfo-looks-like-domain"]
+    "notFacts": ["url.userinfo-looks-like-domain"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://example.com/@user",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://203.0.113.7/",
     "visit": "203.0.113.7",
     "expectedFacts": ["host.ipv4"],
-    "notFacts": ["host.ip-obfuscated", "host.private-network"]
+    "notFacts": ["host.ip-obfuscated", "host.private-network"],
+    "expectedLevel": "caution"
   },
   {
     "input": "http://3405803783/",
     "visit": "203.0.113.7",
     "expectedFacts": ["url.http", "host.ipv4", "host.ip-obfuscated"],
-    "notFacts": ["host.private-network"]
+    "notFacts": ["host.private-network"],
+    "expectedLevel": "danger"
   },
   {
     "input": "http://0xcb007107/",
     "visit": "203.0.113.7",
     "expectedFacts": ["host.ipv4", "host.ip-obfuscated"],
-    "notFacts": ["host.private-network"]
+    "notFacts": ["host.private-network"],
+    "expectedLevel": "danger"
   },
   {
     "input": "http://0313.0.0161.07/",
     "visit": "203.0.113.7",
     "expectedFacts": ["host.ipv4", "host.ip-obfuscated"],
-    "notFacts": ["host.private-network"]
+    "notFacts": ["host.private-network"],
+    "expectedLevel": "danger"
   },
   {
     "input": "http://203.0.28935/",
     "visit": "203.0.113.7",
     "expectedFacts": ["host.ipv4", "host.ip-obfuscated"],
-    "notFacts": ["host.private-network"]
+    "notFacts": ["host.private-network"],
+    "expectedLevel": "danger"
   },
   {
     "input": "http://2130706433/",
     "visit": "127.0.0.1",
     "expectedFacts": ["host.ipv4", "host.ip-obfuscated", "host.private-network"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "danger"
   },
   {
     "input": "http://192.168.1.1/admin",
     "visit": "192.168.1.1",
     "expectedFacts": ["host.ipv4", "host.private-network"],
-    "notFacts": ["host.ip-obfuscated"]
+    "notFacts": ["host.ip-obfuscated"],
+    "expectedLevel": "info"
   },
   {
     "input": "http://10.0.0.5:8080/",
     "visit": "10.0.0.5",
     "expectedFacts": ["host.ipv4", "host.private-network", "url.non-default-port"],
-    "notFacts": ["host.ip-obfuscated"]
+    "notFacts": ["host.ip-obfuscated"],
+    "expectedLevel": "info"
   },
   {
     "input": "http://172.16.4.4/",
     "visit": "172.16.4.4",
     "expectedFacts": ["host.private-network"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "http://172.32.4.4/",
     "visit": "172.32.4.4",
     "expectedFacts": ["host.ipv4"],
-    "notFacts": ["host.private-network"]
+    "notFacts": ["host.private-network"],
+    "expectedLevel": "caution"
   },
   {
     "input": "http://169.254.10.10/",
     "visit": "169.254.10.10",
     "expectedFacts": ["host.private-network"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "http://[::1]/",
     "visit": "[::1]",
     "expectedFacts": ["host.ipv6", "host.private-network"],
-    "notFacts": ["host.ipv4"]
+    "notFacts": ["host.ipv4"],
+    "expectedLevel": "info"
   },
   {
     "input": "http://[2001:db8::1]/",
     "visit": "[2001:db8::1]",
     "expectedFacts": ["host.ipv6"],
-    "notFacts": ["host.private-network"]
+    "notFacts": ["host.private-network"],
+    "expectedLevel": "caution"
   },
   {
     "input": "http://[fe80::1]/",
     "visit": "[fe80::1]",
     "expectedFacts": ["host.ipv6", "host.private-network"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "http://[::ffff:192.168.0.1]/",
     "visit": "[::ffff:c0a8:1]",
     "expectedFacts": ["host.ipv6", "host.private-network"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "http://localhost:3000/",
     "visit": "localhost",
     "expectedFacts": ["host.private-network", "domain.no-registrable", "url.non-default-port"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "http://printer.local/",
     "visit": "printer.local",
     "expectedFacts": ["host.private-network"],
-    "notFacts": ["host.ipv4"]
+    "notFacts": ["host.ipv4"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://intranet/",
     "visit": "intranet",
     "expectedFacts": ["domain.no-registrable"],
-    "notFacts": ["host.private-network"]
+    "notFacts": ["host.private-network"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://bücher.example/",
@@ -501,7 +583,8 @@
       "host.confusable-chars",
       "host.fullwidth-or-normalised",
       "host.punycode-invalid"
-    ]
+    ],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://xn--bcher-kva.example/",
@@ -512,594 +595,756 @@
       "host.whole-script-confusable",
       "host.confusable-chars",
       "host.punycode-invalid"
-    ]
+    ],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://пример.test/",
     "visit": "пример.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://例え.test/",
     "visit": "例え.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://カフェ東京.test/",
     "visit": "カフェ東京.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://مثال.test/",
     "visit": "مثال.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://דוגמה.test/",
     "visit": "דוגמה.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://παράδειγμα.test/",
     "visit": "παράδειγμα.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://ตัวอย่าง.test/",
     "visit": "ตัวอย่าง.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://예시.test/",
     "visit": "예시.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable", "host.confusable-chars"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://cafe東京.test/",
     "visit": "cafe東京.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://пример24.test/",
     "visit": "пример24.test",
     "expectedFacts": ["host.punycode"],
-    "notFacts": ["host.mixed-script", "host.whole-script-confusable"]
+    "notFacts": ["host.mixed-script", "host.whole-script-confusable"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://nоrthwind.test/",
     "visit": "xn--nrthwind-nbh.test",
     "expectedFacts": ["host.punycode", "host.mixed-script", "host.confusable-chars"],
-    "notFacts": ["host.whole-script-confusable", "host.fullwidth-or-normalised"]
+    "notFacts": ["host.whole-script-confusable", "host.fullwidth-or-normalised"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://nοrthwind.test/",
     "visit": "xn--nrthwind-zdg.test",
     "expectedFacts": ["host.punycode", "host.mixed-script", "host.confusable-chars"],
-    "notFacts": ["host.whole-script-confusable"]
+    "notFacts": ["host.whole-script-confusable"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://xn--nrthwind-nbh.test/",
     "visit": "xn--nrthwind-nbh.test",
     "expectedFacts": ["host.punycode", "host.mixed-script", "host.confusable-chars"],
-    "notFacts": ["host.punycode-invalid"]
+    "notFacts": ["host.punycode-invalid"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://ѕсоре.test/",
     "visit": "xn--e1argc3h.test",
     "expectedFacts": ["host.punycode", "host.whole-script-confusable", "host.confusable-chars"],
-    "notFacts": ["host.mixed-script"]
+    "notFacts": ["host.mixed-script"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://xn--99zzzz.test/",
     "visit": "xn--99zzzz.test",
     "expectedFacts": ["host.punycode", "host.punycode-invalid"],
-    "notFacts": ["host.mixed-script"]
+    "notFacts": ["host.mixed-script"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://ｎｏｒｔｈｗｉｎｄ.test/",
     "visit": "northwind.test",
     "expectedFacts": ["host.fullwidth-or-normalised"],
-    "notFacts": ["host.punycode", "host.confusable-chars"]
+    "notFacts": ["host.punycode", "host.confusable-chars"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://north。test/",
     "visit": "north.test",
     "expectedFacts": ["host.fullwidth-or-normalised"],
-    "notFacts": ["host.punycode"]
+    "notFacts": ["host.punycode"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://%6eorthwind.test/",
     "visit": "northwind.test",
     "expectedFacts": ["url.encoded-host"],
-    "notFacts": ["host.fullwidth-or-normalised"]
+    "notFacts": ["host.fullwidth-or-normalised"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://example.com./",
     "visit": "example.com",
     "expectedFacts": ["host.trailing-dot"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://someone.github.io/",
     "visit": "someone.github.io",
     "expectedFacts": ["domain.private-suffix"],
-    "notFacts": ["domain.no-registrable", "service.free-hosting"]
+    "notFacts": ["domain.no-registrable", "service.free-hosting"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://a.name.pages.dev/x",
     "visit": "name.pages.dev",
     "expectedFacts": ["domain.private-suffix"],
-    "notFacts": ["domain.no-registrable"]
+    "notFacts": ["domain.no-registrable"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://github.io/",
     "visit": "github.io",
     "expectedFacts": ["domain.no-registrable", "domain.private-suffix"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://a.b.c.d.example.com/",
     "visit": "example.com",
     "expectedFacts": ["domain.deep-subdomain"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.test/",
     "visit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.test",
     "expectedFacts": ["domain.long-label"],
-    "notFacts": ["domain.many-hyphens"]
+    "notFacts": ["domain.many-hyphens"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://secure-login-my-account.test/",
     "visit": "secure-login-my-account.test",
     "expectedFacts": ["domain.many-hyphens"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://paym3nt.test/",
     "visit": "paym3nt.test",
     "expectedFacts": ["domain.digits-in-letters"],
-    "notFacts": ["domain.gov-words-not-gov"]
+    "notFacts": ["domain.gov-words-not-gov"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://paymeter-c1ty.test/pay",
     "visit": "paymeter-c1ty.test",
     "expectedFacts": ["domain.digits-in-letters", "domain.gov-words-not-gov"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://cityparking.test/",
     "visit": "cityparking.test",
     "expectedFacts": ["domain.gov-words-not-gov"],
-    "notFacts": ["domain.digits-in-letters"]
+    "notFacts": ["domain.digits-in-letters"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://toll-payment.test/",
     "visit": "toll-payment.test",
     "expectedFacts": ["domain.gov-words-not-gov"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://city-council.test/",
     "visit": "city-council.test",
     "expectedFacts": ["domain.gov-words-not-gov"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://police.gov.my.pay.test/",
     "visit": "pay.test",
+    "expectedFacts": ["domain.address-in-front"],
+    "notFacts": ["domain.gov-words-not-gov"],
+    "expectedLevel": "caution"
+  },
+  {
+    "input": "https://northwind-bank.com.secure-login.test/",
+    "visit": "secure-login.test",
+    "expectedFacts": ["domain.address-in-front"],
+    "notFacts": ["*"],
+    "expectedLevel": "caution"
+  },
+  {
+    "input": "https://www.northwind.co.uk.parcel.test/",
+    "visit": "parcel.test",
+    "expectedFacts": ["domain.deep-subdomain", "domain.address-in-front"],
+    "notFacts": ["*"],
+    "expectedLevel": "caution"
+  },
+  {
+    "input": "https://www.net.example.com/",
+    "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["domain.gov-words-not-gov"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
+  },
+  {
+    "input": "https://com.example.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
+  },
+  {
+    "input": "https://www.com.example.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
+  },
+  {
+    "input": "https://my.example.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
+  },
+  {
+    "input": "https://shop.my.example.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
+  },
+  {
+    "input": "https://www.org.example.com/",
+    "visit": "example.com",
+    "expectedFacts": [],
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
+  },
+  {
+    "input": "https://оса.рф/",
+    "visit": "оса.рф",
+    "expectedFacts": ["host.punycode"],
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/?a=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&b=yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy&c=zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
     "visit": "example.com",
     "expectedFacts": ["url.very-long"],
-    "notFacts": ["url.data-in-query"]
+    "notFacts": ["url.data-in-query"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/?token=a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
     "visit": "example.com",
     "expectedFacts": ["url.data-in-query"],
-    "notFacts": ["url.very-long"]
+    "notFacts": ["url.very-long"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/?email=alex%40example.com",
     "visit": "example.com",
     "expectedFacts": ["url.data-in-query"],
-    "notFacts": ["url.nested-url"]
+    "notFacts": ["url.nested-url"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/%6C%6F%67%69%6E",
     "visit": "example.com",
     "expectedFacts": ["url.heavy-encoding"],
-    "notFacts": ["url.double-encoding"]
+    "notFacts": ["url.double-encoding"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/%252e%252e/a",
     "visit": "example.com",
     "expectedFacts": ["url.double-encoding"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/a%2Fb%40c",
     "visit": "example.com",
     "expectedFacts": ["url.encoded-separator"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/меню",
     "visit": "example.com",
     "expectedFacts": ["url.unicode-in-path"],
-    "notFacts": ["host.punycode"]
+    "notFacts": ["host.punycode"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://bit.ly/3abcde",
     "visit": "bit.ly",
     "expectedFacts": ["service.shortener"],
-    "notFacts": ["service.dynamic-qr"]
+    "notFacts": ["service.dynamic-qr"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://tinyurl.com/abc",
     "visit": "tinyurl.com",
     "expectedFacts": ["service.shortener"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://qrco.de/bexample",
     "visit": "qrco.de",
     "expectedFacts": ["service.dynamic-qr"],
-    "notFacts": ["service.shortener"]
+    "notFacts": ["service.shortener"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://l.ead.me/abc",
     "visit": "ead.me",
     "expectedFacts": ["service.dynamic-qr"],
-    "notFacts": ["service.shortener"]
+    "notFacts": ["service.shortener"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://uqr.to/abc",
     "visit": "uqr.to",
     "expectedFacts": ["service.dynamic-qr"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://docs.google.com/forms/d/e/abc/viewform",
     "visit": "google.com",
     "expectedFacts": ["service.free-hosting", "brand.official-domain"],
-    "notFacts": ["brand.combosquat"]
+    "notFacts": ["brand.combosquat"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://sites.google.com/view/northwind",
     "visit": "google.com",
     "expectedFacts": ["service.free-hosting", "brand.official-domain"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://northwind.weebly.com/",
     "visit": "weebly.com",
     "expectedFacts": ["service.free-hosting"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://www.weebly.com/",
     "visit": "weebly.com",
     "expectedFacts": [],
-    "notFacts": ["service.free-hosting"]
+    "notFacts": ["service.free-hosting"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://forms.gle/abc",
     "visit": "forms.gle",
     "expectedFacts": ["service.free-hosting"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://ipfs.io/ipfs/bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi",
     "visit": "ipfs.io",
     "expectedFacts": ["service.ipfs-gateway"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://gateway.example.com/ipfs/bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi/index.html",
     "visit": "example.com",
     "expectedFacts": ["service.ipfs-gateway"],
-    "notFacts": ["service.free-hosting"]
+    "notFacts": ["service.free-hosting"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi.ipfs.dweb.link/",
     "visit": "bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi.ipfs.dweb.link",
     "expectedFacts": ["service.ipfs-gateway"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://example.com/login?redirect=https%3A%2F%2Fevil.test%2Fa",
     "visit": "example.com",
     "expectedFacts": ["url.nested-url"],
-    "notFacts": ["url.data-in-query", "url.encoded-separator"]
+    "notFacts": ["url.data-in-query", "url.encoded-separator"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/login?next=https%253A%252F%252Fevil.test",
     "visit": "example.com",
     "expectedFacts": ["url.nested-url", "url.double-encoding"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/out?url=//evil.test/a",
     "visit": "example.com",
     "expectedFacts": ["url.nested-url"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/out?url=evil.test/a",
     "visit": "example.com",
     "expectedFacts": ["url.nested-url"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/search?name=evil.test",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["url.nested-url"]
+    "notFacts": ["url.nested-url"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/?next=/account",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["url.nested-url"]
+    "notFacts": ["url.nested-url"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://example.com/proxy/https://evil.test/a",
     "visit": "example.com",
     "expectedFacts": ["url.nested-url"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/#url=https://evil.test",
     "visit": "example.com",
     "expectedFacts": ["url.nested-url"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "info"
   },
   {
     "input": "https://example.com/get/menu.apk",
     "visit": "example.com",
     "expectedFacts": ["path.download-file"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://example.com/profile.mobileconfig",
     "visit": "example.com",
     "expectedFacts": ["path.download-file"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://example.com/download?file=setup.exe",
     "visit": "example.com",
     "expectedFacts": ["path.download-file"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://example.com/invoice.pdf.exe.zip",
     "visit": "example.com",
     "expectedFacts": ["path.download-file"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://example.com/apk",
     "visit": "example.com",
     "expectedFacts": [],
-    "notFacts": ["path.download-file"]
+    "notFacts": ["path.download-file"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://www.paypal.com/signin",
     "visit": "paypal.com",
     "expectedFacts": ["brand.official-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://www.maybank2u.com.my/",
     "visit": "maybank2u.com.my",
     "expectedFacts": ["brand.official-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://www.amazon.co.uk/dp/B00EXAMPLE",
     "visit": "amazon.co.uk",
     "expectedFacts": ["brand.official-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://support.apple.com/",
     "visit": "apple.com",
     "expectedFacts": ["brand.official-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://login.microsoftonline.com/",
     "visit": "microsoftonline.com",
     "expectedFacts": ["brand.official-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://www.irs.gov/payments",
     "visit": "irs.gov",
     "expectedFacts": ["brand.official-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://mytax.hasil.gov.my/",
     "visit": "hasil.gov.my",
     "expectedFacts": ["brand.official-domain"],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://paypa1.test/",
     "visit": "paypa1.test",
     "expectedFacts": ["brand.homograph"],
-    "notFacts": ["brand.official-domain", "brand.typosquat"]
+    "notFacts": ["brand.official-domain", "brand.typosquat"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://paypaI.test/",
     "visit": "paypai.test",
     "expectedFacts": ["brand.homograph"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://rnaybank.test/",
     "visit": "rnaybank.test",
     "expectedFacts": ["brand.homograph"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://goog1e-login.test/",
     "visit": "goog1e-login.test",
     "expectedFacts": ["brand.homograph", "brand.with-bait-word"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://xn--80ak6aa92e.test/",
     "visit": "xn--80ak6aa92e.test",
     "expectedFacts": ["host.whole-script-confusable", "brand.homograph"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://раyраl.test/",
     "visit": "xn--yl-6kcb1fc.test",
     "expectedFacts": ["host.mixed-script", "brand.homograph"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://facebok.test/",
     "visit": "facebok.test",
     "expectedFacts": ["brand.typosquat"],
-    "notFacts": ["brand.homograph", "brand.official-domain"]
+    "notFacts": ["brand.homograph", "brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://whatsap.test/",
     "visit": "whatsap.test",
     "expectedFacts": ["brand.typosquat"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://instagarm.test/",
     "visit": "instagarm.test",
     "expectedFacts": ["brand.typosquat"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://wellsfagro.test/",
     "visit": "wellsfagro.test",
     "expectedFacts": ["brand.typosquat"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://paypal-secure-login.test/",
     "visit": "paypal-secure-login.test",
     "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://maybanklogin.test/",
     "visit": "maybanklogin.test",
     "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://apple-support.test/",
     "visit": "apple-support.test",
     "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://usps-redelivery.test/",
     "visit": "usps-redelivery.test",
     "expectedFacts": ["brand.combosquat", "brand.with-bait-word"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://dhl-paket.test/",
     "visit": "dhl-paket.test",
     "expectedFacts": ["brand.combosquat"],
-    "notFacts": ["brand.with-bait-word"]
+    "notFacts": ["brand.with-bait-word"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://mymicrosoftfiles.test/",
     "visit": "mymicrosoftfiles.test",
     "expectedFacts": ["brand.combosquat"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://touchngo-ewallet.test/",
     "visit": "touchngo-ewallet.test",
     "expectedFacts": ["brand.combosquat"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://e-zpass-toll.test/",
     "visit": "e-zpass-toll.test",
     "expectedFacts": ["domain.gov-words-not-gov"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://paypal.test/",
     "visit": "paypal.test",
     "expectedFacts": ["brand.other-ending"],
-    "notFacts": ["brand.homograph", "brand.combosquat", "brand.with-bait-word"]
+    "notFacts": ["brand.homograph", "brand.combosquat", "brand.with-bait-word"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://amazon.test/",
     "visit": "amazon.test",
     "expectedFacts": ["brand.other-ending"],
-    "notFacts": ["brand.homograph"]
+    "notFacts": ["brand.homograph"],
+    "expectedLevel": "info"
   },
   {
     "input": "https://paypal.com.secure-login.test/",
     "visit": "secure-login.test",
     "expectedFacts": ["brand.in-subdomain", "brand.with-bait-word"],
-    "notFacts": ["brand.official-domain", "brand.combosquat"]
+    "notFacts": ["brand.official-domain", "brand.combosquat"],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://maybank.northwind.test/",
     "visit": "northwind.test",
     "expectedFacts": ["brand.in-subdomain"],
-    "notFacts": ["brand.official-domain", "brand.with-bait-word"]
+    "notFacts": ["brand.official-domain", "brand.with-bait-word"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://login.paypa1.northwind.test/",
     "visit": "northwind.test",
     "expectedFacts": ["brand.in-subdomain", "brand.with-bait-word"],
-    "notFacts": []
+    "notFacts": [],
+    "expectedLevel": "danger"
   },
   {
     "input": "https://apple.recipes.test/",
     "visit": "recipes.test",
     "expectedFacts": [],
-    "notFacts": ["*"]
+    "notFacts": ["*"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://northwind.test/www.paypal.com/signin",
     "visit": "northwind.test",
     "expectedFacts": ["brand.in-path"],
-    "notFacts": ["brand.official-domain", "brand.in-subdomain"]
+    "notFacts": ["brand.official-domain", "brand.in-subdomain"],
+    "expectedLevel": "caution"
   },
   {
     "input": "https://northwind.test/mypaypal.com",
     "visit": "northwind.test",
     "expectedFacts": [],
-    "notFacts": ["brand.in-path"]
+    "notFacts": ["brand.in-path"],
+    "expectedLevel": "safe"
   },
   {
     "input": "https://microsoft-login.pages.dev/",
     "visit": "microsoft-login.pages.dev",
     "expectedFacts": ["domain.private-suffix", "brand.combosquat", "brand.with-bait-word"],
-    "notFacts": ["brand.official-domain"]
+    "notFacts": ["brand.official-domain"],
+    "expectedLevel": "danger"
   }
 ]

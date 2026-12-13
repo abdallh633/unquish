@@ -1,0 +1,176 @@
+[
+  {
+    "name": "Parking page",
+    "input": "https://www.example.com/parking/zone/12",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Menu with a table number",
+    "input": "https://www.example.com/menu?table=7",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Plain text",
+    "input": "Table 7. Ask our staff for the menu.",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Address without https on a poster",
+    "input": "www.example.com/menu",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Menu behind a QR code service",
+    "input": "https://qrco.de/bexample",
+    "level": "info",
+    "finding": "link.changeable-target"
+  },
+  {
+    "name": "Short link",
+    "input": "https://bit.ly/3abcde",
+    "level": "info",
+    "finding": "link.short"
+  },
+  {
+    "name": "Form",
+    "input": "https://docs.google.com/forms/d/e/abc/viewform",
+    "level": "info",
+    "finding": "link.free-service"
+  },
+  {
+    "name": "App store",
+    "input": "https://apps.apple.com/app/id1",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Login page of a known service",
+    "input": "https://accounts.google.com/signin?continue=https%3A%2F%2Fmail.google.com%2F",
+    "level": "info",
+    "finding": "link.sends-on"
+  },
+  {
+    "name": "Menu in Arabic",
+    "input": "https://example.com/\u0642\u0627\u0626\u0645\u0629",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Website in Russian",
+    "input": "https://\u043f\u0440\u0438\u043c\u0435\u0440.\u0440\u0444/\u043c\u0435\u043d\u044e",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Short Russian word",
+    "input": "https://\u043e\u0441\u0430.\u0440\u0444/",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Website in German",
+    "input": "https://b\u00fccher.example/",
+    "level": "safe",
+    "finding": null
+  },
+  {
+    "name": "Router page",
+    "input": "http://192.168.1.1/",
+    "level": "info",
+    "finding": "link.local-network"
+  },
+  {
+    "name": "Wi-Fi on a router (WPA)",
+    "input": "WIFI:T:WPA;S:Northwind Home;P:not-a-real-password;;",
+    "level": "info",
+    "finding": "payload.wifi-check"
+  },
+  {
+    "name": "Wi-Fi with WPA3",
+    "input": "WIFI:T:SAE;S:Northwind Home;P:not-a-real-password;;",
+    "level": "info",
+    "finding": "payload.wifi-check"
+  },
+  {
+    "name": "Shop payment with a correct checksum",
+    "input": "00020101021126340017example.northwind010900012345652047523530397854044.505802XX5917Northwind Parking6012Exampleville63041D18",
+    "level": "info",
+    "finding": "payload.payment-check"
+  },
+  {
+    "name": "Bank transfer on an invoice",
+    "input": "BCD\n002\n1\nSCT\n\nNorthwind Parking\nDE89370400440532013000\nEUR12.30\n\n\nZone 12",
+    "level": "info",
+    "finding": "payload.payment-check"
+  },
+  {
+    "name": "UPI payment",
+    "input": "upi://pay?pa=northwind@examplebank&pn=Northwind%20Parking&am=45.50&cu=INR&tn=Zone%2012",
+    "level": "info",
+    "finding": "payload.payment-check"
+  },
+  {
+    "name": "Payment with a crypto token",
+    "input": "ethereum:0x1111111111111111111111111111111111111111@1/transfer?address=0x2222222222222222222222222222222222222222&uint256=5000000",
+    "level": "info",
+    "finding": "payload.crypto-check"
+  },
+  {
+    "name": "Business card with a website",
+    "input": "BEGIN:VCARD\r\nVERSION:3.0\r\nFN:Alex Doe\r\nORG:Northwind\r\nTEL:+15550101\r\nEMAIL:alex@example.com\r\nURL:https://www.example.com\r\nEND:VCARD",
+    "level": "info",
+    "finding": null
+  },
+  {
+    "name": "Meeting with a video link",
+    "input": "BEGIN:VEVENT\r\nSUMMARY:Weekly meeting\r\nDTSTART:20300115T090000Z\r\nDTEND:20300115T100000Z\r\nLOCATION:https://teams.microsoft.com/l/meetup-join/19\r\nEND:VEVENT",
+    "level": "info",
+    "finding": null
+  },
+  {
+    "name": "New account in an authenticator app",
+    "input": "otpauth://totp/Example:demo@example.com?secret=JBSWY3DPEHPK3PXP&issuer=Example",
+    "level": "info",
+    "finding": "payload.login-secret"
+  },
+  {
+    "name": "Parking by text message",
+    "input": "SMSTO:+15550100:PARK 12",
+    "level": "info",
+    "finding": "payload.prefilled-message"
+  },
+  {
+    "name": "Phone number",
+    "input": "tel:+15550100",
+    "level": "info",
+    "finding": null
+  },
+  {
+    "name": "Emergency number",
+    "input": "tel:112",
+    "level": "info",
+    "finding": "payload.short-number"
+  },
+  {
+    "name": "Place on a map",
+    "input": "geo:48.8584,2.2945",
+    "level": "info",
+    "finding": null
+  },
+  {
+    "name": "Email to support",
+    "input": "mailto:help@example.com",
+    "level": "info",
+    "finding": null
+  },
+  {
+    "name": "App link",
+    "input": "whatsapp://send?text=Hello",
+    "level": "info",
+    "finding": null
+  }
+]

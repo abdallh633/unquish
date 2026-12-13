@@ -74,6 +74,8 @@ PAYLOADS: dict[str, str] = {
     "url-https": PARKING,
     "url-http": "http://example.com/login",
     "wifi": "WIFI:T:WPA;S:Northwind Guest;P:not-a-real-password;H:false;;",
+    "wifi-open": "WIFI:T:nopass;S:Northwind Guest;;",
+    "url-menu": "https://www.example.com/menu",
     "mailto": "mailto:help@example.com?subject=Parking%20fine&body=Hello",
     "sms": "SMSTO:+15550100:PARK 12",
     "tel": "tel:+15550100",

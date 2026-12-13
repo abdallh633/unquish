@@ -62,6 +62,39 @@ button.viewfinder:disabled {
   display: none;
 }
 
+.verdict {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+}
+
+.verdict p {
+  margin-bottom: 0;
+}
+
+.findings {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-2) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.findings li {
+  padding-left: var(--space-3);
+  border-left: 2px solid var(--border);
+}
+
+.finding-title {
+  font-weight: 600;
+}
+
+.scan-verdict {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
 .code-item {
   display: grid;
   gap: var(--space-2);
@@ -127,7 +160,8 @@ button.viewfinder:disabled {
   font-size: var(--fs-sm);
 }
 
-.code-item h3 {
+.code-item h3,
+.scan-verdict h3 {
   font-size: var(--fs-base);
 }
 
