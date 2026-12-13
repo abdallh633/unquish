@@ -1,0 +1,23 @@
+# Private notes: kept on this PC only, never commit or publish.
+private/
+notes/
+
+# Secrets and local settings
+.env*
+*.local.*
+
+# Generated files
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.wrangler/
+npm-debug.log*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

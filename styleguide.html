@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Style guide: {{site.name}}</title>
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="{{token:light:--bg}}" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="{{token:dark:--bg}}" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script src="/theme-init.js"></script>
+    <script type="module" src="/src/styleguide.ts"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="/">{{site.name}}</a>
+      <button
+        id="theme-toggle"
+        class="icon-button"
+        type="button"
+        aria-label="Switch theme"
+      ></button>
+    </header>
+    <main class="guide">
+      <h1>Style guide</h1>
+      <p class="note">Every design token and component so far, in light and dark.</p>
+      <div id="panels" class="guide-panels"></div>
+    </main>
+  </body>
+</html>

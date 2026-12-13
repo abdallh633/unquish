@@ -1,0 +1,163 @@
+/*
+ * Design tokens from docs/DESIGN.md. The --sev-*-bg values are tints of the severity colour on
+ * --surface: 9% in light, 16% in dark.
+ */
+
+/* Self-hosted, Latin letters only. Other alphabets use the device's own fonts. */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-weight: 400;
+  font-display: swap;
+  src: url('../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2')
+    format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-weight: 500;
+  font-display: swap;
+  src: url('../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2')
+    format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-weight: 600;
+  font-display: swap;
+  src: url('../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2')
+    format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-weight: 400;
+  font-display: swap;
+  src: url('../../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2')
+    format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-weight: 500;
+  font-display: swap;
+  src: url('../../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2')
+    format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f6f7f5;
+  --surface: #ffffff;
+  --surface-2: #eef0ed;
+  --border: #d9ddd8;
+  --text: #161a19;
+  --text-muted: #5a635f;
+  --accent: #1f5f5b;
+  --accent-contrast: #ffffff;
+  --sev-safe: #3d6b4f;
+  --sev-safe-bg: #eef2ef;
+  --sev-info: #3f5a78;
+  --sev-info-bg: #eef0f3;
+  --sev-caution: #8a6216;
+  --sev-caution-bg: #f4f1ea;
+  --sev-danger: #9b3b32;
+  --sev-danger-bg: #f6eded;
+  --focus: var(--accent);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #111413;
+  --surface: #191d1c;
+  --surface-2: #222826;
+  --border: #2e3532;
+  --text: #e7ebe8;
+  --text-muted: #9aa49f;
+  --accent: #6fc1b8;
+  --accent-contrast: #0d1312;
+  --sev-safe: #8cc4a0;
+  --sev-safe-bg: #2b3831;
+  --sev-info: #9db6d3;
+  --sev-info-bg: #2e3539;
+  --sev-caution: #e0b65e;
+  --sev-caution-bg: #393527;
+  --sev-danger: #ee9a8f;
+  --sev-danger-bg: #3b312e;
+  --focus: var(--accent);
+}
+
+/* Without JavaScript nothing sets data-theme. Keep these values the same as the dark block. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+
+    --bg: #111413;
+    --surface: #191d1c;
+    --surface-2: #222826;
+    --border: #2e3532;
+    --text: #e7ebe8;
+    --text-muted: #9aa49f;
+    --accent: #6fc1b8;
+    --accent-contrast: #0d1312;
+    --sev-safe: #8cc4a0;
+    --sev-safe-bg: #2b3831;
+    --sev-info: #9db6d3;
+    --sev-info-bg: #2e3539;
+    --sev-caution: #e0b65e;
+    --sev-caution-bg: #393527;
+    --sev-danger: #ee9a8f;
+    --sev-danger-bg: #3b312e;
+    --focus: var(--accent);
+  }
+}
+
+:root {
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+  --lh-text: 1.5;
+  --lh-heading: 1.2;
+  --measure: 68ch;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --shadow-sheet: 0 -8px 24px rgb(0 0 0 / 0.12);
+
+  --touch: 44px;
+  --duration: 160ms;
+}

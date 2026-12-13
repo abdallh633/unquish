@@ -1,0 +1,12 @@
+dist/
+coverage/
+node_modules/
+package-lock.json
+playwright-report/
+test-results/
+private/
+notes/
+# Written by the owner and the planning assistant: keep their formatting.
+docs/PROJECT_PLAN.md
+docs/DESIGN.md
+docs/build-log/
