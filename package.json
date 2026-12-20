@@ -50,7 +50,7 @@
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
-    "lucide": "^1.91.0",
+    "lucide": "^1.94.0",
     "punycode": "^2.3.1",
     "tldts": "^7.6.8",
     "zxing-wasm": "^3.1.9"
